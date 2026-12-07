@@ -22,5 +22,45 @@
   "autor": "Sastoqueart",
   "licencia": "CC0",
   "url": "https://commons.wikimedia.org/wiki/File:Alex_Sastoque,_El_Capitolio_Nacional_de_Colombia,_Congreso_de_la_Rep%C3%BAblica,_Exposicion_Arte_Visionario_por_la_Paz,_2013.jpg"
+ },
+ {
+  "archivo": "img/narino.jpg",
+  "slot": "narino",
+  "titulo": "File:Casa-narino-1-fachada.jpg",
+  "autor": "Juanjo70000",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Casa-narino-1-fachada.jpg"
+ },
+ {
+  "archivo": "img/billetes.jpg",
+  "slot": "billetes",
+  "titulo": "File:Belém Fishing port and Ver-o-peso 01.jpg",
+  "autor": "Cayambe",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Bel%C3%A9m_Fishing_port_and_Ver-o-peso_01.jpg"
+ },
+ {
+  "archivo": "img/hacienda.jpg",
+  "slot": "hacienda",
+  "titulo": "File:Palacio de San Carlos (Bogotá) 02.JPG",
+  "autor": "Racso (Oscar Fernando Gómez)",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Palacio_de_San_Carlos_(Bogot%C3%A1)_02.JPG"
+ },
+ {
+  "archivo": "img/contraloria.jpg",
+  "slot": "contraloria",
+  "titulo": "File:Procuraduría General de la Nación Bogotá- parte trasera.JPG",
+  "autor": "Felipe Restrepo Acosta",
+  "licencia": "CC BY-SA 3.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Procuradur%C3%ADa_General_de_la_Naci%C3%B3n_Bogot%C3%A1-_parte_trasera.JPG"
+ },
+ {
+  "archivo": "img/unp.jpg",
+  "slot": "unp",
+  "titulo": "File:Toyota Land Cruiser Prado Black Onyx.jpg",
+  "autor": "Throwawayacc222",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Toyota_Land_Cruiser_Prado_Black_Onyx.jpg"
  }
 ]
