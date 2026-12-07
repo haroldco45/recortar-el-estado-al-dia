@@ -1,0 +1,14 @@
+{
+  "name": "Recortar el Estado al Día",
+  "short_name": "Recortar el Estado",
+  "description": "Seguimiento ciudadano a las 20 medidas de La Concordia para recortar el Estado sin subir impuestos y al recorte prometido por el Gobierno — Vibras Positivas HM",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#0b1626",
+  "theme_color": "#0b1626",
+  "lang": "es-CO",
+  "icons": [
+    {"src": "icon-192.png", "sizes": "192x192", "type": "image/png"},
+    {"src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable"}
+  ]
+}

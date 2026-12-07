@@ -1,0 +1,26 @@
+[
+ {
+  "archivo": "img/capitolio.jpg",
+  "slot": "capitolio",
+  "titulo": "File:Capitolio Nacional de Colombia Posterior.jpg",
+  "autor": "SC National Guard",
+  "licencia": "Public domain",
+  "url": "https://commons.wikimedia.org/wiki/File:Capitolio_Nacional_de_Colombia_Posterior.jpg"
+ },
+ {
+  "archivo": "img/bogota.jpg",
+  "slot": "bogota",
+  "titulo": "File:Plaza de Bolívar en Bogotá (Colombia).jpg",
+  "autor": "Javierleiva",
+  "licencia": "CC BY-SA 4.0",
+  "url": "https://commons.wikimedia.org/wiki/File:Plaza_de_Bol%C3%ADvar_en_Bogot%C3%A1_(Colombia).jpg"
+ },
+ {
+  "archivo": "img/plenaria.jpg",
+  "slot": "plenaria",
+  "titulo": "File:Alex Sastoque, El Capitolio Nacional de Colombia, Congreso de la República, Exposicion Arte Visionario por la Paz, 2013.jpg",
+  "autor": "Sastoqueart",
+  "licencia": "CC0",
+  "url": "https://commons.wikimedia.org/wiki/File:Alex_Sastoque,_El_Capitolio_Nacional_de_Colombia,_Congreso_de_la_Rep%C3%BAblica,_Exposicion_Arte_Visionario_por_la_Paz,_2013.jpg"
+ }
+]

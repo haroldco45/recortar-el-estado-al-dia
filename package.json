@@ -1,0 +1,6 @@
+{
+  "name": "recortar-el-estado-al-dia",
+  "private": true,
+  "type": "module",
+  "dependencies": { "@netlify/blobs": "^11.1.12" }
+}

@@ -1,0 +1,108 @@
+{
+ "actualizado_a_mano": "2026-12-07",
+ "smmlv": 1750905,
+ "smmlv_fuente": "El Colombiano",
+ "recorte_gobierno": 24000000000000,
+ "ajuste_expertos": 80000000000000,
+ "total_medidas": 20,
+ "concordia": {
+  "youtube": "https://www.youtube.com/@ConcordiaTV",
+  "instagram": "https://www.instagram.com/concordiatv/",
+  "tiktok": "https://www.tiktok.com/@la.concordiatv",
+  "editorial": "https://youtu.be/EscmbYntRL4",
+  "es": "La Concordia (@concordiatv) es una revista independiente de investigación, análisis, opinión y sátira. En su editorial «¿Es posible recortar el Estado para no subir los impuestos?» propone 20 medidas de reducción estructural del Estado para no necesitar una reforma tributaria, y las va publicando una por una.",
+  "en": "La Concordia (@concordiatv) is an independent magazine of investigation, analysis, opinion and satire. In its editorial \"Can the State be cut so taxes don't go up?\" it proposes 20 structural cuts to the Colombian State so that no tax reform is needed, and is releasing them one by one."
+ },
+ "cifras": [
+  {"pre":"$","num":24,"suf":" bill.","es":"recorte que prometió el presidente De la Espriella el 3 de diciembre","en":"cut promised by President De la Espriella on December 3","fuente":"La República","url":"https://www.larepublica.co/economia/abelardo-de-la-espriella-anuncio-un-recorte-de-24-billones-en-el-gasto-publico-4540302"},
+  {"num":20,"es":"medidas propone La Concordia para no necesitar una reforma tributaria","en":"measures La Concordia proposes so no tax reform is needed","fuente":"La Concordia","url":"https://www.instagram.com/concordiatv/"},
+  {"pre":"$","num":8.37,"dec":2,"suf":" bill.","es":"suman las metas de ahorro de las 3 medidas que ya tienen ficha en esta app","en":"is the combined savings goal of the 3 measures already profiled in this app","fuente":"Portadas de La Concordia","url":"https://www.instagram.com/concordiatv/reels/"},
+  {"num":6,"suf":" meses","es":"de facultades extraordinarias pide el Gobierno para suprimir o fusionar entidades","en":"of special powers the government wants to abolish or merge agencies","fuente":"Cambio","url":"https://cambiocolombia.com/economia/articulo/2026/10/gobierno-de-de-la-espriella-radica-su-ley-rescate-como-busca-sanear-las-finanzas-publicas"}
+ ],
+ "medidas": [
+  {
+   "id":"unp", "cap":3, "foto":"unp",
+   "t":"Recorte a fondo en la UNP", "t_en":"A deep cut at the UNP",
+   "meta":2370000000000,
+   "es":"Reducir los esquemas de protección de la Unidad Nacional de Protección: camionetas, escoltas y contratos que no respondan a un riesgo real.",
+   "en":"Shrink the National Protection Unit's schemes: SUVs, escorts and contracts that do not answer to a real risk.",
+   "como":"Lo puede hacer el Gobierno: la UNP es una entidad del Ejecutivo.", "como_en":"The government can do it: the UNP is an executive agency.",
+   "tipo":"gobierno",
+   "estado":"curso", "estado_es":"El 15 de octubre el presidente ordenó revisar y reducir los esquemas sin fundamento.", "estado_en":"On October 15 the president ordered a review and cut of schemes without grounds.",
+   "estado_url":"https://www.vanguardia.com/colombia/2026/10/15/de-la-espriella-ordena-reducir-esquemas-de-proteccion-personal-para-recortar-gasto-publico/"
+  },
+  {
+   "id":"organos", "cap":4, "foto":"contraloria",
+   "t":"Fusionar la Contraloría con la Procuraduría", "t_en":"Merge the Comptroller's and Inspector General's offices",
+   "meta":1680000000000,
+   "es":"Unir los dos grandes órganos de control en uno solo para no pagar dos veces sedes, nómina y burocracia que vigilan lo mismo.",
+   "en":"Join the two big oversight bodies into one so the country does not pay twice for offices, payroll and staff that watch over the same things.",
+   "como":"Necesita una reforma a la Constitución (acto legislativo): los dos están creados por los artículos 267 y 275.", "como_en":"It needs a constitutional amendment: both are created by Articles 267 and 275.",
+   "tipo":"constitucion",
+   "estado":"sin", "estado_es":"No hay un proyecto conocido en el Congreso.", "estado_en":"There is no known bill in Congress.",
+   "estado_url":"http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html"
+  },
+  {
+   "id":"congreso", "cap":9, "orden":4, "foto":"capitolio",
+   "t":"Recortar el Congreso", "t_en":"Cut Congress",
+   "meta":4320000000000, "meta_post":638000000000,
+   "es":"Reducir a la mitad el número de congresistas, sus salarios y sus Unidades de Trabajo Legislativo (UTL). Es la cuarta de las 20 medidas.",
+   "en":"Halve the number of members of Congress, their salaries and their legislative staff units (UTL). It is the fourth of the 20 measures.",
+   "nota":"La portada dice $4,32 billones; el texto del post habla de un ahorro bruto estimado de $638.000 millones. Vea el editorial completo para saber cómo calcularon cada cifra.",
+   "nota_en":"The cover says COP 4.32 trillion; the post text cites an estimated gross saving of COP 638 billion. Watch the full editorial to see how each figure was calculated.",
+   "como":"Menos congresistas exige reformar la Constitución (artículos 171 y 176). Salarios y UTL se pueden tocar por ley.", "como_en":"Fewer seats requires amending the Constitution (Articles 171 and 176). Pay and staff units can be changed by law.",
+   "tipo":"constitucion",
+   "estado":"sin", "estado_es":"No hay un proyecto conocido para reducir el número de curules.", "estado_en":"There is no known bill to reduce the number of seats.",
+   "estado_url":"https://www.instagram.com/concordiatv/"
+  }
+ ],
+ "gobierno": [
+  {"id":"nomina","t":"Recortar el 20 % de la nómina del Gobierno","t_en":"Cut 20% of the government payroll","meta":12000000000000,"fuente":"La Silla Vacía","url":"https://www.lasillavacia.com/?p=473471"},
+  {"id":"ops","t":"Recortar el 50 % de los contratos de prestación de servicios","t_en":"Cut 50% of service contracts","meta":4000000000000,"fuente":"La Silla Vacía","url":"https://www.lasillavacia.com/?p=473471"},
+  {"id":"transf","t":"Menos transferencias corrientes y fondos especiales","t_en":"Fewer current transfers and special funds","meta":8000000000000,"fuente":"Valora Analitik","url":"https://www.valoraanalitik.com/?p=626556"}
+ ],
+ "verdad_mito": [
+  {"v":"medias","t":"«Se puede recortar el Estado y no subir los impuestos»","t_en":"\"The State can be cut and taxes left alone\"","es":"Hay margen, pero es estrecho: los expertos calculan que el país necesita un ajuste de unos cuatro puntos del PIB (cerca de $80 billones), y Corficolombiana estima que alrededor del 90 % del presupuesto tiene alguna restricción para recortarse.","en":"There is room, but it is narrow: experts estimate the country needs an adjustment of about four points of GDP (around COP 80 trillion), and Corficolombiana estimates about 90% of the budget has some restriction on cuts.","fuente":"El Colombiano","url":"https://www.elcolombiano.com/negocios/recorte-gasto-estado-abelardo-de-la-espriella-IH39587438"},
+  {"v":"ojo","t":"«Recortar gasto golpea menos la economía que subir impuestos»","t_en":"\"Cutting spending hurts the economy less than raising taxes\"","es":"Es la posición del presidente de Asobancaria: según él, subir impuestos puede afectar la economía hasta cuatro veces más que un ajuste por el gasto. Es una opinión de expertos, no una cifra cerrada; otros economistas piden combinar las dos cosas.","en":"That is the view of Asobancaria's president: he says raising taxes can hurt the economy up to four times more than a spending adjustment. It is an expert opinion, not a settled figure; other economists call for doing both.","fuente":"El Colombiano","url":"https://www.elcolombiano.com/negocios/recorte-gasto-estado-abelardo-de-la-espriella-IH39587438"},
+  {"v":"mito","t":"«El Presidente puede reducir el Congreso a la mitad con un decreto»","t_en":"\"The president can halve Congress by decree\"","es":"El número de senadores y representantes está en la Constitución. Para cambiarlo hace falta un acto legislativo aprobado por el propio Congreso, o un referendo.","en":"The number of senators and representatives is set in the Constitution. Changing it takes a constitutional amendment passed by Congress itself, or a referendum.","fuente":"Constitución Política, arts. 171 y 176","url":"http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html"},
+  {"v":"mito","t":"«Con las facultades de la Ley de Rescate se puede fusionar la Contraloría con la Procuraduría»","t_en":"\"The Rescue Law's special powers allow merging the Comptroller's and Inspector General's offices\"","es":"Las facultades extraordinarias sirven para suprimir o fusionar entidades del Ejecutivo. Los órganos de control están en la Constitución y no dependen del Presidente: unirlos exige reformarla.","en":"Special powers can abolish or merge executive agencies. The oversight bodies are in the Constitution and do not answer to the president: merging them requires amending it.","fuente":"Constitución Política, arts. 150, 267 y 275","url":"http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html"},
+  {"v":"ojo","t":"«El Gobierno ya tiene las facultades para recortar»","t_en":"\"The government already has the powers to cut\"","es":"Todavía no. Las comisiones económicas aprobaron la Ley de Rescate en primer debate el 4 de diciembre; faltan las plenarias de Senado y Cámara, y las sesiones ordinarias terminan el 16 de diciembre.","en":"Not yet. The economic committees approved the Rescue Law in its first debate on December 4; the full Senate and House votes are still pending, and the regular session ends December 16.","fuente":"Portafolio","url":"https://www.portafolio.co/economia/gobierno/congreso-respalda-ley-de-rescate-del-gobierno-de-de-la-espriella-y-avala-facultades-de-recorte-507730"}
+ ],
+ "promesas": [
+  {"f":"2026-12-03","quien":"Presidente Abelardo de la Espriella","estado":"curso","es":"Promete «el recorte burocrático más grande de la historia»: $24 billones, con $12 billones de la nómina, $4 billones de contratos de prestación de servicios y $8 billones de transferencias y fondos.","en":"Promises \"the biggest bureaucratic cut in history\": COP 24 trillion, with 12 from payroll, 4 from service contracts and 8 from transfers and funds.","fuente":"Valora Analitik","url":"https://www.valoraanalitik.com/?p=626556"},
+  {"f":"2026-08","solo_mes":true,"quien":"Campaña de De la Espriella","estado":"incumplida","es":"Propuso reducir el gasto un 40 % con una reforma integral del Estado. Los expertos dicen que hoy no es posible en esa escala.","en":"Proposed cutting spending by 40% through a full overhaul of the State. Experts say that scale is not possible today.","fuente":"El Colombiano","url":"https://www.elcolombiano.com/negocios/recorte-gasto-estado-abelardo-de-la-espriella-IH39587438"},
+  {"f":"2026-10-15","quien":"Presidencia","estado":"curso","es":"Orden de revisar y reducir los esquemas de protección de la UNP que no tengan fundamento.","en":"Order to review and cut UNP protection schemes without grounds.","fuente":"Vanguardia","url":"https://www.vanguardia.com/colombia/2026/10/15/de-la-espriella-ordena-reducir-esquemas-de-proteccion-personal-para-recortar-gasto-publico/"},
+  {"f":"2026-12-04","quien":"Comisiones económicas del Congreso","estado":"curso","es":"Aprueban en primer debate la Ley de Rescate, con las facultades para recortar el Estado. Falta el voto de las plenarias.","en":"Approve the Rescue Law in first debate, including the powers to cut the State. Full-chamber votes are pending.","fuente":"Portafolio","url":"https://www.portafolio.co/economia/gobierno/congreso-respalda-ley-de-rescate-del-gobierno-de-de-la-espriella-y-avala-facultades-de-recorte-507730"}
+ ],
+ "linea": [
+  {"f":"2026-08","solo_mes":true,"es":"El nuevo Gobierno anuncia que prefiere achicar el Estado antes que subir impuestos.","en":"The new government says it would rather shrink the State than raise taxes.","url":"https://www.elcolombiano.com/negocios/recorte-gasto-estado-abelardo-de-la-espriella-IH39587438"},
+  {"f":"2026-10-15","es":"Orden presidencial de reducir los esquemas de protección sin fundamento.","en":"Presidential order to cut protection schemes without grounds.","url":"https://www.vanguardia.com/colombia/2026/10/15/de-la-espriella-ordena-reducir-esquemas-de-proteccion-personal-para-recortar-gasto-publico/"},
+  {"f":"2026-10-29","es":"El Gobierno radica la Ley de Rescate Económico; su artículo 7 pide seis meses de facultades para suprimir, fusionar y escindir entidades.","en":"The government files the Economic Rescue Law; Article 7 seeks six months of powers to abolish, merge and split agencies.","url":"https://cambiocolombia.com/economia/articulo/2026/10/gobierno-de-de-la-espriella-radica-su-ley-rescate-como-busca-sanear-las-finanzas-publicas"},
+  {"f":"2026-12-03","es":"De la Espriella anuncia un recorte de $24 billones y dice que necesita las facultades para hacerlo.","en":"De la Espriella announces a COP 24 trillion cut and says he needs the special powers to do it.","url":"https://www.larepublica.co/economia/abelardo-de-la-espriella-anuncio-un-recorte-de-24-billones-en-el-gasto-publico-4540302"},
+  {"f":"2026-12-04","es":"La Ley de Rescate pasa el primer debate en las comisiones económicas.","en":"The Rescue Law clears its first debate in the economic committees.","url":"https://www.minuto60.com/politica/reforma-tributaria-2026-que-se-aprobo-impuestos-eliminados-que-sigue/20207"},
+  {"f":"2026-12-06","es":"La Concordia publica su editorial «¿Es posible recortar el Estado para no subir los impuestos?» con 20 medidas.","en":"La Concordia publishes its editorial \"Can the State be cut so taxes don't go up?\" with 20 measures.","url":"https://youtu.be/EscmbYntRL4"},
+  {"f":"2026-12-16","es":"Terminan las sesiones ordinarias del Congreso: plazo para aprobar la Ley de Rescate.","en":"Congress's regular session ends: deadline to pass the Rescue Law.","url":"https://www.lasillavacia.com/?p=468465"}
+ ],
+ "acciones": [
+  {"t":"Enviar el derecho de petición","t_en":"Send the right of petition","es":"Pida por escrito el plan detallado del recorte: qué entidades, cuántos cargos y cuántos contratos. Una sola petición llega a todas las entidades.","en":"Ask in writing for the detailed cut plan: which agencies, how many jobs and how many contracts. One petition reaches every agency.","link":"#peticion","link_es":"Ir a la petición","link_en":"Go to the petition"},
+  {"t":"Escribirles a sus congresistas antes del 16 de diciembre","t_en":"Write to your members of Congress before December 16","es":"Las plenarias deciden si el recorte va primero que los impuestos. Busque a los senadores y representantes de Antioquia y pídales que voten por el recorte.","en":"The full chambers decide whether cuts come before taxes. Look up your senators and representatives and ask them to vote for the cuts.","link":"https://www.camara.gov.co/","link_es":"Ver los representantes","link_en":"See the representatives"},
+  {"t":"Pedir un acto legislativo","t_en":"Call for a constitutional amendment","es":"Reducir el Congreso o fusionar los órganos de control solo se logra reformando la Constitución. Los ciudadanos pueden presentar uno con firmas del 5 % del censo electoral.","en":"Shrinking Congress or merging the oversight bodies only happens by amending the Constitution. Citizens can file one with signatures from 5% of registered voters.","link":"http://www.secretariasenado.gov.co/senado/basedoc/constitucion_politica_1991.html","link_es":"Ver la Constitución (art. 375)","link_en":"See the Constitution (Art. 375)"},
+  {"t":"Vigilar los decretos del recorte","t_en":"Watch the cut decrees","es":"Si se aprueban las facultades, el Gobierno tendrá seis meses para expedir decretos. Esta app los sigue con su robot; compártala para que más gente esté pendiente.","en":"If the powers pass, the government will have six months to issue decrees. This app tracks them with its robot; share it so more people keep watch.","link":"#hoy","link_es":"Ver lo de hoy","link_en":"See today's news"},
+  {"t":"Ver el editorial completo de La Concordia","t_en":"Watch La Concordia's full editorial","es":"Ahí explican cada una de las 20 medidas y de dónde sale cada cifra de ahorro.","en":"They explain each of the 20 measures and where each savings figure comes from.","link":"https://youtu.be/EscmbYntRL4","link_es":"Ver en YouTube","link_en":"Watch on YouTube"}
+ ],
+ "autoridades": [
+  {"q":"Presidencia de la República","who":"Presidente Abelardo de la Espriella","es":"Anunció el recorte de $24 billones y pide las facultades para hacerlo.","en":"Announced the COP 24 trillion cut and is seeking the powers to carry it out."},
+  {"q":"Ministerio de Hacienda","who":"Ministro Miguel Gómez","es":"Diseñó la Ley de Rescate y responde por el presupuesto y la meta de ahorro.","en":"Designed the Rescue Law and answers for the budget and savings goal."},
+  {"q":"Función Pública","who":"Departamento Administrativo","es":"Prepara las reestructuraciones, supresiones y fusiones de entidades y la planta de cargos.","en":"Prepares agency restructurings, closures and mergers, and the staffing plans."},
+  {"q":"Congreso de la República","who":"Senado y Cámara","es":"Vota la Ley de Rescate y sería quien apruebe cualquier reforma para reducir curules o fusionar órganos de control.","en":"Votes on the Rescue Law and would have to pass any amendment to cut seats or merge oversight bodies."},
+  {"q":"Unidad Nacional de Protección","who":"UNP","es":"Responde por los esquemas de protección que La Concordia propone recortar a fondo.","en":"Answers for the protection schemes La Concordia proposes to cut deeply."},
+  {"q":"Contraloría y Procuraduría","who":"Órganos de control","es":"Las dos entidades que La Concordia propone fusionar; además vigilan que el recorte se haga sin irregularidades.","en":"The two bodies La Concordia proposes to merge; they also watch that the cuts are done properly."}
+ ],
+ "preguntas": [
+  {"es":"¿Qué entidades se suprimen o se fusionan, con nombre propio?","en":"Which agencies will be abolished or merged, by name?"},
+  {"es":"¿Cuántos cargos y cuántos contratos de prestación de servicios se van, y en qué entidades?","en":"How many jobs and service contracts will go, and at which agencies?"},
+  {"es":"¿Los $24 billones son de un solo año o de varios?","en":"Is the COP 24 trillion for one year or several?"},
+  {"es":"¿El Gobierno o el Congreso han estudiado reducir el Congreso o fusionar los órganos de control?","en":"Have the government or Congress studied shrinking Congress or merging the oversight bodies?"},
+  {"es":"Si el recorte se cumple, ¿qué impuestos de la Ley de Rescate se podrían quitar?","en":"If the cuts happen, which Rescue Law taxes could be dropped?"}
+ ]
+}
