@@ -1,11 +1,54 @@
 {
- "actualizado": "2026-12-08T11:00:27.148Z",
+ "actualizado": "2026-12-08T22:28:00.562Z",
  "items": [
   {
+   "titulo": "Pacto Histórico le declara la guerra al rescate fiscal",
+   "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQSlNudld1UThPTi1MUWhOVFNxb1NJeVZka0dLbDh3eXJQb2YxVldITDJOcDdfZ215bGR5bVFtMFRQYVN5ZVlrZDNwT0wxNUp2aV9HTWctZUZ6TkdCeU1KbXMwdTNmRGNhYlMyR2tPcFRoUEt0TE5ndkJiMFdmMUZrLTJLNk1VekFlNi1j?oc=5",
+   "fuente": "Nos Cogió la Noche",
+   "fecha": "2026-12-08T13:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Proyecto de ley sobre rescate económico propone eliminar beneficios tarifarios en el seguro obligatorio para motocicletas",
+   "url": "https://ifmnoticias.com/gobierno/ley-de-rescate-el-articulo-que-eliminaria-el-descuento-del-50-en-el-soat-de-moto/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-12-08T12:34:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Senado aprobó proyecto para reducir el monto de algunas multas a la mitad",
+   "url": "https://www.elobservador.com.uy/nacional/senado-aprobo-proyecto-reducir-el-monto-algunas-multas-la-mitad-n6066572",
+   "fuente": "El Observador",
+   "fecha": "2026-12-08T10:49:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Más allá del rescate fiscal",
+   "url": "https://www.portafolio.co/opinion/analisis/mas-alla-del-rescate-fiscal-507932",
+   "fuente": "Portafolio",
+   "fecha": "2026-12-08T06:23:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "¿Se salvó el beneficio tributario de los CDT? Esto cambia para los ahorradores tras el primer debate de la Ley de Rescate Económico",
+   "url": "https://www.eltiempo.com/economia/se-salvo-el-beneficio-tributario-de-los-cdt-esto-cambia-para-los-ahorradores-tras-el-primer-debate-de-la-ley-de-rescate-economico-3607904",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-08T04:55:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Congreso define agenda para segundo debate de la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEFCdkV2X0ZCY2VWX1hfOXZCMmZMRUU2d2VGc09HUk5nVXdvQ1JIRGJRUndhc21vLTBnYk9EbkhvYUp4NlpxaGNlLU5rZXd4Y3NhWGJLMW4yNTVCVUFDaXFNcEVoLXJHQTBxZWFtN2lwTWcwZHhnYVRsZEExVFNNNHB3N0NFamtfTTBFZFZNdGFKd2pRYlNTYjQ3Skh4bldhVFRmTzZ3dw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNEFCdkV2X0ZCY2VWX1hfOXZCMmZMRUU2d2VGc09HUk5nVXdvQ1JIRGJRUndhc21vLTBnYk9EbkhvYUp4NlpxaGNlLU5rZXd4Y3NhWGJLMW4yNTVCVUFDaXFNcEVoLXJHQTBxZWFtN2lwTWcwZHhnYVRsZEExVFNNNHB3N0NFamtfTTBFZFZNdGFKd2pRYlNTYjQ3Skh4bldhVFRmTzZ3dw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Nuevo Siglo",
    "fecha": "2026-12-08T03:51:06.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Paro de motociclistas el 11 de diciembre por el SOAT: punto de encuentro y la cifra que aprieta la Ley de Rescate.",
+   "url": "https://www.colombia.com/actualidad/nacionales/paro-de-motociclistas-11-de-diciembre-por-el-soat-615919",
+   "fuente": "Colombia.com",
+   "fecha": "2026-12-08T02:24:00.000Z",
    "imagen": ""
   },
   {
@@ -45,14 +88,14 @@
    "url": "https://www.pulzo.com/economia/cdt-ahorros-beneficio-tributario-que-aun-estaria-riesgo-por-reforma-PP5374780",
    "fuente": "Pulzo",
    "fecha": "2026-12-07T19:37:00.000Z",
-   "imagen": ""
+   "imagen": "https://d2yoo3qu6vrk5d.cloudfront.net/images/20261207223533/cdt.jpg"
   },
   {
    "titulo": "Ley de Rescate: Raúl Fernando Rodríguez explica cuándo llega a las plenarias",
    "url": "https://canal1.com.co/noticias/nacional/ley-de-rescate-raul-fernando-rodriguez-explica-cuando-llega-a-las-plenarias/",
    "fuente": "Canal 1",
    "fecha": "2026-12-07T17:50:00.000Z",
-   "imagen": ""
+   "imagen": "https://images.canal1.com.co/wp-content/uploads/2026/12/07204025/ley-de-rescate-raul-fernando-rodriguez-explica-cuando-llega-a-las-plenarias.jpeg"
   },
   {
    "titulo": "La Cámara de Representantes ya tiene fecha para el segundo debate de la Ley de Rescate: qué viene para el bolsillo de los colombianos",
@@ -78,11 +121,25 @@
    "_intentado": true
   },
   {
+   "titulo": "De La Espriella denunció presunta corrupción en Artesanías de Colombia y anunció recorte de 100 contratistas",
+   "url": "https://ifmnoticias.com/gobierno/de-la-espriella-denuncia-presunta-corrupcion-en-artesanias-de-colombia-y-anuncia/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-12-07T11:58:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Desde ya llaman a preparar paro contra la Ley de Rescate Económico en 2027",
    "url": "https://www.noticias24colombia.com/noticia/desde-ya-llaman-a-preparar-paro-contra-la-ley-de-rescate-economico-en-2027",
    "fuente": "Prensa Multimedia S.A.S",
    "fecha": "2026-12-07T09:26:00.000Z",
    "imagen": "https://noticias24colombia.com/uploads/desde-ya-llaman-a-preparar-paro-contra-la-ley-de-r-tpor6ca8ab-social.jpg"
+  },
+  {
+   "titulo": "Empieza la resistencia al alza en el precio del diésel por medida en la Ley de Rescate; Colfecar envía carta a congresistas",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/empieza-la-resistencia-al-alza-en-precio-del-diesel-por-medida-en-ley-de-rescate-colfecar-envia-carta-a-congresistas/202655/",
+   "fuente": "Semana",
+   "fecha": "2026-12-07T08:10:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Corte Suprema acusó al excongresista Anatolio Hernández por presuntos cobros a empleado de su UTL",
@@ -160,10 +217,11 @@
   },
   {
    "titulo": "Más impuestos y recortes sin destino claro: las dudas que deja la reforma fiscal del Gobierno | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDVBOHFKRXNHQ2xIUHdmaXFLeHdJQV9uNkZxUXEtTlVkWmdCSzIxUXZuNXRPZjRuQmZkZ0pVdlJCTTgzX2M3Q0dvUGZSbTJVcmR2YmZ0UF90V3lGbGcwdHVUU2thSlFCdTNmOGlLWHRkQlYzaFBQMTkydUJCQnBhNUpFdXEtQmo0ejdYMnpRMzFTQlhacDZpZ2hacTRCVXlhUC1UOGVVWdIBpwFBVV95cUxQWDVBOHFKRXNHQ2xIUHdmaXFLeHdJQV9uNkZxUXEtTlVkWmdCSzIxUXZuNXRPZjRuQmZkZ0pVdlJCTTgzX2M3Q0dvUGZSbTJVcmR2YmZ0UF90V3lGbGcwdHVUU2thSlFCdTNmOGlLWHRkQlYzaFBQMTkydUJCQnBhNUpFdXEtQmo0ejdYMnpRMzFTQlhacDZpZ2hacTRCVXlhUC1UOGVVWQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQWDVBOHFKRXNHQ2xIUHdmaXFLeHdJQV9uNkZxUXEtTlVkWmdCSzIxUXZuNXRPZjRuQmZkZ0pVdlJCTTgzX2M3Q0dvUGZSbTJVcmR2YmZ0UF90V3lGbGcwdHVUU2thSlFCdTNmOGlLWHRkQlYzaFBQMTkydUJCQnBhNUpFdXEtQmo0ejdYMnpRMzFTQlhacDZpZ2hacTRCVXlhUC1UOGVVWdIBpwFBVV95cUxQWDVBOHFKRXNHQ2xIUHdmaXFLeHdJQV9uNkZxUXEtTlVkWmdCSzIxUXZuNXRPZjRuQmZkZ0pVdlJCTTgzX2M3Q0dvUGZSbTJVcmR2YmZ0UF90V3lGbGcwdHVUU2thSlFCdTNmOGlLWHRkQlYzaFBQMTkydUJCQnBhNUpFdXEtQmo0ejdYMnpRMzFTQlhacDZpZ2hacTRCVXlhUC1UOGVVWQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-12-06T11:33:38.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "El Congreso aprobó en primer debate la Ley de Rescate Fiscal y dejó por fuera el impuesto a las remesas",
@@ -236,6 +294,13 @@
    "fecha": "2026-12-06T03:00:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "CUT anunció paro nacional en 2027 contra la Ley de Rescate Fiscal del Gobierno: advirtió riesgo para 700.000 empleos públicos",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPVW80LVNkLTUtakVmVU54U0luV2pMLXpiVUJsZ3BQS1dVeGk3V3otNk40QTlnWmdiRk51RnVqMTFhVTNXMEZudXVlX2NLYjZRc3hDdnJFX2FsaHJ2eGJUdXcwRms5MG1yMTFtWGduMGNtVjlydXczZGM2NnpGcWx1NWhUR1VNTElfdWUtZ0VHZllXWjM0LXluU2lwQmFkVkh5VGxrTnZRakN4bGN6VGM2YTdvNExXcjhvNDB1RHA2V0VNanJmV3hyT0RXUkxabjlxNjNYYnZIRjA0dGszMlNpSkswNUNtQ1lYZVlKZ1QtaTNjSWYtSXFxMnJkTTjSAZcCQVVfeXFMUGZoNjM4Tkw0aC0yck5LN2lQcTNmN2VDZG1zenRXaXp0MjFEV29rVk9teGhtaTZRNmRrYm4zWFNXa0xUY3RqQV8xZkZhN3ptbzdWdVUxa0FWMlVhdU11aUpkajAzUW9LdUdfbGdkanNfUXBuVEFZLTFOSElLZ05lUzJfTGRQdWVqM3pJVTdSZ2NoeDA2c2RYTU4wQlZmNEhFNVFZLXJaQUdjS0w0QjNVWHc1Nlg3aTRyb2lTQlVRbV9keTNtME1rblYtVDAyMnZhX1NGR0J1NThQN3FsN09DRnpGSHo2ekp1alFQbXpja2EyaTd0UnI1WnZCMzNFeUdyTmV4dGl2ZnFyX09QSkljRDZfV3BnYm5R?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-05T22:32:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Senado convoca tres sesiones plenarias en medio del trámite de la Ley de Rescate Fiscal",
@@ -322,6 +387,13 @@
    "fecha": "2026-12-05T15:15:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Centrales sindicales anuncian gran paro nacional para el primer semestre de 2027 contra la Ley de Rescate Económico",
+   "url": "https://www.semana.com/politica/articulo/centrales-sindicales-anuncian-gran-paro-nacional-para-el-primer-semestre-de-2027-contra-la-ley-de-rescate-economico/202605/",
+   "fuente": "Semana",
+   "fecha": "2026-12-05T13:38:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Ley de Rescate Económico 2026: qué impuestos se aprobaron, cuáles se hundieron y cómo afectarían su bolsillo",
@@ -513,6 +585,13 @@
    "_intentado": true
   },
   {
+   "titulo": "Comisiones Económicas de Senado y Cámara aprobaron en primer debate la Ley de Rescate Fiscal",
+   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNaFBXOHBLdDRCSGFka1JMdHJDUU9pT2E3SXR4M2tNMHFlWWNaR3puWWlEUWxkbWdfTm1pU0J1UEotcFRUMmN3VjBQNmk2SmNUbGY5TGxyel82a2Fsb21wWnFsNjRhZnJrTllZdFBQYW0wYWdyY1BVc25mZEhnclJZSVZYbTNqU3BZTG9oTUFnX0IwSXFEd3VEeHpXQXdyc20zUDJIbHBla2FnTTMwV0xFVlZjM0FvZXlMTXhGbnFNQnBTNFZrLXc?oc=5",
+   "fuente": "Ke se dice",
+   "fecha": "2026-12-04T16:14:09.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Plenarias de Senado y Cámara debatirán la Ley de Rescate Económico desde el 14 de diciembre",
    "url": "https://www.elinformador.com.co/index.php/general/79-nacional/362914-plenarias-de-senado-y-camara-debatiran-la-ley-de-rescate-economico-desde-el-14-de-diciembre",
    "fuente": "EL INFORMADOR",
@@ -573,11 +652,19 @@
    "imagen": "https://elfrente.com.co/content/images/size/w1200/2026/12/De-la-Espriella.webp"
   },
   {
+   "titulo": "Todo lo que cambia con la Ley de Rescate Fiscal: renta, IVA, salud, diésel, SOAT y empresas",
+   "url": "https://cwmas.com.co/dosisnoticias/2026/12/04/abc-ley-rescate-fiscal/",
+   "fuente": "cwmas",
+   "fecha": "2026-12-04T14:20:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Reforma tributaria pasó el primer debate: Congreso avala reforma con recorte del Estado, sobretasa a grandes empresas",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkY4SWh4cVBPNDR1aGNlZGlsRTBWQXJxalhCLWt5cmNwbXNsMkJvZHgxa3FnMXEyaHJUZm1mYlNkeFp4bkphYThFVzdOaUs2cWFzTmJWNF9kVl8tbUZRWVc2WVBrR0szZEJLWmdJZnpxMVMweFpjbjJwYU9xREx4NVVnLWJ1X0lveGZDSTlGQlNkZEZEQUlSSkFwTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPdkY4SWh4cVBPNDR1aGNlZGlsRTBWQXJxalhCLWt5cmNwbXNsMkJvZHgxa3FnMXEyaHJUZm1mYlNkeFp4bkphYThFVzdOaUs2cWFzTmJWNF9kVl8tbUZRWVc2WVBrR0szZEJLWmdJZnpxMVMweFpjbjJwYU9xREx4NVVnLWJ1X0lveGZDSTlGQlNkZEZEQUlSSkFwTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Focus Noticias",
    "fecha": "2026-12-04T13:59:33.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia recorte del gasto público por $ 24 billones",
@@ -602,6 +689,13 @@
    "fecha": "2026-12-04T13:51:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Sobretasa de renta pone en riesgo proyectos de gas en plena crisis de abastecimiento: Naturgás sobre la Ley de Rescate Económico",
+   "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNRkJxaUgzWWZ1X2YwMWVqVXdsbTlUNGRJaEpzTDJlang1NXpNOWVPYXJqUl9LeUhLNE04cWE0N25rVnJrOE5NdG5tQjNUTGp1N2VqSUNLbUctc3hjcHNhNXF1OXctMS1vQkxOV3dWNGpNV2hsbFA4ZUFuZTBJYnJPTU5jeGdmQmpUQldtemFydUVUN3dKbXdiNzl6Nk9qbVVnWjlZTTB3UzRXN2ZMYVhERFZYVElFeFJ0X0d6elUxTVJQMm1ab0lIREVtRHoxOGdQbHRIR2xnWmlYY3JldmU3ektfVmxjWDhrdXdmNHRsNjlSQ25lQS16eGRtOXJlUdIBgwJBVV95cUxPZDg0a1I2VnZ5Z1ZpeHpZMmZvZ3NxUzE4QS1KR1drQV9HUEtpMUl4bjY4M1BRdDVrVVhKd1JiLVA4bzQtMHI1M1Vac1Mxd3RJd1FuUnl2SHUxOXJMcFdad1Z6QzVfWXU4RGFnVkZKa2dfRVY4bmNfOWxWV051Si0tYzF6UkxBTWhpRkRlTExLM1RNTnhGMjllbzNMSXBsLXVEZ3NZX0VXUXhTbDlCQXNncUlIR0lUcUV2akRoZlZOX0thWnVwX1E0NTk2SHJJeVZCSVRpa0VXd1RCUmRxM0xtZEktR1FfdG13SDNZUlVOY1B4QWZ0eGdqcEc5Z0wyeHZvRUxV?oc=5",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-04T13:43:56.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Ley de Rescate Fiscal: qué se aprobó, cuáles impuestos se hundieron y qué sigue",
@@ -633,6 +727,13 @@
    "fecha": "2026-12-04T12:44:46.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Comisiones Económicas Conjuntas aprueban en primer debate la ley de rescate",
+   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWWUtR2VQblZuTHdhNnA3OTM5NGRqaW0wNUZlZWp3OS1RWGZKWmFSUkYwcFFkT1hKcUFTRTVLSC1KYkNkaVdhWW9xM3VlckVsT0RKSjYzYzJwWWZYaE9xeWNpblVBWDFzaUNFb3dvNlROd1ZicU1oenRDRWNoeFRtcV9VVUszNkphbFhFbkRNMG5Wb0twU2NiTVBfMA?oc=5",
+   "fuente": "LA RAZÓN.CO",
+   "fecha": "2026-12-04T12:11:31.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Ley de Rescate ya cumplió la mitad de su camino en el Congreso",
@@ -753,6 +854,13 @@
    "imagen": "https://media.lalenguacaribe.co/2026/12/04131950/Copia-de-WEB-Andrea-S-2026-12-04T081943.478.png"
   },
   {
+   "titulo": "La Ley de Rescate Económico fue aprobada en la madrugada de este viernes y pasa a último debate: abecé de lo que viene",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/en-la-madrugada-del-4-de-diciembre-ley-de-rescate-economico-fue-aprobada-y-pasa-a-ultimo-debate-abece-de-lo-que-quedo/202644/",
+   "fuente": "Semana",
+   "fecha": "2026-12-04T04:12:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Colombia: De La Espriella plantea reducir un 20 % la nómina del Gobierno",
    "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPM2JqbDBtSldaN1Y3eWdLREo1QjR3Mmx1VFg5b0FQUUM1NlhUS1NYRmlQYk4wR2xNNkxWa3U0d2VvUDRTbG1PWllmSUtHMkpvMUZWM1YwWWF6S1NObExPWHNPNzlEMjA5dmEtMFAyZnJPWEFUZmRIbDBMNXZYbXhCa3ZjaGROLWMyRlAzMmNtZ1hOQkJDb2ZPVERfeXdIVlFrT0hGU2loazNhckRWVDUwdUlXNDFmYXM4N2F6bUFqN0pYcEpieW1WMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Telégrafo (por eliminar)",
@@ -801,44 +909,57 @@
   },
   {
    "titulo": "De la Espriella espera hacer un recorte burocrático equivalente al 1 % del PIB de Colombia",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVk1aMXBmXzd1bmZ3TmxWTy1lWXJTVlFfQVl4bThfcWNlUXE5S2tvLTZ5U05NTXhJS05rNkVlWFp6Xy1rbFFKY3JmUnV6b2R3eDdxMFZibmZoUjhvX3AwX1djaklXc0o3WDFiUUFJNm5kNnlUSnZRT001SGU0clM3Rk56dVlvZ1U5UEVaMWE4N2FxWklpSnNGQUFOZjhwaVhRUVR5X290aW1oMDZLdFBVb1BBZmpBM0NaYkRGdXdPNA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVk1aMXBmXzd1bmZ3TmxWTy1lWXJTVlFfQVl4bThfcWNlUXE5S2tvLTZ5U05NTXhJS05rNkVlWFp6Xy1rbFFKY3JmUnV6b2R3eDdxMFZibmZoUjhvX3AwX1djaklXc0o3WDFiUUFJNm5kNnlUSnZRT001SGU0clM3Rk56dVlvZ1U5UEVaMWE4N2FxWklpSnNGQUFOZjhwaVhRUVR5X290aW1oMDZLdFBVb1BBZmpBM0NaYkRGdXdPNA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Eje21",
    "fecha": "2026-12-04T02:02:23.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Avanza la votación de la ley de rescate económico",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQy04czhfYzZlbW10NFp5Vm5MNjNvZkpXejNvNnNYYTBtdm1tMGVXWFFDc2pGTHJ5VmdQekVad2VSN25GOUViQmFmRWdyLXNtQTZ1UC1UZm1IRFlIZEJtSTZPTFh6c1dPT1p2OEhZWTJ0dHBGMWtTVmVaWUpveDdIN2d3?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQy04czhfYzZlbW10NFp5Vm5MNjNvZkpXejNvNnNYYTBtdm1tMGVXWFFDc2pGTHJ5VmdQekVad2VSN25GOUViQmFmRWdyLXNtQTZ1UC1UZm1IRFlIZEJtSTZPTFh6c1dPT1p2OEhZWTJ0dHBGMWtTVmVaWUpveDdIN2d3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Cámara de representantes",
    "fecha": "2026-12-04T01:31:04.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia el recorte burocrático más grande en la historia de Colombia: 24 billones de pesos",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzhlVmRWZDRsMjItSXZZZmtnX0dlemtwQmg2NVlNSV9nd01xbWtVRVJjbEVGOTdYM1FxNmJrSkRPSTJuUU10c0N6bFpJZUkyUmNGSk5vU21hbFIwaDByVVpPeU1wVnV4XzNNTXVMVDZucVUyMGFOVk1yU29CZEZvZnJqd0dOU296bGpRU2lJcjJvSk5kQmh1d2t0S003Q2dQQkJGOXVuZENIM2R3OVpHbFFPTWlRMEVJT3A1eDNpUU1ueE55akNnS3J3bnNwZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNbzhlVmRWZDRsMjItSXZZZmtnX0dlemtwQmg2NVlNSV9nd01xbWtVRVJjbEVGOTdYM1FxNmJrSkRPSTJuUU10c0N6bFpJZUkyUmNGSk5vU21hbFIwaDByVVpPeU1wVnV4XzNNTXVMVDZucVUyMGFOVk1yU29CZEZvZnJqd0dOU296bGpRU2lJcjJvSk5kQmh1d2t0S003Q2dQQkJGOXVuZENIM2R3OVpHbFFPTWlRMEVJT3A1eDNpUU1ueE55akNnS3J3bnNwZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La Gran Noticia",
    "fecha": "2026-12-04T00:55:13.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "'Hasta donde sea posible': Presidente De La Espriella lanza aviso a trabajadores con contrato por prestación de servicios",
-   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FNOHdkREoxb1RqZ2I4dFpSUkRBVHVZMnBWYXlzaHZWTzQtd1YwdGNYbk81TlloSGtPZm9nMmNMdDVadndxUnhTYTNRTlJuTU1uOGllYlZMaGVXVnJ0VEJvODQ4cjFZa2d2Z21nc3h3N2F3b0hlTUI2WFFvRTVoUVJ3bjlqRHdKblFYcTVZNnhZV1BvYlVhZUVtUWxGbnVvZGlJLVk5bnNoX1Q4U1VRQVRWUEd3RWM4ckhUQkl6b3lhbDV5MEphcnhVRTZjc0t0T256U1NUWDZ6NDVQdnZ3V2ZUVE03WVdCWVhiR1pjZnVyMXo1M3VaZXc4Mjk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNN1FNOHdkREoxb1RqZ2I4dFpSUkRBVHVZMnBWYXlzaHZWTzQtd1YwdGNYbk81TlloSGtPZm9nMmNMdDVadndxUnhTYTNRTlJuTU1uOGllYlZMaGVXVnJ0VEJvODQ4cjFZa2d2Z21nc3h3N2F3b0hlTUI2WFFvRTVoUVJ3bjlqRHdKblFYcTVZNnhZV1BvYlVhZUVtUWxGbnVvZGlJLVk5bnNoX1Q4U1VRQVRWUEd3RWM4ckhUQkl6b3lhbDV5MEphcnhVRTZjc0t0T256U1NUWDZ6NDVQdnZ3V2ZUVE03WVdCWVhiR1pjZnVyMXo1M3VaZXc4Mjk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "RED+ Noticias",
    "fecha": "2026-12-04T00:12:22.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de rescate, Gobierno logra que se nieguen ponencias que pedían hundirla",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTd2bFZfaTdCNWxpSlZ0eTNrMGJsdXh2VXpWU2VKdmFuc1pCcHhqVTlCOHh4ZC1qQ1daTWoyaGZIT1pwY2NvTGRnUk12YTQ0REM4NUVNeDNZNFoybm9aQWsxYzZNNEF4QndxcTNDMmxNeVU2Q0tuS1I0UEo5UzZKVkhYanlHUDV2MjRpVWtrWml3Rk1LQUp4WlQ1V21rQnFXYVVPM1JIaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNOTd2bFZfaTdCNWxpSlZ0eTNrMGJsdXh2VXpWU2VKdmFuc1pCcHhqVTlCOHh4ZC1qQ1daTWoyaGZIT1pwY2NvTGRnUk12YTQ0REM4NUVNeDNZNFoybm9aQWsxYzZNNEF4QndxcTNDMmxNeVU2Q0tuS1I0UEo5UzZKVkhYanlHUDV2MjRpVWtrWml3Rk1LQUp4WlQ1V21rQnFXYVVPM1JIaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La Opinión Cúcuta",
    "fecha": "2026-12-03T23:52:37.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Así es el recorte burocrático de 24 billones de pesos que propone el presidente De la Espriella",
-   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUUpqcGl3bTdsbG9Gb29CSldQbGhvbmcwM0Rzb251XzBIckhxMVlEZS1rNVlDekNHZktCbTZNdndPdkpGWXZCS0dGVTVDM1ozbkZyZklyWEc0OWFlQmowM0c0c3lZdFhSRXlMcWRaNzhYdGszSjlXeHJKa1RUSk9aTG1YSHlJWEFRMWQ4RC1HakVOekhaY1ZtMXZKUUw5M19qRWdVTTh5WHc0ZnhPLVN1d1g1NVpnZTZXckJxOGpQUFE0eDN3elF6Tmh1SU94N0xjWkl2a1lOMGdFdzdwZ2xmU0hHeGPSAfIBQVVfeXFMTUkxa0ZORW81eUFwdWNZVXRSSTl1LXdqRmc3cnhHSDA3TFZyRzNNcjFpdno1U3BianRkbUZqRVZYTmtjbkllcjRrVUs0UkduVEttUVJlb2FHREI5MFRUSXFmMkUtZTl0NU91dEdsU3ZYLU92alpFNThHdnZlREJfZFdVOGtzb09pQVFfSDRrNDZRN2JBZVJ0elZLcmc2RXptaEM5NndPUWw4c1RzTVc0a2lMb2ZFY1ZNWEwtMXNsazR4YzBiM1FqbVRsLVExeFV5b29hU2Frc2I2U0Z1Qml1LW5zOTdNeEFXTEgxbmd5YUxmc3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUUpqcGl3bTdsbG9Gb29CSldQbGhvbmcwM0Rzb251XzBIckhxMVlEZS1rNVlDekNHZktCbTZNdndPdkpGWXZCS0dGVTVDM1ozbkZyZklyWEc0OWFlQmowM0c0c3lZdFhSRXlMcWRaNzhYdGszSjlXeHJKa1RUSk9aTG1YSHlJWEFRMWQ4RC1HakVOekhaY1ZtMXZKUUw5M19qRWdVTTh5WHc0ZnhPLVN1d1g1NVpnZTZXckJxOGpQUFE0eDN3elF6Tmh1SU94N0xjWkl2a1lOMGdFdzdwZ2xmU0hHeGPSAfIBQVVfeXFMTUkxa0ZORW81eUFwdWNZVXRSSTl1LXdqRmc3cnhHSDA3TFZyRzNNcjFpdno1U3BianRkbUZqRVZYTmtjbkllcjRrVUs0UkduVEttUVJlb2FHREI5MFRUSXFmMkUtZTl0NU91dEdsU3ZYLU92alpFNThHdnZlREJfZFdVOGtzb09pQVFfSDRrNDZRN2JBZVJ0elZLcmc2RXptaEM5NndPUWw4c1RzTVc0a2lMb2ZFY1ZNWEwtMXNsazR4YzBiM1FqbVRsLVExeFV5b29hU2Frc2I2U0Z1Qml1LW5zOTdNeEFXTEgxbmd5YUxmc3c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Noticias Caracol",
    "fecha": "2026-12-03T23:48:25.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Presidente De la Espriella asegura que la reforma tributaria reduce impuestos a las empresas gracias a",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPelRFdEUyR0lObnY2QnJUM0pjX254Q2w2eTdnVk9jUV9HX1hQaF9KZFBXSUtWeGVlZUo3QTBwaVFXNm84WnhQMThnUWZrQnFDQTNHTHpTNXBoQ3FCZm5KQUEzN0pzSUJ5TmRjek5VMUNzTUl6YmI1SS1kTzhPX3JrdjhCXzMzaFVVYmthQ0VZdXZfV0pUTEt3NXZlanZqYU8zb3BWUjNVbmcwUmEyb1BGYTRlTnFYNjBDV1NyTnRUdFVBb1h3MF80SHNYV2hzVW1fRVVpQjZCNnRSYnVYV2fSAeMBQVVfeXFMTll2V0w2Uzk3NkRzQjk1eDhiOUVuQkVTQ1NTU1lKOXl2aEc4LVFWdkl2b0NEOHhpT2lXTXVjMTVadllYbmtDV1dYakVGVjZxOVc5NFVlRmRUaXV0b29ERHVLSThBX2NPR0ViN3ZHN2kwalJHQzQwM2V5R2kyOF81Y3RtZFlnd2xLR3Z3M2VZbWdwbjEwQVU3MnFXY0s1bUZycmpmRzVGOVVHWGVDdS14MzlENkdKN2RaSkJYaFdBb3czYmh5ejhtNHBma01XXzFBNldGUlhLUEtqa2xaVzFkS2JmWWs?oc=5",
+   "fuente": "Valora Analitik",
+   "fecha": "2026-12-03T23:34:39.000Z",
    "imagen": ""
   },
   {
@@ -859,52 +980,66 @@
   },
   {
    "titulo": "Presidente De la Espriella anuncia un recorte de $24 billones y lo condiciona a las facultades de la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDZtTUZWbkpVdDA2LTVRVkJ5R0pEa0FGbkpsV01FeUxUTGlrZVBJM0JWRG50R3NfRllXcVlMakN3WVNRV3RDcFBZd3FVRXVoS3kwZG00NE5CSmxtbGpObnFEVEl3TE9JNTF5cnFETGVrenVGckVidVZaWTJvWW1sM3dBNTRxVUlUU3NUTUxMczlFU3MzRHA0blU1Y2t5M2RyYWgtMWFCdVA3Tkg1bnpxSU1lQzJNbzNKMExhV1VQSUJNVEZ5UTl2Rg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQaDZtTUZWbkpVdDA2LTVRVkJ5R0pEa0FGbkpsV01FeUxUTGlrZVBJM0JWRG50R3NfRllXcVlMakN3WVNRV3RDcFBZd3FVRXVoS3kwZG00NE5CSmxtbGpObnFEVEl3TE9JNTF5cnFETGVrenVGckVidVZaWTJvWW1sM3dBNTRxVUlUU3NUTUxMczlFU3MzRHA0blU1Y2t5M2RyYWgtMWFCdVA3Tkg1bnpxSU1lQzJNbzNKMExhV1VQSUJNVEZ5UTl2Rg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Ecos del Combeima",
    "fecha": "2026-12-03T23:30:11.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella proyecta recortar gastos burocráticos por más del 1 % del PIB colombiano",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPb2NIcFJLVk1EdHNBRklTSHczT2V0eTJiZkN0WXhqR1FDSzRSdUFreFpYZXpxY3dDLUYtMnNzTWYxNVhqakdFb1hPQUZCMVd2eVNPRy1NYzZLeXhXdEktcTB1OXgyMUg4cG9aSDJMaF8zOGpqQmNuOEdmeEprSG11d0NiNG5paU9MaldwMHFZTzc1SHNaSFRZSDBPaTJHUUdiM3BRUFd4UUE3eHVNSF9wZDVNTW1lOFk?oc=5",
+   "fuente": "El Nuevo Diario",
+   "fecha": "2026-12-03T23:24:57.000Z",
    "imagen": ""
   },
   {
    "titulo": "Presidente Abelardo de la Espriella propone recorte burocrático condicionado a facultades en la ley de rescate económico",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZjFMVGJ2XzVmU0djV1c0Z3c5YWdSdm1QaFA0Y19kRTJrZjliZVNDeDN5X1N3RWpURHRoZ0ZoQ0xBRFMyZHhlZmZJVE56MDRMOEtHLWdMT2s2MkM5dEVQRElYRV9BQTNVVVlpTjF2QnVlSUZXdFV3XzN2QURmcktia3Jldng3QUs5NlUxaU5OaEt1NS00MlZiUjBVT012bHhhd1RIMXptNWVJR3FhUmVaUmdzWjAyS0lfOFFlZEl1MEVCSlh2T0lRN3BR0gHPAUFVX3lxTE1jY3RtUFRCWlp1RW9vRjkzcmhMSnROb1VFdGltUzAxUjBkMnI1bFZaVGVjN3N1cWZtRXdDT3V3aFJMZFM4bWlaWENBdThVUlRZX3p4LUg2dlNEdEYtQnowbG4xM2o3UHA5NXRjWF94SFUxYU4wQ2xqUnRvVkpBb0lpSGRrQ29USW1SQk1KX2Ric2ttR1BOVWRhTkFlTVMxQzVjaTMtU0VmUTZIQWN5ZUY1WThKVXpjWVR2anAyekJvbjN6MjY5Y2U5UG92dzI3aw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZjFMVGJ2XzVmU0djV1c0Z3c5YWdSdm1QaFA0Y19kRTJrZjliZVNDeDN5X1N3RWpURHRoZ0ZoQ0xBRFMyZHhlZmZJVE56MDRMOEtHLWdMT2s2MkM5dEVQRElYRV9BQTNVVVlpTjF2QnVlSUZXdFV3XzN2QURmcktia3Jldng3QUs5NlUxaU5OaEt1NS00MlZiUjBVT012bHhhd1RIMXptNWVJR3FhUmVaUmdzWjAyS0lfOFFlZEl1MEVCSlh2T0lRN3BR0gHPAUFVX3lxTE1jY3RtUFRCWlp1RW9vRjkzcmhMSnROb1VFdGltUzAxUjBkMnI1bFZaVGVjN3N1cWZtRXdDT3V3aFJMZFM4bWlaWENBdThVUlRZX3p4LUg2dlNEdEYtQnowbG4xM2o3UHA5NXRjWF94SFUxYU4wQ2xqUnRvVkpBb0lpSGRrQ29USW1SQk1KX2Ric2ttR1BOVWRhTkFlTVMxQzVjaTMtU0VmUTZIQWN5ZUY1WThKVXpjWVR2anAyekJvbjN6MjY5Y2U5UG92dzI3aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Pulzo",
    "fecha": "2026-12-03T23:20:45.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "“Pueden facilitar el derroche y la corrupción”: De la Espriella pide facultades para recortar 24 billones de pesos en nómina, OPS y transferencias",
-   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVkdscnZtaFhEV0kyUm9uaVp0OUlpb2ttYTBmb3JjcWZYWDMxa0ZzWWMybjlDRUZXc2lEMVl2R2xfeTAyQmI1cDZrVkp1bUlWbl9fZGxvZjA5N19iSkdEeGVPZlM0cXRUTUFtd1hqY1N0dHA3anRuajJTNVZXb1Y1a0Nwd3RiOVhrNm1vTVJmM012VUczdFFqa2JlNUJZRTJrRTkwTW9Ib2h5RFBFcnNhV01JVjV5OVQ1NGFwREJWdEFZX2NDM2FIQ1A3TFBpTFltbzhUenZObG94MzhRVHRDVm9iUC15TjNXNlBVSE9ycXZ5d05MOXZZU3lQZU1Fa1M3TkhId1VJU3JrdHl6NGU1akpqU0dlRXRORjk40gGbAkFVX3lxTFBpWHVsd09MdGxhUUhtTmRfNTJBVElnanVxYXlpVmlXcW9maWpPNVh1VVF4ejM1WGxRX2pJODM3R1JHTGZOMndTY1BPVWFJdUdSRHJpVXE1aWpEdm5MOXdnNFl3TzEtTUxoUlY5Q2ZpOE9TaGlZbmZ3YjVwNzVBY0N2M1M5X2d4SFAxaDBSYUVzZm02X05yTHhURXBPdE5hS3lYQTVQbjZWV3lXSWRqSlhnODRfdE91Qno2VHh2cDNiQl96UmJhLWxybXlNVzhNakxNVjVBYml5aTVoMGMxMGY1czRhSzFZYU1FSzJQZEktcUhVd25sM0VOY0VWbi1fRTVZVTdfSHpheFZsMzhRanZ6Z2V1QnFLUnNhNUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPVkdscnZtaFhEV0kyUm9uaVp0OUlpb2ttYTBmb3JjcWZYWDMxa0ZzWWMybjlDRUZXc2lEMVl2R2xfeTAyQmI1cDZrVkp1bUlWbl9fZGxvZjA5N19iSkdEeGVPZlM0cXRUTUFtd1hqY1N0dHA3anRuajJTNVZXb1Y1a0Nwd3RiOVhrNm1vTVJmM012VUczdFFqa2JlNUJZRTJrRTkwTW9Ib2h5RFBFcnNhV01JVjV5OVQ1NGFwREJWdEFZX2NDM2FIQ1A3TFBpTFltbzhUenZObG94MzhRVHRDVm9iUC15TjNXNlBVSE9ycXZ5d05MOXZZU3lQZU1Fa1M3TkhId1VJU3JrdHl6NGU1akpqU0dlRXRORjk40gGbAkFVX3lxTFBpWHVsd09MdGxhUUhtTmRfNTJBVElnanVxYXlpVmlXcW9maWpPNVh1VVF4ejM1WGxRX2pJODM3R1JHTGZOMndTY1BPVWFJdUdSRHJpVXE1aWpEdm5MOXdnNFl3TzEtTUxoUlY5Q2ZpOE9TaGlZbmZ3YjVwNzVBY0N2M1M5X2d4SFAxaDBSYUVzZm02X05yTHhURXBPdE5hS3lYQTVQbjZWV3lXSWRqSlhnODRfdE91Qno2VHh2cDNiQl96UmJhLWxybXlNVzhNakxNVjVBYml5aTVoMGMxMGY1czRhSzFZYU1FSzJQZEktcUhVd25sM0VOY0VWbi1fRTVZVTdfSHpheFZsMzhRanZ6Z2V1QnFLUnNhNUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "NTN24",
    "fecha": "2026-12-03T23:20:37.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella anuncia recorte burocrático de $24 billones",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGJUSFY4TFBLTGc4Q3BpM0VheTU1U01qMHp6ZmtjYlIwU1Z3VzBDeHF0WjUyOTdmOS13Q05mUVNuRE9wM2tKM3R1elMtS1F6bFRsR25GUE9MblBOa3VleDNFendyRTkzVUJUelA0VlpVMFJtNlg0R1k1VmFvaEFSSkNvSFZtNFFVV1huLTlPRVdxejNTb3Fldm1PcWY4ZVpL?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOWGJUSFY4TFBLTGc4Q3BpM0VheTU1U01qMHp6ZmtjYlIwU1Z3VzBDeHF0WjUyOTdmOS13Q05mUVNuRE9wM2tKM3R1elMtS1F6bFRsR25GUE9MblBOa3VleDNFendyRTkzVUJUelA0VlpVMFJtNlg0R1k1VmFvaEFSSkNvSFZtNFFVV1huLTlPRVdxejNTb3Fldm1PcWY4ZVpL?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario La Libertad",
    "fecha": "2026-12-03T23:08:16.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo De La Espriella anunció el mayor recorte burocrático de la historia de Colombia",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2JhZndoMUd2Y1Y5TlRJTVZyUVp1OW00aGRUclo2cVlsSFVpN1NaRjNyN0lVa01wdWx2Wi1HM29ESElNU0xFVnRqTm9KdHFwZFJKdTdyZHgyV2NfSER3N0hnMEtTVW9ndFJtR01UQjNXNzB0cWplNjcwTDRlQ0hURkd3NmRFWDhIajVuamRvSUF0Y2s2aFNfSnRLMGhySDBKd2IzSTNtQ19KeWwzOEhLQVd3ejh5RHJuQkdJVWZCdjNjdW5O?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxON2JhZndoMUd2Y1Y5TlRJTVZyUVp1OW00aGRUclo2cVlsSFVpN1NaRjNyN0lVa01wdWx2Wi1HM29ESElNU0xFVnRqTm9KdHFwZFJKdTdyZHgyV2NfSER3N0hnMEtTVW9ndFJtR01UQjNXNzB0cWplNjcwTDRlQ0hURkd3NmRFWDhIajVuamRvSUF0Y2s2aFNfSnRLMGhySDBKd2IzSTNtQ19KeWwzOEhLQVd3ejh5RHJuQkdJVWZCdjNjdW5O?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "qpasó",
    "fecha": "2026-12-03T23:07:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella sale en defensa de la Ley de Rescate y anuncia un recorte de 24 billones",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1hxSWtEM1VWR0JJWHhtaTNoUXRWVXBaQ090TXU1OTZDN0xCV2RNTVRRV0RfOGdCaFNpRGh1TlBNTXBZaU83R001eXo5Q3BiSEROSi1scUtJT3Z3QlYzM1BBZW9NZHh5UXZYTlBSc0xqdk4tWEk0ZmZMeHRVWFkxaGJXOWlUSGREXzVSSnVLck10OG04dG5YblAtdnh3V1ZSdlV6TXhPeExYeld4RHRmLXNqT09jc09fZm1paERR?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNb1hxSWtEM1VWR0JJWHhtaTNoUXRWVXBaQ090TXU1OTZDN0xCV2RNTVRRV0RfOGdCaFNpRGh1TlBNTXBZaU83R001eXo5Q3BiSEROSi1scUtJT3Z3QlYzM1BBZW9NZHh5UXZYTlBSc0xqdk4tWEk0ZmZMeHRVWFkxaGJXOWlUSGREXzVSSnVLck10OG04dG5YblAtdnh3V1ZSdlV6TXhPeExYeld4RHRmLXNqT09jc09fZm1paERR?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Irreverente",
    "fecha": "2026-12-03T22:59:46.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella anunció un recorte de $24 billones en el Estado y condicionó ejecución a las facultades de la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDlBVFZRVWdkZ3R3WldOd18xcHVHZ3I1c2RuTWZMbi1BZUNEcnhYRHZ4NmQwOTZuSkdXY09LMV9hdWJiWjA3eWREWnFxLWhMQ1V3VE82STR4cU9Wb2RYaFNralJkd2ZEZUtwYlppMlF1NGc3SnRJVmpQbEFER3Bqc0ZOMm95dkwyc2Rab0h5VlFuOE5yN01mcXdMQzZNUjVBcUpqREVsMzB5ckd0Z0ZHLTR6NUE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZDlBVFZRVWdkZ3R3WldOd18xcHVHZ3I1c2RuTWZMbi1BZUNEcnhYRHZ4NmQwOTZuSkdXY09LMV9hdWJiWjA3eWREWnFxLWhMQ1V3VE82STR4cU9Wb2RYaFNralJkd2ZEZUtwYlppMlF1NGc3SnRJVmpQbEFER3Bqc0ZOMm95dkwyc2Rab0h5VlFuOE5yN01mcXdMQzZNUjVBcUpqREVsMzB5ckd0Z0ZHLTR6NUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "IFM Noticias",
    "fecha": "2026-12-03T22:52:28.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de ajuste fiscal: De La Espriella anuncia recorte de $24 billones",
@@ -915,66 +1050,75 @@
   },
   {
    "titulo": "Abelardo De La Espriella anuncia recorte de gasto público por $24 billones y detalla cambios tributarios de la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPODh3SE5IRFpMVk9vQnY1UlphUGN5TEtkZ2RRWEdJZktqZldUS01CNDBfVGZVOHZxTldIbGRfZVRPaXVIUUpZOUhtb19pY2FUQmJLLVVpRzViWks5UDVmVVp6U3puUUVnUlJlSjlneTNWc3NPWWhZSC1mR0c5aTNGY0lKM0I1RkZLcjlJSW5vRkhEUnJIUXViREtrTVlGTWt0ODB2RUthekZsYS1hTnVyQTBCY0dHSE1Bd0s5YldkbGFGRk9WZzlyNl9hLVVtSFVTWFpJN2VDWm9qSDZvVUtmRDdtNWtwNjhiYjA0LUpKZ19rc2xCcTNTUA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPODh3SE5IRFpMVk9vQnY1UlphUGN5TEtkZ2RRWEdJZktqZldUS01CNDBfVGZVOHZxTldIbGRfZVRPaXVIUUpZOUhtb19pY2FUQmJLLVVpRzViWks5UDVmVVp6U3puUUVnUlJlSjlneTNWc3NPWWhZSC1mR0c5aTNGY0lKM0I1RkZLcjlJSW5vRkhEUnJIUXViREtrTVlGTWt0ODB2RUthekZsYS1hTnVyQTBCY0dHSE1Bd0s5YldkbGFGRk9WZzlyNl9hLVVtSFVTWFpJN2VDWm9qSDZvVUtmRDdtNWtwNjhiYjA0LUpKZ19rc2xCcTNTUA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Forbes Colombia",
    "fecha": "2026-12-03T22:41:19.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia recorte de $24 billones en gasto público y plantea reducir la nómina estatal en 20%",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXFRTkJyRHlqU2NzZjZaMm1QRVBNa1ZKQ3RKWXR0M25qM1gtdWltbm9yN2dKSmpKVkFHNGxaYVB1LXVHeUM5YktIcDl2dXpWMEl3WnFSOXY1TWhfYlloc254cklCZ0JLbGJuaTdQcDQ5emkyTmo5aFVwRlVVTXpVSWMyY1RiRjlhZXUwcXo3aDNDZ3pKZjBIVmdWTFR0TXJHSDJ4RGotT2hVWGpwN1hqdS1KWS1FWlZ5WUUxUUd6c1BaN0hvd3VLQWg3VDBVZw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOVXFRTkJyRHlqU2NzZjZaMm1QRVBNa1ZKQ3RKWXR0M25qM1gtdWltbm9yN2dKSmpKVkFHNGxaYVB1LXVHeUM5YktIcDl2dXpWMEl3WnFSOXY1TWhfYlloc254cklCZ0JLbGJuaTdQcDQ5emkyTmo5aFVwRlVVTXpVSWMyY1RiRjlhZXUwcXo3aDNDZ3pKZjBIVmdWTFR0TXJHSDJ4RGotT2hVWGpwN1hqdS1KWS1FWlZ5WUUxUUd6c1BaN0hvd3VLQWg3VDBVZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario del Norte",
    "fecha": "2026-12-03T22:37:51.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia recorte burocrático de $24 billones: eliminará contratos \"corbata\" y reducirá la nómina estatal",
-   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHdTaGcySWxYeFJuYTlWRGJUdnI5VllaU3d2a2dfNWphRjJsMV91OEwwYldBTjA4YWdibkxJd2U2RWRDYjRlbk5FeEhtN2djVmdZTW9MSzJ4bUhFSS1DU0p1ODZJdmhZYmJ4R3NaVVlZMTRaOXp6LVVyRmtSSzRYZE5QRk0xOFhuTkE0OEs5UldxclZZ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZHdTaGcySWxYeFJuYTlWRGJUdnI5VllaU3d2a2dfNWphRjJsMV91OEwwYldBTjA4YWdibkxJd2U2RWRDYjRlbk5FeEhtN2djVmdZTW9MSzJ4bUhFSS1DU0p1ODZJdmhZYmJ4R3NaVVlZMTRaOXp6LVVyRmtSSzRYZE5QRk0xOFhuTkE0OEs5UldxclZZ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "RTVC Noticias",
    "fecha": "2026-12-03T22:31:51.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Así será el recorte burocrático de Abelardo de la Espriella para recuperar $24 billones",
-   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFBxdWI5YUUzNVlnWnBqMmlINnhaWUJLQURoQ3FidjZxVnBscXNWSkphMTdrNlQ3VHA5LVBOUDRBMXAxX05tMzllNHBkYnRSclpKWVJ4SEhPTEowRFVKbTNzLWhhbHFObGhKd3dFZGd4V2hwY0xxVTVRX0JFSW9WWW53d1hUbzhaMUNJNHdkcWFadlZ4QW1KbFVaODdoaS1pNFJ6cFZJVWxhYTVJblZTU1MyTmlGS2YyOWVVaW9fZ0d0ajFyRElMZ0hOY9IBywFBVV95cUxPZVp3VFNfdWxiVjA4ZlVQNXRST3c0QjZxbWlkc1BKck1fOVJCdmJ6emlDdlhRUjVseXY5cWNHV3RrUkZZWGFQMFVJZUxIbkhIU3JUXzYyM2x4eDFSTjlqVWxfamk0Q1B6UjBnSnVUUVBIeVFnVU1tS3NRRmZ0OVRXWmN2Tlh4YkpCb3dtWmplUmhmZnQtRUJ2OFhYOXZXVUhiTjU3UjFQcHVBakNRZWpzeHozdUJfNXM2b0NNUWJ0Um4tSUFVNkNvOUNhaw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPTFBxdWI5YUUzNVlnWnBqMmlINnhaWUJLQURoQ3FidjZxVnBscXNWSkphMTdrNlQ3VHA5LVBOUDRBMXAxX05tMzllNHBkYnRSclpKWVJ4SEhPTEowRFVKbTNzLWhhbHFObGhKd3dFZGd4V2hwY0xxVTVRX0JFSW9WWW53d1hUbzhaMUNJNHdkcWFadlZ4QW1KbFVaODdoaS1pNFJ6cFZJVWxhYTVJblZTU1MyTmlGS2YyOWVVaW9fZ0d0ajFyRElMZ0hOY9IBywFBVV95cUxPZVp3VFNfdWxiVjA4ZlVQNXRST3c0QjZxbWlkc1BKck1fOVJCdmJ6emlDdlhRUjVseXY5cWNHV3RrUkZZWGFQMFVJZUxIbkhIU3JUXzYyM2x4eDFSTjlqVWxfamk0Q1B6UjBnSnVUUVBIeVFnVU1tS3NRRmZ0OVRXWmN2Tlh4YkpCb3dtWmplUmhmZnQtRUJ2OFhYOXZXVUhiTjU3UjFQcHVBakNRZWpzeHozdUJfNXM2b0NNUWJ0Um4tSUFVNkNvOUNhaw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Noticias RCN",
    "fecha": "2026-12-03T22:30:49.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo anuncia recorte burocrático de $24 billones y reducción del 20 % de la nómina del Gobierno",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOC1ncEhuSTg3R3dTWVNyczdzQllCN1RFOW9TeC1BdmprX3NoRjhjb29IUHJBb0dONmtfekc3ZDRqdWZIWlRDQTNGMm1Yc1NYVWxVazdLQnh0M1lVaVhyWFhCbnJsMklMVHBnaHU0ZW1FR0lXQVJBQjZ6RG1VQi0yNGRWVU9HZ05fQ1BZRUtfbml4bUcyOFZhRUk2bjlMcXNCUDdKUVlCNWMyZWx5WHk3c05YZmZFYWQ0RURyOUhLOExwbWs?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNOC1ncEhuSTg3R3dTWVNyczdzQllCN1RFOW9TeC1BdmprX3NoRjhjb29IUHJBb0dONmtfekc3ZDRqdWZIWlRDQTNGMm1Yc1NYVWxVazdLQnh0M1lVaVhyWFhCbnJsMklMVHBnaHU0ZW1FR0lXQVJBQjZ6RG1VQi0yNGRWVU9HZ05fQ1BZRUtfbml4bUcyOFZhRUk2bjlMcXNCUDdKUVlCNWMyZWx5WHk3c05YZmZFYWQ0RURyOUhLOExwbWs?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La Nación.com.co",
    "fecha": "2026-12-03T22:28:51.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella anuncia recorte de 20 % en puestos públicos y ajustes a impuestos de empresas",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWxSOWx3eGRkVnNuQWpZWVd6T2NiQjNYdDNtWTBhajRMeHRlRnV4cUVNMFVVa0YyQTh5Z2k1TzRseTh0VDFvZ2xXZThNNjVNbW1WT0N6ZnBsOTJTeVFkczRTNnJZQTFsMUc4VmNvMGk0Yms0UkNWcnZnTlR2QlBsUzZoZEhoQndGWTBPcU83QUxOZ0lJUTF3X3dtWVZkUE4zYUVjVmJzYTlYdFR1T3Q1TkNVeEk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUWxSOWx3eGRkVnNuQWpZWVd6T2NiQjNYdDNtWTBhajRMeHRlRnV4cUVNMFVVa0YyQTh5Z2k1TzRseTh0VDFvZ2xXZThNNjVNbW1WT0N6ZnBsOTJTeVFkczRTNnJZQTFsMUc4VmNvMGk0Yms0UkNWcnZnTlR2QlBsUzZoZEhoQndGWTBPcU83QUxOZ0lJUTF3X3dtWVZkUE4zYUVjVmJzYTlYdFR1T3Q1TkNVeEk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Colombia.com",
    "fecha": "2026-12-03T22:23:14.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Cambio en pago obligatorio de colombianos con contrato de prestación de servicios: Gobierno De La Espriella va más allá de recorte",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3Bob3RhUzYxZHV6UV9ZaHpqV0tJY3RQdS1UaUtJc2Q0eDZ0ZHhleFJZRVh3Qmx5VHpoMFhFNkljODlCSFZlZTYyaFRQNFFBbFZUZWdLY3QxMFBaWnBYNGd4WS1ubC13ZC1DbGJKTW1XVlhYVS1pQ3RpTV9mUjB0Q2habXlQR0RFdDZLd0NpWVhoMTRqbkcwb0t6NFd4Y01Wa0V6T1BJTkwtZXFDRThadzgtUWNiMzRhakdGLVNmN2p2MjRKZTBjTW5mZGFxODNiNlZ2ZzhLZkYxWWdBRV9WazBtWUlCS1dvSTl4M0hWS28wU18tTDM4V2YwbVB0TmVHcm9VWUpBRTZqV00?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxOV3Bob3RhUzYxZHV6UV9ZaHpqV0tJY3RQdS1UaUtJc2Q0eDZ0ZHhleFJZRVh3Qmx5VHpoMFhFNkljODlCSFZlZTYyaFRQNFFBbFZUZWdLY3QxMFBaWnBYNGd4WS1ubC13ZC1DbGJKTW1XVlhYVS1pQ3RpTV9mUjB0Q2habXlQR0RFdDZLd0NpWVhoMTRqbkcwb0t6NFd4Y01Wa0V6T1BJTkwtZXFDRThadzgtUWNiMzRhakdGLVNmN2p2MjRKZTBjTW5mZGFxODNiNlZ2ZzhLZkYxWWdBRV9WazBtWUlCS1dvSTl4M0hWS28wU18tTDM4V2YwbVB0TmVHcm9VWUpBRTZqV00?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "RED+ Noticias",
    "fecha": "2026-12-03T22:14:38.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo De La Espriella anuncia recorte de billones",
-   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92RElHRnJ2Q1R1X05SM0NPZE40OUhGMk5Wb2l4OTNnU2F2dFZfVzZQLTlSSW80aFEzY3gxekwyVktZX3NJZWtlbFppQ0R3b1owNVd2YkxVUFpxU1FaZGZSbGtHRGxrMlZ5eF9OckQ1WnA2bDhpRk1Oc1ZzalFuQQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE92RElHRnJ2Q1R1X05SM0NPZE40OUhGMk5Wb2l4OTNnU2F2dFZfVzZQLTlSSW80aFEzY3gxekwyVktZX3NJZWtlbFppQ0R3b1owNVd2YkxVUFpxU1FaZGZSbGtHRGxrMlZ5eF9OckQ1WnA2bDhpRk1Oc1ZzalFuQQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Estrella Digital Colombia",
    "fecha": "2026-12-03T22:12:40.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella anuncia recorte burocrático de COP 24 billones: así se distribuiría",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTlqWmRnUjQ1TXpzM1NnRGotRUVMV0tJc2poQjZ2OTNTbXZhY1hlNkpvVkNJM2ZmTkliMWdsZHF4U2dZOEo0bXlKRWh2UmpVWW9yd01wMVJtaGN3c2dPaTk3NFhjeWNRZUJ5OXFFc3ZBZkRGdnI0ZHppS0c5Zl9yaUQxSGpzVVFROUlUZDdNMi1MMzIzaVdsVmlzZy1FVEIwT25JYk16RWRXTU1saklHNlNGVVR5WEx3ZHVqZUVB0gHSAUFVX3lxTE1felFXRk42TFVhOTlndm9nRTMxckFTSGNQRjMyVUxwUmZIYUgxRTJNSm51d3JHWENrNmZqV09SczdaTkRWdHY2b3h3eENpME1IX3lub3hTUmlfUEZaZDN3MS1Tc0tSbzhoT01xMVFUOVVlNDQ3al9HV0JERmJZZEZma1FyQ21tMU9SdEh0aTNNZV8tN3N3RFlXeFdNcHE5UHg2QnZEZGNTWnMya3JLMTNjWUhqcGhRUEhHU3FUaGhacFFoc1JUYm0yUGZDT3VlQ2VUdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPVTlqWmRnUjQ1TXpzM1NnRGotRUVMV0tJc2poQjZ2OTNTbXZhY1hlNkpvVkNJM2ZmTkliMWdsZHF4U2dZOEo0bXlKRWh2UmpVWW9yd01wMVJtaGN3c2dPaTk3NFhjeWNRZUJ5OXFFc3ZBZkRGdnI0ZHppS0c5Zl9yaUQxSGpzVVFROUlUZDdNMi1MMzIzaVdsVmlzZy1FVEIwT25JYk16RWRXTU1saklHNlNGVVR5WEx3ZHVqZUVB0gHSAUFVX3lxTE1felFXRk42TFVhOTlndm9nRTMxckFTSGNQRjMyVUxwUmZIYUgxRTJNSm51d3JHWENrNmZqV09SczdaTkRWdHY2b3h3eENpME1IX3lub3hTUmlfUEZaZDN3MS1Tc0tSbzhoT01xMVFUOVVlNDQ3al9HV0JERmJZZEZma1FyQ21tMU9SdEh0aTNNZV8tN3N3RFlXeFdNcHE5UHg2QnZEZGNTWnMya3JLMTNjWUhqcGhRUEhHU3FUaGhacFFoc1JUYm0yUGZDT3VlQ2VUdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Espectador",
    "fecha": "2026-12-03T22:11:40.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella anunció recorte de $ 24 billones y tiemblan más de un millón de empleados en 2027",
@@ -986,10 +1130,11 @@
   },
   {
    "titulo": "'Que no cunda el pánico': De La Espriella anuncia recorte de $24 billones al Estado y otros cambios económicos",
-   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN1ZUWEFXZWhRZWhXQmJ4NXZhQmpQMTJ3Z2ZkWi1GRUNVUmxMcHN0elR3bXdFa2RhMDJyN1lCSGZzSnluTEoyT3FKb2NteUFqRk51YjdOcWlTR1dENG9NdVNGaDZ0UUZUN05sTkJJS1FzNV80cDVkbUVPQ1N0dF91bXZxMm9BQi1sRWVCVWZpbXd3NFJEOHlPcFRZcHpoengtaEVkRlN5VFdySXJWTUZfc1h6TkkzX0xIXzdvNVI2WWpIU3JzalA1RXdFMHhpSHpwLUhCSWNMMW51cHYwamZraVlxaThtOWZJLWFYT2Rn0gHzAUFVX3lxTE5tUG9BQlUzekFmaWdqMG90S0dqSjR6ZnRhWktkWnBMSUQ1RklJeFk2ZEk2Ukd0YUU1SDRBdDVPVXJoWVA1UUNwVDVIb3RWWWFkY2QyUWw5M0MwRTF1aDlzMkduZWc0dWo1cWJXMnlUZTVFcEM2eFdKWFM3S21jMkZPOVRjY1VreEtBN2hkY2pQSk9PUEtiZTVDMEMyX29PUXdUbWQwb2dLVkF0Q0l5VVBBUjZBQmFRQlYxUnl6SUNOWDNlTXNuWWRaaHdIaU5ucFhvTUQ2bzVNcEZQdEJoaGV0Zk1zSGdhSktRR2hwQjhrazZmMA?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPN1ZUWEFXZWhRZWhXQmJ4NXZhQmpQMTJ3Z2ZkWi1GRUNVUmxMcHN0elR3bXdFa2RhMDJyN1lCSGZzSnluTEoyT3FKb2NteUFqRk51YjdOcWlTR1dENG9NdVNGaDZ0UUZUN05sTkJJS1FzNV80cDVkbUVPQ1N0dF91bXZxMm9BQi1sRWVCVWZpbXd3NFJEOHlPcFRZcHpoengtaEVkRlN5VFdySXJWTUZfc1h6TkkzX0xIXzdvNVI2WWpIU3JzalA1RXdFMHhpSHpwLUhCSWNMMW51cHYwamZraVlxaThtOWZJLWFYT2Rn0gHzAUFVX3lxTE5tUG9BQlUzekFmaWdqMG90S0dqSjR6ZnRhWktkWnBMSUQ1RklJeFk2ZEk2Ukd0YUU1SDRBdDVPVXJoWVA1UUNwVDVIb3RWWWFkY2QyUWw5M0MwRTF1aDlzMkduZWc0dWo1cWJXMnlUZTVFcEM2eFdKWFM3S21jMkZPOVRjY1VreEtBN2hkY2pQSk9PUEtiZTVDMEMyX29PUXdUbWQwb2dLVkF0Q0l5VVBBUjZBQmFRQlYxUnl6SUNOWDNlTXNuWWRaaHdIaU5ucFhvTUQ2bzVNcEZQdEJoaGV0Zk1zSGdhSktRR2hwQjhrazZmMA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Portafolio.co",
    "fecha": "2026-12-03T22:07:06.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente Abelardo De La Espriella anuncia un recorte de 24 billones: 'Para materializarlos, necesito las facultades de la Ley de Rescate Económico'",
@@ -1016,101 +1161,115 @@
   },
   {
    "titulo": "De la Espriella anuncia que hará \"el recorte burocrático más grande de la historia de Colombia\"",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkFKcnl5OWMzMG50YXI2aVc4VlRNMGVqOGpwcldJQ2Q0SnlnU3pxbTZ1ZFdLM3BKNVo1SEN4RVJ3RFk1WjE5Q2lVOHNJMzB4cFlBTnd4cFdOVVoxN1lRRDA2cG9ETl9kekJUY0hVdnA4cmNlbFF0bUJ6ZFYxNTh5RUt1SDNYclppUDRYSmVGV3B0VWdOSzhmYk5Vb2U4VVo0R014T1k2eG0ySG94MkltNm4tUnFYRUg5?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVkFKcnl5OWMzMG50YXI2aVc4VlRNMGVqOGpwcldJQ2Q0SnlnU3pxbTZ1ZFdLM3BKNVo1SEN4RVJ3RFk1WjE5Q2lVOHNJMzB4cFlBTnd4cFdOVVoxN1lRRDA2cG9ETl9kekJUY0hVdnA4cmNlbFF0bUJ6ZFYxNTh5RUt1SDNYclppUDRYSmVGV3B0VWdOSzhmYk5Vb2U4VVo0R014T1k2eG0ySG94MkltNm4tUnFYRUg5?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "impactonews.co",
    "fecha": "2026-12-03T21:56:31.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella urge facultades para recorte de $24 billones en burocracia",
-   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3RLdkp6YVpzU09DdVRlVG1TWmluU2NPOElnN2JlUFdWYnNhLUJ1a21pNmFaVnppYUFVQlpSNGd6Q0EzQmM4c0FJYmZDMzlPNGVVUW44V1hIeEJmYjZwZDc0RFoxemhwWldZcWFGaHRtNW0xalJrM25zTDFmRFJzelExbEUzTC1NMFNxaHBCNGthYm5yaUJwdUhMS2RZUUd1RnE2YWxsLW95SVFPMW9rc0xDMHotZS1x?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOR3RLdkp6YVpzU09DdVRlVG1TWmluU2NPOElnN2JlUFdWYnNhLUJ1a21pNmFaVnppYUFVQlpSNGd6Q0EzQmM4c0FJYmZDMzlPNGVVUW44V1hIeEJmYjZwZDc0RFoxemhwWldZcWFGaHRtNW0xalJrM25zTDFmRFJzelExbEUzTC1NMFNxaHBCNGthYm5yaUJwdUhMS2RZUUd1RnE2YWxsLW95SVFPMW9rc0xDMHotZS1x?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "RADIO HOY",
    "fecha": "2026-12-03T21:53:14.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente De La Espriella anuncia recorte burocrático de $24 billones ¿En qué sectores?",
-   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTVQeWdLSjJ2N0FIX29iZmhhMy0zOWtFd0dfZ25NYnNSOVd4X1M0TUJrSjYydGFGUFRXc3FpT3g5Y0NvNFNZMGRxNjdLbFI0di1ScF9Nc3pyM0czNDV2ZUJQRFJCUmxVN2tkWkswUDlYX1hDaDNUYXZMVzNVeTlCLWt0Z1FONmFObHNnUERrR2ZCNXFMaTBIbXVvMXU3NHBNbFJwQ0x2emV0ZEE3Rnk3UzVQQUprQ1doR0NOTTlHWHJkZXVf0gHKAUFVX3lxTE5UWFJweGs2X0ZKSDBObzJTTW13VVRDWFR4MkJObXRJRDBfc0llUjNDeHNJdUtNN2wtVEZXMlJEYV9vREtZOXUyV04yMGE3NTdaR3ZKOHFOOGJGRjFwUWdSNHJETXpRQnBpUkx6NkhDWVlodUtCejlLTWt6a3phRzRqaWJMZWlMUjF0Mmx5VnRFTzJTYnprMUpTLVZVTzVLb0lPOVdwa2hVRFV4VGQ4OXBPSERQV2dKcklDWXhGc1ZBd0NfVVVIVVhYd3c?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORTVQeWdLSjJ2N0FIX29iZmhhMy0zOWtFd0dfZ25NYnNSOVd4X1M0TUJrSjYydGFGUFRXc3FpT3g5Y0NvNFNZMGRxNjdLbFI0di1ScF9Nc3pyM0czNDV2ZUJQRFJCUmxVN2tkWkswUDlYX1hDaDNUYXZMVzNVeTlCLWt0Z1FONmFObHNnUERrR2ZCNXFMaTBIbXVvMXU3NHBNbFJwQ0x2emV0ZEE3Rnk3UzVQQUprQ1doR0NOTTlHWHJkZXVf0gHKAUFVX3lxTE5UWFJweGs2X0ZKSDBObzJTTW13VVRDWFR4MkJObXRJRDBfc0llUjNDeHNJdUtNN2wtVEZXMlJEYV9vREtZOXUyV04yMGE3NTdaR3ZKOHFOOGJGRjFwUWdSNHJETXpRQnBpUkx6NkhDWVlodUtCejlLTWt6a3phRzRqaWJMZWlMUjF0Mmx5VnRFTzJTYnprMUpTLVZVTzVLb0lPOVdwa2hVRFV4VGQ4OXBPSERQV2dKcklDWXhGc1ZBd0NfVVVIVVhYd3c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Canal 1 En vivo",
    "fecha": "2026-12-03T21:52:10.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "“Que no cunda el pánico”: De La Espriella anuncia recorte de 24 billones",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50Q0VtWHNDcHQtdVFQekpINkliTU11NElPdnBQc2ZRdkcyWTE5TlFsZFhBZU8tR0FUdVo0eEFqRHZFMDRpdjlNOVdLMTFNZVBqQ0FlWUZuTFdmWEg0X2VNeGI4MGw4QXVkOU5VNkc1NzlrVENsbWprbDNETGU?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE50Q0VtWHNDcHQtdVFQekpINkliTU11NElPdnBQc2ZRdkcyWTE5TlFsZFhBZU8tR0FUdVo0eEFqRHZFMDRpdjlNOVdLMTFNZVBqQ0FlWUZuTFdmWEg0X2VNeGI4MGw4QXVkOU5VNkc1NzlrVENsbWprbDNETGU?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "CW+",
    "fecha": "2026-12-03T21:49:31.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de ajuste fiscal: presidente responde a críticas y anuncia recorte de 24 billones en el Estado",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnhxLVN0enpmRE8yYzJxNmtiQnUtU0pFaWlyejR0aDk0WEZLb3JlamRpWGZRNHRRdkZBTWdGQ29pYWRTTzBVS0NaNkxiMzZaZWtIOExtWDFMT2dwSnF4dWoxMzRsMmNrTVcxNVp1Ql9iUnVsNTZZZnp0VkJGRmFMeHhFMWtNaU40SXRIZGRPdVA5akVpTGdrX3ZPYkQzMG12ZkJ1LVBmUDBxMnRJNFNSQ0ZwTW5GN3c0YlhLbDdrYzl0MWQ2dlJXTnpqRUp4RTRta3fSAd8BQVVfeXFMTlBidjhhZE90Z2gyVkVHTjFHdW5RWm0yZFJlYTNLeU8wSzdnRHZhZnVia2oxNFFvblFCZ1pLWGZhZzZFZVZUT2tHR0xFTnpLNFdSZGx2TVpOazlWdWFTalFSanpiVm5BM3R0OEpVV29xY1A4bWFSR1l0WkVQVEJpdzc2eGNpdUdoMmMxdzUwNTRjR1NVRmVzd0tjRENGY3VzczFPV3JBMi1LQ0tTT0Z4Q0RMdUhFaHR3NHcyUldhMUoyV3Q4ZEJXNDZCNzJ6OXJ4TWdlcXZobGdqSzJIRlNZcw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPWnhxLVN0enpmRE8yYzJxNmtiQnUtU0pFaWlyejR0aDk0WEZLb3JlamRpWGZRNHRRdkZBTWdGQ29pYWRTTzBVS0NaNkxiMzZaZWtIOExtWDFMT2dwSnF4dWoxMzRsMmNrTVcxNVp1Ql9iUnVsNTZZZnp0VkJGRmFMeHhFMWtNaU40SXRIZGRPdVA5akVpTGdrX3ZPYkQzMG12ZkJ1LVBmUDBxMnRJNFNSQ0ZwTW5GN3c0YlhLbDdrYzl0MWQ2dlJXTnpqRUp4RTRta3fSAd8BQVVfeXFMTlBidjhhZE90Z2gyVkVHTjFHdW5RWm0yZFJlYTNLeU8wSzdnRHZhZnVia2oxNFFvblFCZ1pLWGZhZzZFZVZUT2tHR0xFTnpLNFdSZGx2TVpOazlWdWFTalFSanpiVm5BM3R0OEpVV29xY1A4bWFSR1l0WkVQVEJpdzc2eGNpdUdoMmMxdzUwNTRjR1NVRmVzd0tjRENGY3VzczFPV3JBMi1LQ0tTT0Z4Q0RMdUhFaHR3NHcyUldhMUoyV3Q4ZEJXNDZCNzJ6OXJ4TWdlcXZobGdqSzJIRlNZcw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Blu Radio",
    "fecha": "2026-12-03T21:44:56.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia plan de recorte por $24 billones y defiende reforma para sanear finanzas públicas",
-   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUFESzVUaXJIQjI1TUxpTlMxSUQ2c3BfVlRSQXRBNWFYUDFya3BTWTlxaWxjUGpGU2pSbVpMLTJHYlN3a1hfRE4xWnVxdUxFZ0h6cFMzc2VMWDJKUHpZcHVaZWR5cXJUZUstNXlDcGhEaERVVnBLb3ZheW00NFFiSEg2SHZDcnpKcVM5dEUzXzRvbjdaZDZFSXVmTVZrdHhycmFZZG1ZV2JrQXRZeTA4a292cS1KRHZKVENkd0RQY2ZjdkhYX3VmY2txZ0XSAeABQVVfeXFMTklDbW9KZEFjYUdlZktPZ3VCUW5WcW8zd1FMMnpyZEVPNWFQSVNNQ3FiNElnNVVGYXAtV0NtV1FrQmxRTVpYdXI1c0xnV1dlajJiNm9scUJoT3FfYnBTNVFRVHZtME13RDh1SzFxZW9Ec241bmVBbjlWOWU1amdwUGtEQzdFV0ZUS1Y4SnAwTlREUmg3bkdOU0xRZVV3cjNlOUpPN0RhMTJqTlJrZlkxOEdSdXdNNzJuYnBvWFBRWVZMQnZrVkQ2X2pGRHZtaXJ6RXZQSUVxVWpWdU54dUk1V08?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPQUFESzVUaXJIQjI1TUxpTlMxSUQ2c3BfVlRSQXRBNWFYUDFya3BTWTlxaWxjUGpGU2pSbVpMLTJHYlN3a1hfRE4xWnVxdUxFZ0h6cFMzc2VMWDJKUHpZcHVaZWR5cXJUZUstNXlDcGhEaERVVnBLb3ZheW00NFFiSEg2SHZDcnpKcVM5dEUzXzRvbjdaZDZFSXVmTVZrdHhycmFZZG1ZV2JrQXRZeTA4a292cS1KRHZKVENkd0RQY2ZjdkhYX3VmY2txZ0XSAeABQVVfeXFMTklDbW9KZEFjYUdlZktPZ3VCUW5WcW8zd1FMMnpyZEVPNWFQSVNNQ3FiNElnNVVGYXAtV0NtV1FrQmxRTVpYdXI1c0xnV1dlajJiNm9scUJoT3FfYnBTNVFRVHZtME13RDh1SzFxZW9Ec241bmVBbjlWOWU1amdwUGtEQzdFV0ZUS1Y4SnAwTlREUmg3bkdOU0xRZVV3cjNlOUpPN0RhMTJqTlJrZlkxOEdSdXdNNzJuYnBvWFBRWVZMQnZrVkQ2X2pGRHZtaXJ6RXZQSUVxVWpWdU54dUk1V08?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Caracol Radio",
    "fecha": "2026-12-03T21:41:13.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno plantea eliminar el 50 % de los contratos de prestación de servicios y reducir su nómina",
-   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObDEyWXJLSHVlcFRjQ2VoTGdRZndNYVo3Zi0xdHNSQ1BHVXlmMVRqRlJjdFIzcnh4V0F6VW91V0lOYnl4S3RfS09BdjhjRTltSGMydVR0UWpXNjhEUXM1Y1lTMk1OQV91T0dQWWhwc0NBSG1WN2xzTU9ybkJDQmRVaEl4LUt5N3RrOXRBbl84aUR5MlduTm9yMl9ZaVNTWXdzSGp3cFFtcXFVOTNoV1EtX2pydmc5ZHdLQjVMLWZvdG51UnhpamFlcDZCa29HNEh4Mk0yQ0RlTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxObDEyWXJLSHVlcFRjQ2VoTGdRZndNYVo3Zi0xdHNSQ1BHVXlmMVRqRlJjdFIzcnh4V0F6VW91V0lOYnl4S3RfS09BdjhjRTltSGMydVR0UWpXNjhEUXM1Y1lTMk1OQV91T0dQWWhwc0NBSG1WN2xzTU9ybkJDQmRVaEl4LUt5N3RrOXRBbl84aUR5MlduTm9yMl9ZaVNTWXdzSGp3cFFtcXFVOTNoV1EtX2pydmc5ZHdLQjVMLWZvdG51UnhpamFlcDZCa29HNEh4Mk0yQ0RlTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "ELHERALDO.CO",
    "fecha": "2026-12-03T21:38:08.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente De La Espriella detalló qué tiene planeado reducir en recorte burocrático de $24 billones: nómina del Gobierno, contratos de OPS y más",
-   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQb0F4b1FSaTlHbWRNbWxZcnlWMUliSFRGQW9ROHlhNXlUcjFYUmpFMUhmX3RBb3lLWXlNV216OFgtekYyUndub21UUnVKc0RKRWR0UkdEUnhrcDB1Sm5SQUxIUVlFSG9pZW1RNWlrbXoxcHdIN2hHb3BwNWdMVlMxdWowREZkd2lYd0lzR2VveGZ3ZHU5dXZ3dWxaS1AxbG1NN3V2RGdURGY0c3NGMER0dVpEbGV3Z0hDckl6SFpoLVpfT01XYWVLNmdGUDdnT2hhXzdwNUxXUEl0V2hrZHp3UW4xdWRRVUhhOHNPbWVMcHF2blRGZVFtOUJ2SVdSWmdJTnhQdDM0MzBDNUJUVmphSFIyM0hnS2QwOVdEZnlnekdjam9k0gGqAkFVX3lxTE9wbXFxZjdDTHdfZExxdEY1WnhaTjY1c2xKbGFqX09RVkVGb2QxaW51VGhZOUNBa3pXc2ZYV3R5SkNBSEdvcFh4c3N6bmNpNTZWMm9pT3VyX25tSGlpNmNpMXFMM3p3WGl5UjVmRlZCRFNLSGlfS2NzWXd2bUJvMkVTOTN4NkdkbFl0ZGh2MHpTT2FvbDhJUnY3ZVI1ZGFETzFmcHVCZkxPckV5UTlNRUZqU29CeUhsR3ZNdVI4b0FOSjA2cDlKTEV4Smd6Mm5aVW5EdnRKLVZnSlZvS3ZuNzdOYzBkVVlyMVdOay03VktiLXhPRHVaREd2QWVhVDdiN1Y4d0ZfRl9mVjVaTlhLYUUzRllzYV81cExRM09YdlNURjN5QTRWSTFvbFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMipAJBVV95cUxQb0F4b1FSaTlHbWRNbWxZcnlWMUliSFRGQW9ROHlhNXlUcjFYUmpFMUhmX3RBb3lLWXlNV216OFgtekYyUndub21UUnVKc0RKRWR0UkdEUnhrcDB1Sm5SQUxIUVlFSG9pZW1RNWlrbXoxcHdIN2hHb3BwNWdMVlMxdWowREZkd2lYd0lzR2VveGZ3ZHU5dXZ3dWxaS1AxbG1NN3V2RGdURGY0c3NGMER0dVpEbGV3Z0hDckl6SFpoLVpfT01XYWVLNmdGUDdnT2hhXzdwNUxXUEl0V2hrZHp3UW4xdWRRVUhhOHNPbWVMcHF2blRGZVFtOUJ2SVdSWmdJTnhQdDM0MzBDNUJUVmphSFIyM0hnS2QwOVdEZnlnekdjam9k0gGqAkFVX3lxTE9wbXFxZjdDTHdfZExxdEY1WnhaTjY1c2xKbGFqX09RVkVGb2QxaW51VGhZOUNBa3pXc2ZYV3R5SkNBSEdvcFh4c3N6bmNpNTZWMm9pT3VyX25tSGlpNmNpMXFMM3p3WGl5UjVmRlZCRFNLSGlfS2NzWXd2bUJvMkVTOTN4NkdkbFl0ZGh2MHpTT2FvbDhJUnY3ZVI1ZGFETzFmcHVCZkxPckV5UTlNRUZqU29CeUhsR3ZNdVI4b0FOSjA2cDlKTEV4Smd6Mm5aVW5EdnRKLVZnSlZvS3ZuNzdOYzBkVVlyMVdOay03VktiLXhPRHVaREd2QWVhVDdiN1Y4d0ZfRl9mVjVaTlhLYUUzRllzYV81cExRM09YdlNURjN5QTRWSTFvbFE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Tiempo",
    "fecha": "2026-12-03T21:36:48.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella anuncia histórico recorte burocrático",
-   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXltRHRPYXJYcG5IVmh5ZHpja1p5Y1RQQ3UzQXBwRGhMbWs3cFNHUzNPZURkVGVjZk9ncTJ2c0tTOE9xOUVNWVU2bzVtVEdiSXI3bGk2NW1QVXZ3X2FuU0tlSU1NTzRmUWRLMGlraUd4aVZ4Z2ljXzNEYUxHM0EyTXJn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNcXltRHRPYXJYcG5IVmh5ZHpja1p5Y1RQQ3UzQXBwRGhMbWs3cFNHUzNPZURkVGVjZk9ncTJ2c0tTOE9xOUVNWVU2bzVtVEdiSXI3bGk2NW1QVXZ3X2FuU0tlSU1NTzRmUWRLMGlraUd4aVZ4Z2ljXzNEYUxHM0EyTXJn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Estrella Digital Colombia",
    "fecha": "2026-12-03T21:36:48.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo de la Espriella anuncia el \"recorte burocrático más grande de la historia\": 24 billones de pesos",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmtLRi1wRDNsV0ZQenNJUmtDWTJhNFNZZWRUUEo5U0xvYzR3ZkM2SktZcTh2NV80akhISWVSVWFPaTFQR2VxNTFreW1ycldvTGNUeURMVjM5RWktaVczNkd6c3F3UUhQRUNOQ0toXy1xcmRRVzZnb2RSYXR6elZzTTVwNGxMejUzRWptb3RfMDdLSUlKUTFwN2pXSVROUnB6ZkhQUmpzWHE4aHo2ZDA5YnN0c3FTR09aVjNVcURzb1RwNm90M0NPT3JFWXVTSlA1Q0E?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPSmtLRi1wRDNsV0ZQenNJUmtDWTJhNFNZZWRUUEo5U0xvYzR3ZkM2SktZcTh2NV80akhISWVSVWFPaTFQR2VxNTFreW1ycldvTGNUeURMVjM5RWktaVczNkd6c3F3UUhQRUNOQ0toXy1xcmRRVzZnb2RSYXR6elZzTTVwNGxMejUzRWptb3RfMDdLSUlKUTFwN2pXSVROUnB6ZkhQUmpzWHE4aHo2ZDA5YnN0c3FTR09aVjNVcURzb1RwNm90M0NPT3JFWXVTSlA1Q0E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto30",
    "fecha": "2026-12-03T21:30:12.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella pidió facultades para ahorrarse $24 billones con la eliminación de contratos y la reducción de la nómina del Estado : “Pueden facilitar el derroche y la corrupción”",
-   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNSGQwaGhRd0ptd2Z3QWVFQmxyWl9wQjZxekJhYzMxT3cyU3Z1UmNWYlFnRmEtcmhIdHZNaTJVekZEQ0s3dkNJNVhOb0s3bWxRSktzcjBNMGh5b3MwZWhvRW8tYUYzLTYyVjkyN0szTUp2XzVFdkhmX0M5d2JjMWxpQWFDRDQydzZGSXl6TUhhNENUTTlqRVZEZ1JIOFZvTXJ4c0c2cDJEYmMwODFmUUljaXlMMU1Qb0ZxR3N2VzAyMURRSlh6Mm1KLU5nQUdLZjFsZlZwWm83NnUzQm9VVFdISXhjeW5NR2dXekVjZ1BoYU9Ia3A1LU05aGloUWdzSndGMXZwcnl6SXpkYzBMbmtNZ1ZfcWdsOWVSUjlvd0dJM1hDSUVsX1pKMEx5RHVmenc4NkpQSC1Ed09IUF9VMGwwT1Fn0gHcAkFVX3lxTE9sblF1TERKdzNDdEVpOFktaGJ5VEV5cmU0UTVGRzZBNzNHaUpOYkRSd2JQblM1THRReWZQTGZfY29PSXdfc1BmcWUxMWtqTlVKSXZnQ3Z3NWhzZWtVQUd2TlF2S1NrUVZSMnRBSWhhbXUyZmdNWFM0RTJCV2Z5aUpHUjZIdm9JNFk2SUxjSU41aW0zRVBMdnpPQjVVTHp4WWNWa3NxNjkzXzduSG9hYmh6Zkk0aFhiN01JV2hxS0RYVXpTbjNOVzgtN1Y1LTdDcWU0YVVucmVCa2xzeGJzMDg1SFJrQno0U3l2dHA5ZmxhTGV3QXg1VzRfOUE2Yi1VN2x4eHFyTWFtYXdZLUxid1A0SUVVZjVoQzdMWC1ibkdKYm5jOXNDVWY5S3JDZ1gyeVM0N2RtbkdZSVlNWXptekV3NzQ4Nm9VSTJDLS10MENYOHc4QUJpaDJucjdhTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxNSGQwaGhRd0ptd2Z3QWVFQmxyWl9wQjZxekJhYzMxT3cyU3Z1UmNWYlFnRmEtcmhIdHZNaTJVekZEQ0s3dkNJNVhOb0s3bWxRSktzcjBNMGh5b3MwZWhvRW8tYUYzLTYyVjkyN0szTUp2XzVFdkhmX0M5d2JjMWxpQWFDRDQydzZGSXl6TUhhNENUTTlqRVZEZ1JIOFZvTXJ4c0c2cDJEYmMwODFmUUljaXlMMU1Qb0ZxR3N2VzAyMURRSlh6Mm1KLU5nQUdLZjFsZlZwWm83NnUzQm9VVFdISXhjeW5NR2dXekVjZ1BoYU9Ia3A1LU05aGloUWdzSndGMXZwcnl6SXpkYzBMbmtNZ1ZfcWdsOWVSUjlvd0dJM1hDSUVsX1pKMEx5RHVmenc4NkpQSC1Ed09IUF9VMGwwT1Fn0gHcAkFVX3lxTE9sblF1TERKdzNDdEVpOFktaGJ5VEV5cmU0UTVGRzZBNzNHaUpOYkRSd2JQblM1THRReWZQTGZfY29PSXdfc1BmcWUxMWtqTlVKSXZnQ3Z3NWhzZWtVQUd2TlF2S1NrUVZSMnRBSWhhbXUyZmdNWFM0RTJCV2Z5aUpHUjZIdm9JNFk2SUxjSU41aW0zRVBMdnpPQjVVTHp4WWNWa3NxNjkzXzduSG9hYmh6Zkk0aFhiN01JV2hxS0RYVXpTbjNOVzgtN1Y1LTdDcWU0YVVucmVCa2xzeGJzMDg1SFJrQno0U3l2dHA5ZmxhTGV3QXg1VzRfOUE2Yi1VN2x4eHFyTWFtYXdZLUxid1A0SUVVZjVoQzdMWC1ibkdKYm5jOXNDVWY5S3JDZ1gyeVM0N2RtbkdZSVlNWXptekV3NzQ4Nm9VSTJDLS10MENYOHc4QUJpaDJucjdhTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-03T21:20:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente De La Espriella anuncia el mayor recorte burocrático de la historia del país: 24 billones de pesos",
-   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUwtbm45OTV3eTdlaV9EaHc4X1R5b0s5ejlnMVN6cTUxNkh0VVZKQUlvZWNJWWtpY1JPNUxpRllLOXZWMkpqaW9ZUnRkYUJxckVWTER0R1RIT0NveUtFbXRfekxxSnJMUGl2blpkY3FESExGTEczMXdqbTdKeTBiQm9LeVZhaU8zQlVLci1ua2NGaGFocm5uMnA5Zy1nbWVOR3fSAaIBQVVfeXFMUHN4LXBCS0V5SFJpTHd4VXVsbUlkY2pXbFVOWDJGYXdfTHJnMG5KY3BrYW5tRHdRcU52N2h3LXhyeGJ1OWVReURfQ0pXcldQTElnR25EbFViaTRTdkZmTEozeWJsWUJFTk5CSzR5TDRma3BQNW0yMk5TYXlteG9DM1lLa09XMUE1em5sVVNLRnk3dlVUTFZLOUFUTXl1dE51WlFB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNNUwtbm45OTV3eTdlaV9EaHc4X1R5b0s5ejlnMVN6cTUxNkh0VVZKQUlvZWNJWWtpY1JPNUxpRllLOXZWMkpqaW9ZUnRkYUJxckVWTER0R1RIT0NveUtFbXRfekxxSnJMUGl2blpkY3FESExGTEczMXdqbTdKeTBiQm9LeVZhaU8zQlVLci1ua2NGaGFocm5uMnA5Zy1nbWVOR3fSAaIBQVVfeXFMUHN4LXBCS0V5SFJpTHd4VXVsbUlkY2pXbFVOWDJGYXdfTHJnMG5KY3BrYW5tRHdRcU52N2h3LXhyeGJ1OWVReURfQ0pXcldQTElnR25EbFViaTRTdkZmTEozeWJsWUJFTk5CSzR5TDRma3BQNW0yMk5TYXlteG9DM1lLa09XMUE1em5sVVNLRnk3dlVUTFZLOUFUTXl1dE51WlFB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "La FM",
    "fecha": "2026-12-03T21:16:15.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella anuncia un recorte de 24 billones en el gasto y condiciona el ajuste a la Ley de Rescate Económico",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXZNNTlVZ0JiYS1tNUdkNHFCSE9fSGhqMzl5UEF5NWJpd1F5YnJyRW54MUswejNaSE9hZUVUeDg5WVlOVGx6ZzlQWFdMQVdFMmxlQlFUVThsUG02SHZibmhUalBhSGwzZUh4bFQya1ozN0V5amRmd0pjUDViSHNCelRrM2RFV0Q0QmotYS1kYWt2QXQxRnBlRXd3bVN0UVltSGU0U0hISWJWMFRUbC1qLUs3bkxhbTQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOeXZNNTlVZ0JiYS1tNUdkNHFCSE9fSGhqMzl5UEF5NWJpd1F5YnJyRW54MUswejNaSE9hZUVUeDg5WVlOVGx6ZzlQWFdMQVdFMmxlQlFUVThsUG02SHZibmhUalBhSGwzZUh4bFQya1ozN0V5amRmd0pjUDViSHNCelRrM2RFV0Q0QmotYS1kYWt2QXQxRnBlRXd3bVN0UVltSGU0U0hISWJWMFRUbC1qLUs3bkxhbTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "CAMBIO Colombia",
    "fecha": "2026-12-03T21:14:45.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De La Espriella anuncia recorte burocrático de $24 billones, sujeto a aprobación del Congreso",
-   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlh3elN2aEZERG5ILWVoUWRSNTlxRl9nVERwWGMzR1EteFdLaHhoRUJkOXJpb1RTOTh1TEEyZjRaR3ItUWJEdDFfLXBBdE42RUdHa2ZQOEF3VExidGc0VldSR3E3bW1ySWcxbUVfZ195b1hvcUowMWpYSHUxbmpQdDdHNV9ZVDhxR1pSX1poaFo5STFMVHRlRG8zcVRHVjlEcmc0RHdYMUsxMmYyYlg2Qg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWlh3elN2aEZERG5ILWVoUWRSNTlxRl9nVERwWGMzR1EteFdLaHhoRUJkOXJpb1RTOTh1TEEyZjRaR3ItUWJEdDFfLXBBdE42RUdHa2ZQOEF3VExidGc0VldSR3E3bW1ySWcxbUVfZ195b1hvcUowMWpYSHUxbmpQdDdHNV9ZVDhxR1pSX1poaFo5STFMVHRlRG8zcVRHVjlEcmc0RHdYMUsxMmYyYlg2Qg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "LA RAZÓN.CO",
    "fecha": "2026-12-03T21:06:26.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "De la Espriella promete hacer el recorte estatal “más grande de toda la historia de Colombia” en medio de Ley Rescate",
@@ -1121,24 +1280,26 @@
   },
   {
    "titulo": "Vocero de Abelardo de la Espriella le respondió fuerte a Francia Márquez por cuestionar el recorte de su esquema de seguridad: “Podría pagar el sueldo de 340 trabajadores”",
-   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNLVZ1U3pDUlR3WFY4UlJnU2VhYWg4cllEUlAzc01rOXd3S3dCaUt3OWczTEc0bmd6WFY5UzUySmFnWTZlTFdEbU1GbWdVaEptakpURkxIS3lWZGpZUDVuNkY0OTN1bjdUQ25PSUlhZUxHcDkzejNQX1RhZGZQdVpVc2pBUGtnc2gyaDdncGltSDJSODhCR1BGaVdjb1hkLURodzNsLTZPaDVpOTNjLTlScWZwN09zMFNzUmsyNjZpUVZWZE1FTFRDa0dxVUlhZ1pCbk5QbExrTGU0SE85SE5udVlUS2M5Y2dpdDhJTzVkQ2ptemdRSFdQTF9kVVBrU2Rqei1aUXdiUUNwSkVyNWhoLVNqOVM4ODVoYTJ5NzNlVWtVUVZSa0pCX2FyY2daR3dhdW5GaDFFV2XSAdMCQVVfeXFMTnA0Zi02bzJMcHpWaW5wRDd3UFJsNVNsRGxGUURqM1ZOR2c5SnZ3NHhwdDBRUEJmb0ZvUWtUQS1fdk1jRjdLOEExMzdWTEhvWmFzVDFaYjZYNGtQMkVVZmxtLXJEbXI3NXZEMDYta0J0WkJGakxrUzFpS3N3VTViazA4XzgzR0d2ck13MU1GbjlrYzR6bXFnUDdTNEY5ZUttN0M3NTFiT1Z2Szl5NWhITlhIWUpsUUtHMTU0cFdiaUMxZFNmWmtyZVVXRG8xYXRmR1VIbWpETWxiM0NraHdRWUNPTjZPRUE0SWtRUmM3Um9mMDFyNC1ZcHBCOEtHSldJb0VWa3dUVWJLZ2R1aTJHQjZLcGtPTFYzMkpoS1hpRmJ6Nm40YzJ3a1JnSHROSzBrNjViajFoX2NodXJkZ0V0YWhueURucEE4NFlCRElhT2gwR25J?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuAJBVV95cUxNLVZ1U3pDUlR3WFY4UlJnU2VhYWg4cllEUlAzc01rOXd3S3dCaUt3OWczTEc0bmd6WFY5UzUySmFnWTZlTFdEbU1GbWdVaEptakpURkxIS3lWZGpZUDVuNkY0OTN1bjdUQ25PSUlhZUxHcDkzejNQX1RhZGZQdVpVc2pBUGtnc2gyaDdncGltSDJSODhCR1BGaVdjb1hkLURodzNsLTZPaDVpOTNjLTlScWZwN09zMFNzUmsyNjZpUVZWZE1FTFRDa0dxVUlhZ1pCbk5QbExrTGU0SE85SE5udVlUS2M5Y2dpdDhJTzVkQ2ptemdRSFdQTF9kVVBrU2Rqei1aUXdiUUNwSkVyNWhoLVNqOVM4ODVoYTJ5NzNlVWtVUVZSa0pCX2FyY2daR3dhdW5GaDFFV2XSAdMCQVVfeXFMTnA0Zi02bzJMcHpWaW5wRDd3UFJsNVNsRGxGUURqM1ZOR2c5SnZ3NHhwdDBRUEJmb0ZvUWtUQS1fdk1jRjdLOEExMzdWTEhvWmFzVDFaYjZYNGtQMkVVZmxtLXJEbXI3NXZEMDYta0J0WkJGakxrUzFpS3N3VTViazA4XzgzR0d2ck13MU1GbjlrYzR6bXFnUDdTNEY5ZUttN0M3NTFiT1Z2Szl5NWhITlhIWUpsUUtHMTU0cFdiaUMxZFNmWmtyZVVXRG8xYXRmR1VIbWpETWxiM0NraHdRWUNPTjZPRUE0SWtRUmM3Um9mMDFyNC1ZcHBCOEtHSldJb0VWa3dUVWJLZ2R1aTJHQjZLcGtPTFYzMkpoS1hpRmJ6Nm40YzJ3a1JnSHROSzBrNjViajFoX2NodXJkZ0V0YWhueURucEE4NFlCRElhT2gwR25J?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-03T18:45:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Jerome Sanabria pidió al presidente Abelardo de la Espriella “decisiones radicales” para recortar el Estado: “Ojalá se cumplieran esas propuestas de campaña”",
-   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd0t2LW1nOTJDRG11OTBlSGJYbEJBdk8wSnBNaWhVVGNQc29oN1UycW0wZUJPVlZScEhXRm9aM2xkTXJmYm56SUFnZlNFNkI2bHBJZ2dWeDdjOVd1aGltd1FTSi11SUN2aTJqVXAzSEgtcUNtUzhteUZMVnFBODh1MF9TOHVEZ1kySTFmdFc5NG53SUNNRUM5WVZ6WEo2QndsLWxuZlpsaXpVNWpJdG1BQXo1OWwyOTJBbmpHNmZtWGE2YmJxZjhmVC1QR2V1RVRTb2t4a1FuQlV5cnhKWnBDOE5ac1l0bDVYa3Q3cU96Q1V4MUozUVlhSUZFYWtjdG5aTTJHU2pmN09mU21aT0Z6RFpSaUVPcmZSU3VYT1lsSE5xWXfSAb4CQVVfeXFMTzR6Z1hNT1BUNVROM08xU2VNdjJvMFl5cXIyNkZNQWM5cEFMY0VrVzNPTjVZbXhEdlJQaDl0NXQxSEFYTWYxWkpnN0xzd1dYQWVRYUtEVVFvSE4wMEFsY2s4Tk1ZWDN2WmQ4UV92VUNnRFNCT0JZc2w2VGEzUFE0OW5tX2w4M0lNTmx5cThxdmN1WDZPZml3T0FleHQwUmJDM3dpM282RXk4eUstWEtOclFwb3J2bHJQSmViR2pLTXdIaFo3MUc5dlFlT1FWRGxyRFR2WE16ZXJJZVNrbm1KY3JSZHJpeldCd3pwdWZTbExSNThxLWhQUjYyY0pRcjF4T1E5cTlLdzZ3aEx6SThLZnhyVXRscFVtMlJGWlF4RXQtSFN3UzkwZFVwaTBORGt5TmhuS0ctSTJaejhMWHln?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOd0t2LW1nOTJDRG11OTBlSGJYbEJBdk8wSnBNaWhVVGNQc29oN1UycW0wZUJPVlZScEhXRm9aM2xkTXJmYm56SUFnZlNFNkI2bHBJZ2dWeDdjOVd1aGltd1FTSi11SUN2aTJqVXAzSEgtcUNtUzhteUZMVnFBODh1MF9TOHVEZ1kySTFmdFc5NG53SUNNRUM5WVZ6WEo2QndsLWxuZlpsaXpVNWpJdG1BQXo1OWwyOTJBbmpHNmZtWGE2YmJxZjhmVC1QR2V1RVRTb2t4a1FuQlV5cnhKWnBDOE5ac1l0bDVYa3Q3cU96Q1V4MUozUVlhSUZFYWtjdG5aTTJHU2pmN09mU21aT0Z6RFpSaUVPcmZSU3VYT1lsSE5xWXfSAb4CQVVfeXFMTzR6Z1hNT1BUNVROM08xU2VNdjJvMFl5cXIyNkZNQWM5cEFMY0VrVzNPTjVZbXhEdlJQaDl0NXQxSEFYTWYxWkpnN0xzd1dYQWVRYUtEVVFvSE4wMEFsY2s4Tk1ZWDN2WmQ4UV92VUNnRFNCT0JZc2w2VGEzUFE0OW5tX2w4M0lNTmx5cThxdmN1WDZPZml3T0FleHQwUmJDM3dpM282RXk4eUstWEtOclFwb3J2bHJQSmViR2pLTXdIaFo3MUc5dlFlT1FWRGxyRFR2WE16ZXJJZVNrbm1KY3JSZHJpeldCd3pwdWZTbExSNThxLWhQUjYyY0pRcjF4T1E5cTlLdzZ3aEx6SThLZnhyVXRscFVtMlJGWlF4RXQtSFN3UzkwZFVwaTBORGt5TmhuS0ctSTJaejhMWHln?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-03T17:54:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia recorte del gasto público por $24 billones, condicionado a la aprobación de la Ley de Rescate Económico",
    "url": "https://emisoraatlantico.com.co/politica/gobierno-anuncia-recorte-del-gasto-publico-por-24-billones-condicionado-a-la-aprobacion-de-la-ley-de-rescate-economico/",
    "fuente": "Emisora Atlántico",
    "fecha": "2026-12-03T17:19:00.000Z",
-   "imagen": ""
+   "imagen": "https://media.emisoraatlantico.com.co/2026/09/260927-02-Alocucion-presidente-Abelardo-De-La-Espriella-1280_2.jpg"
   },
   {
    "titulo": "El procurador Gregorio Eljach rechazó propuesta de recortes en organismos de control",
@@ -1173,6 +1334,13 @@
    "url": "https://larazon.co/briceno-propone-recorte-al-presupuesto-de-la-unp-la-procuraduria-y-la-contraloria-en-la-ley-de-rescate/",
    "fuente": "LA RAZON.CO",
    "fecha": "2026-12-03T08:21:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "¿Hasta dónde van las facultades extraordinarias al presidente para reorganizar el Estado?",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQaFUwV2h6ekVsMHBPVEl6MEhiVjM5ZVltLVFwaWFZdGxESlpkTTNneVRhUGFPdE1HOUh1YWVjSXhtdkFkcnpFY3NmWE9IODFHSHRfY3VUbFFTUjVxQXFYMF9NUHFRdHdBUmNuU3J1NGo5RFNKUHhfNkpaQ0VYR0FhYmNBZEVHU1RzUVd5UWwzb0pLdVZqcFpNdS1rYkhlNXpiVF9lcWxlOTQwTDBpMWx2TXVURGNxTUtGQWZraFVB?oc=5",
+   "fuente": "Ámbito Jurídico",
+   "fecha": "2026-12-03T08:00:00.000Z",
    "imagen": ""
   },
   {
@@ -1230,6 +1398,13 @@
    "url": "https://es-us.noticias.yahoo.com/alto-costo-seguro-m%C3%A9dico-obliga-051556692.html",
    "fuente": "Yahoo Noticias en Español",
    "fecha": "2026-12-02T16:00:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Avanza ponencia de Ley de Rescate del Gobierno de Abelardo De La Espriella; ya fue radicada y hay expectativa por su presentación",
+   "url": "https://www.semana.com/economia/macroeconomia/articulo/avanza-ponencia-de-la-ley-de-rescate-del-gobierno-de-abelardo-de-la-espriella-expectativa-por-su-presentacion/202619/",
+   "fuente": "Semana",
+   "fecha": "2026-12-02T11:20:00.000Z",
    "imagen": ""
   },
   {
@@ -1459,6 +1634,13 @@
    "imagen": ""
   },
   {
+   "titulo": "Gobierno da marcha atrás al IVA para medicina prepagada y anuncia recorte de $23,7 billones en el gasto público",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOYW9yUVV2c1cybDVxR2g1OFZHMDRLZWlKb09rQ0hyRTJwM3JhQXBMQV9nam9rdzlxMU0yZ3FDZWRMTmhpM2FTYnVwWFJ6UHB1VjJSWW9BVjd2VUlDYjJYVVNZSENHalhuckdOV25vWTRqZjUyY1RFY001UVQ5WXRzMUh4SlZyRHg0ZkVfMlAwU3VxSzE2NWY4YmU4ejFYVGI3bFFpOGdfYUFBbEpmZVhHNGlkb0Y0TXlMRGM1NHAwc0F0MWZtaVl6S1VMY2dtN2VETElpQi1TaE5VaVA1dE5nLVlMeUJmaDJLOXRGWE0yWEUyQknSAfgBQVVfeXFMUF83eExRbEZsRzJsczExZXlZdkdCYlJHalMwV3RSWnljbnljZHIwczBlMGFXMWVjSlR1TnViVjhsWVBVR0syWW9QQW0xQUE0SjVhVmdDb1R5V05lZGoxX21oT3YzeVNqU0kzdFhENXduTlRmel82bkJOa1ZwN1NoamVETWdxQjE0SU5sbjBUcWlGOU1OdWZwQWpVa3Nvemk4S3RXRUxCVGNldWhLc2YzZVVha1FSZ0lxTW1BY01fcG1BdU1UUnRPR1pXTU9lXzFDQnpfLVcxTUk5SXJKSm9kYXNsZV9JdkFWUXFITS1tOU5CWmV6d2hLbjc?oc=5",
+   "fuente": "Portafolio.co",
+   "fecha": "2026-11-18T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Ley de Rescate Económico: Hacienda prevé votación en comisiones el 1 o 2 de diciembre",
    "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQMjBNbEJTQi12NHZiSXQyWHJHTkNKdkw5elUzRjlfdVR4MUhCSHo4Mk5SLU1Gb0pVN2c4dlA5TmZfQXlYRTBmUWduSGtSRU9sRkFpNDNObVFhZzl0SWRRWTZ4NXB6QVhtd1JFUzI0Q3FKTlRKbUk5NjZXNnkxWGx2U25yT21XQ0NNX2ZlREVfakFWck9UZEd0ay0wc1FSclN0d19aR1VKVTdOdFZjV1p5OWJxTUxhWk9ENFdXb2JwX3VaQdIBwgFBVV95cUxNRWtaY1BXVXRrNUhwYkFlRDNEQWZna3IzTldzb1V0V3hpOE0zXzNObFk3dDRsQnhKNEtLaW00WmZ3VXZDVmluMGQzMkVoamhiVUhueG5lM0JsbzRDX3RnblBndkgwbkxvOXJQcW4wdDZBRGtPTDlPWlA4aHlxbTFyYUpOQUh6Q0FDcGlVWE5sZHVnWThqT1g0cU1qUnRINDlHeEoyS3U5aEk0LUw2eHlmTFhkUXpBNTFfa2x0aUJoMGRhUQ?oc=5",
    "fuente": "La FM",
@@ -1593,6 +1775,13 @@
    "imagen": ""
   },
   {
+   "titulo": "Paloma Valencia cuestionó la reforma tributaria de Abelardo de la Espriella y pidió un recorte estatal antes de aumentar impuestos: “Afectan la capacidad de la clase media”",
+   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOQ3o3N2RlMk9tQUROOUdvTjdXRVBvWFV6UnhlYV9sUTNnNFRKYk9PVFhtT1BDZjN3RjlRLU43cUxvODhzR1A4Vi1BZkIzemxKbmJEcEIzMzYzMk9Cd1lUMUs2U2VKeERTNWo5amM1OTZrYnZCbmRCMHI0VENfSXBJWDRDOWJlUG9WMFUwT09PX19vSkc5RlJiS2RTRUpTNjNOZ0oxbXlVTlpsbVBsdy0xS1E5NWF5OExqWWxQUkVHX0hiMXVDdVhZVlQ5eWo0ZGV0Y0R6X2hyMlBPU3Q0SjJDbE1HWUh4SnF6amNpcDlsV1ZlODBJUGlKeklESVRCOUhwck9ENExZU3RKUmpDeGs4OTFZU1VhV0lBNldkc9IBtwJBVV95cUxNYW50Tk9hNUVWaUNocXM2WUZWa1JqMHNaWUl6WV9jd3B1R2hoS29KYVpJb3YwX0c2amRKWTRoUWJKalZMaUFzb0Y0cDFTNjF5ZnA3M19YZ0thcG9nekdkTnZWcXBSNndVOEpIVm5icHFJRkdzMGpOT1Itc1IzSW1DY3RseVJ1OHRMdzZtbGozcDZNSER2Q3ZVZEgwQnROLUZnOGdpNy15UUZaUVU1U1pSVk8yY000RXlpdXhjaEpFUWNlNUZxcjdVYUpLakJDTW5XUjJwNE1kZ3dkSUFONC1JWS1LdWlEaS03NzNSMUJadE5WeHY2NmZuQW9uMzVmSm52NU9fYjB5U1RrRzBld3NDR254dkVZeWItQjNmODhmN3ZOMk5rYVZLSGZVX0t2bzNBLTdSaUpQYw?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-11-12T08:00:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Anif anunció que respalda la ley de rescate fiscal, pero pide al Congreso ampliar los recortes del gasto público, no aprobar el cobro del IVA y vender ISA",
    "url": "https://news.google.com/rss/articles/CBMiowJBVV95cUxOVl85Um9PdksyTmp2MndGdUxzemUzUGJEdENrUDVKQ2JHTzRsNTRzMUYyNkc1QkkzWFFLbG40MFdSNGlRVEJVeFJYTlotWEJ6NzZxTmtpdFA1Q1htbUVfdng1MTVIOFpZdnRQVWdJNUcwckJIUHFmTVlydDFmYjR2cHF4RGpGMUhsTFVVRXZ0UFFpOU12MkZoZjhIRzUwaEhHY3I1NDIxcVNXSlkzekpuU1BBQmJyUHNfUVJ4SzFaX0RncGtPeHQxUlBfWFNzZEdsa21BTXZYa3Q0TDRuNGE5VElaZVhIb3hoeGNCZTdXaW84T2F1ZzhnZDdUYjJ2SE5WNlA2eEdNb0w2akhzbHh0NENkWHVCaENMRnFEOW8zWTYzMFHSAb4CQVVfeXFMUFpMd1I2am11VEc0R3dYQ3Fqam52UUFHaGwxQU51SThZeXlpZ1BWYUthNmRaRG1uaDNicTB4ZHZBWjVEeTNjdGdLN19ReGRjd0FCQlZqemVQWjVucGFGYk1jN3otUnFLS293WDhHT1JpbFhBWDZfUEZfekV0bVN1aHAxUFJSVFhzcnVrWHNXakVuMy00T3d4aFFLN0lvcS1NdUJ0MkZrODVjY3psb2NaOHNKQXdlVGZsQnpObUo4OXl6S3JwMEg0d0lHRnhYLWtEMVctSHluMFlEVG5yNnBsXzh1TnE0T1VJU3hhcFJZYWRxckdJaDRoMVc4QklYZ21RdlpuMlpEVmZycDdqZWk2SHAySlJUZDB6d0Y4S0p1Skk4YW1nSF81RU1hRXltQTNTZWYzT3NHbUYxSjNKMUln?oc=5",
    "fuente": "Infobae",
@@ -1682,155 +1871,6 @@
    "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxObTNzQXpydEMwbUJGVnlsWVFpcEN6RGZKaVVqdm1kOC1HR0JJU1p2OXBzazdYOXRxR0NXbC1GRVZvMTY2Z2wzOFp0T0xzQ2dFTmI2SnQtWWt1V01meE96Tmh4c0NDSWxYVFlNR0xGeE5Qei1SRC1NeHRtWHZRdVlHM05RWEFJbWhmWHp6Q0dHTlh4M0pCa3JGNkJ3X0tZYnFFdmMzLWhaT3g4UTJGdkh3NVJYbG5CaVYwV2E3OVNwTmMzbGp1X09fSUNobjRNUWNjRnJyZHZDb01JOEVIblo2X3ltNkZRa0h1SGkxQkRDN0tuYjRLOUNBT3YtTWo4MnN3X0F30gGIAkFVX3lxTFByQ20teGt2cTBVanMtUm1WSzNHOWQxMHNkM2RwRDZRdS0yQzhvbHpTZnRVRERySmRPR3g5Rm1wZGRxQ0xNTjR4WUNRR2Nrc2lTVXB2NFcwUUZLQUFXTllXbEt5T0dtZ2FTbUNzcGNGOGVCaWVTZXpuU1FMdnYzWkJBQzVGUVJGVXBYNkZnS3JRN2VfZ1hmek5QQXBNd0lnVHZOVzBuLXd3cXJTTjViSEs5c1FxUlF0MnhSclRiVHUwTG9xNEt0Y056eDJSNEtwb29NeGV1a01vM0xCa2ZVUWpDNlZvX19LMXozMUd5b1BmY2lFemVJR3NZVzFpRXJIOTNFbkQ2U1BwUQ?oc=5",
    "fuente": "Revista Semana",
    "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Ley de Rescate: 5 medidas del Ministerio de Hacienda",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA3LWtDaXd2TDdpYXpKQTdtVm1uMDRnT3ZsTVJubVJpOHlOT200anBqWllabnd1MDhyUk5PYjEyTkVhbXA2SGowQ2FmME1GdWlLcE9sdEtkeF9HUjRRWm5kWElZYmRkMWJSdEpLbXpiT3JCWFRiMHcwajBpc3c?oc=5",
-   "fuente": "ABC Economía",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Ley de Rescate Económico: el desafío de salvar al Estado sin asfixiar al país",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNVnc3MWJhQ3dQaGlDZ29DWV9CU0VIWkw4a0I1ajlGUnVJdWxabE1jSlhnVDFTdDBsTmRJSkFEaVAxRXpYZENEci1veWtnQmg4T2lVODhwLXVVRUFSRlFMdlQ0aGdOZG1NRlpoczZUTkZKeEZCRzBHUzhRN3prVmhuRw?oc=5",
-   "fuente": "Hora 13 Noticias",
-   "fecha": "2026-11-09T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Rescatar el Estado sin perder a la gente: lo que Antioquia le puede enseñar a la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQVHBvR3J5anZHNFAzZ2ZmNGRqTXg5VGo0ZnFBRS01S2t5M0JFN0t5cjNvb2pDQVl1Vm1WZXhmOXE5amxDWE9ONy16YVFWZk1SVTRnc3JsUlRib09GNmJGNzZRRXZ5Rzl0TEdyTEphQ2M2aHVfeFhUdXB0S2pUcUpiZG9DckZTTlQ5dnU1VGh6TGFxc0Z6R21kMlRoZnZ0eDNWMWoycWJuRnJYTGlaZ1o5SGhhdzNld0Vpb3c?oc=5",
-   "fuente": "Al Poniente",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Posible fusión de los Ministerios del Deporte y Culturas, ¿avance o retroceso? Esto dicen los expertos | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNb1R5YnRTd25WQ2NoUU42UUx4bThpOXQ4LWJrcElmWEhEODVsRDNxT0VmbWNlN0tlbWNQYWtVWUVNUVNpUTRZWWhfdU9za0hpbFdaRG5LbmNLWERyQnhsekswR3RueHRkdzA0TXpBSVg4N1BzNm9DMGJpcDF6WHlWOFllem5rYUZ3YTV5M0NUWTN6a0R6OVI1V0lfRG42ckJSQllSQWdpNEVydXJBWHhSd3Bjb0pweEU3ajRlUVpPbS1uZ9IBxwFBVV95cUxOdHpYTUg5QzZDT2lzdHZOdms0SF9abmpMTHBadmtFXy1IcF8tZnJqVzQyQV83VEJtNlBqU3VvS3lidW1CS0tDWERYbWJKc2VoVWxkUDFoOURNUFdGeVI4bnBvc1JicUJPaURZQWMxYllRT0lPM0w1YnR6SWdKU3V6X1dabWs2SGZsaG40OGxhM0M5aThTaWFIZXZCS2t1c3labzlaTXc4TzBjb3ZkT05kZndMSllrQlJ3Mi1VdFFjX3JiTlgxeHBJ?oc=5",
-   "fuente": "El Colombiano",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Gobierno y Congreso abren mesas técnicas para destrabar la Ley de Rescate",
-   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQRzlaOGI2MWhJa3BJTDZMaG5rY2p0RGMxTnJoVVJLdHpJXzU1LW1NeXFMZjlwQlY5MnB4eC1rRXRlUnhCRHprdXpZdy0td1FrNlpDblVUcllXRFpPc3hBYm5rMGVSTjBXY2RTbFYxbVRrdkt2UV9JQUZHdHBQYW5GbzcxZ3JjQktUVXNsOFc3ZDQwM2d3eGVDUHQtNEVLaTRoUlZ5Z19SZ2M0RXhQaWwzLU5XUjU?oc=5",
-   "fuente": "Diario La Libertad",
-   "fecha": "2026-11-08T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Ley de rescate económico: estos son los riesgos que advierte analista para empresas, empleo e inversión",
-   "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPdmJicVV6WWtqRUlEeEJ4RFNwcmNzRmc0ZzIxNXo3WElHS0pmUzR2bk9IMU1aci1MODBVb2t1ZmxLRG5vR09OS3dfWFdlcnJnYVZQZ2UwY1Ntc3dEYlR6aXp6SjBXR2ZPVi1xYmVhdmN2dHJGVHdlN1VnZ2k1bDg0cFd1YVowdEdLMWNKelNCMTRTMUd1TDZYZVN2dmY4UmdIOUVMbUxNbDg2WE5yT2tPbGRycWFtUEwtbFgwc3g2cHpGY1NOYVNoQVoycGtKZ9IB0wFBVV95cUxQeExMWjNDTWNFaHoxSVpkTkVvMFdVb3pnVzkyMkdwYW1sNFU1Mk1kckpXQ1FaNGJ3X1YxT0toX1oxYXAwSWNtcjd1dFZVdWdPMUxSUG1aNVNmM0lCdVZiWHI3eHpiZXhCMDU5RkdrR2FpdDdDU3VkTDJrckVXMUVsd1l3X1o4ZDBoQ1RJZGROdFM0MGRoWl9FWll6d1dJc0lVTWlVU1B4RVdSTkhaUWxRbzhOc3ktYzVnaGI0Z2xxeFZEcjlyQnVqUFdGU29uamp3QnQw?oc=5",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-11-07T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Álvaro Uribe califica de “insuficiente” la austeridad del Gobierno y cuestiona nueva ley de rescate",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNcUlVRWs2T0FOeU9IcHFBMzFWdjNnZGpaTko1Y00wU0w1NEVoeUV2SEQ3Nm9CTk9HSnBmWkMyTzAzWGZaQjEzRUliLWxWS3c5VGo4c0VqQ0lHZ0NiWWpQMk4wVGxtTUlQdzZ1SWlnbTk2SXlGVjZjTDI0bDZoMFAwNXExMHh2VWZ2bEw4QlN3N3h1WUtTQV9GUkZLYTlOUUdxRHlGY2czRWtDV1hPMEk2M013VTc0RDR5a1VHa000YWVQaUpFeG11QWZYRGFEN3FrMjBnZXRhSmx2QdIB9AFBVV95cUxPQm1ReVZWVEJXOWxfRVNaWFZ4R1NSLWtDWDBleWo5NWNqSG8xOW5peUdqRzQxSzFFMF9qOHFLeXgyYlFzNGdjWDlkMFdHS3ZDcC1GbGthNkpOT01qdjFRYnkybmU1Vy04VkJXTW5zekVGZFJ1elEtMDBBYVFFT19GUHJ5WmhsRlptQ3E1VmE3aDU4bGtWVlkxZ2U5VWdPVWUzVFpDQnQtXzN4OEtlLTZURXRrTkRKTkxzNG94VWhUNmJ0S0w1WGVXLUNEczZmWmZlQlotY3BNaFhjWE5SN05renVJcVhsV3VCQ0xuMHZkSldlOWZx?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-07T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Álvaro Uribe presenta borrador para discusión de la Ley de Rescate Económico: austeridad y reducción del tamaño del Estado",
-   "url": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQelBIZ1hvUzluM1BsaDU1LV9DVkV5cWlWY3B2a2Q0dnlYRWRSZjhZdlFNNDB5RFhSZWhFZUg5eWRGRVNGakRUSlBjQ0U5U28yVGhvNnhybFgzQU9sdHZWM3lrYzRtQXJpamdHSGdZb3dwc1NaaUw5WUJTQVliS0dCNFhUVkJMcjF2Vi1pQU9EVFZrN004WWoySHNzaE1EYy1Rb2VHSTNVY0czQk5CZjlwaVBiV0dsbzI1TE1uMFJ3NFBIak53R0ZDZmVfdU9KM1R0aWhRaXZmZXFueGZMb0FtUzBpaXVvUkFpLUY2c1VnXzNwa0dTOE1scmlzYmx5Nk3SAYQCQVVfeXFMTUFjRGVTNGlxakE0NTE0ZHV1bDFrdU5fOHNCOEVDY3lQdkxsODBlZkZlUDNLUGdqUzVZUVNUWTJoZ3c1RmRfVTl5NlBJVXZGeUs0S3R0N0FidnM3Q25pYmpPVjd6NzN0eEVhU1pkbFJaQmNTSTllaGdxeGg1WWpCbjRTM19HSW5fRzJnTk9LLVJhQmsxbF80X0otZWlQMUZqMGhxb0hvLUY3QlVHSk8zUDhnYjUzNkJvOTlPXzNidmVfNGloeXVzdlFQT0VqTUI0ajlyc3ZFZ3RtUnpXcklha21jOHFsSllleEQydGFwejNEbXkzUVpIOVZZeW52ZHRUeUd6UDE?oc=5",
-   "fuente": "Revista Semana",
-   "fecha": "2026-11-07T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Centro Democrático propone vender acciones de Ecopetrol, reducir el Estado y descartar impuestos a los alimentos | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPYTUtWkh5dlB6ZDR6UEtDZms5VkZTTUotOEdldDBWQjVRalVIc3JGZURKMzlrM0hlRzlOcnhiOUJYWi1XcXdaR3pqSjhpVGRQYXlrQzd1UjlCSUtJc1dHSG92NFVHRzRSS0hPME82UGlqYlRYSHpqbUEzN2ljSVdKdnJzbDQzeFVzVmEydlBFRTcxdHpLN2w5dTZ2QmtPbXNXLWZzMG1GSmdCcUZtcmU2ZGtBUWp0a0xzMmwtTUdoSdIBxAFBVV95cUxNNUF4ZlBPSnJtM3hUWHVDZjc5a2VVTWR2ZkRsS1l1MWU1NnlCcUgtUkZ1d0lUWU9tY0VnTTd3MGp3MHBpNkVqOXUtNzFxRmlhNWRvaDBHckdrUUZBLTN0SC0zdGJsWl95WWJTV1dCaG1CcUhuS1lFai1rM0dqZm5SdzRqckwwVVgtYlJDTTd2VWRSdkthdkppalZLWHp1emlnRUhWQl9zUTVQUzZoQ08wQWU1LWJQX0J0ZmdaNVc4ZWJRUGpL?oc=5",
-   "fuente": "El Colombiano",
-   "fecha": "2026-11-07T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Centro Democrático propone eliminar varios impuestos y reducir el tamaño del Estado",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNLVZOY2N4VWpYOXJIZUlxNmF6aHJHSjUwNExxRDlhNGdCYmJqbEdYVEhYYWEzVFFPVEptOHJtMEg5dHNRSENPYmlOWXF2ZjRHV1QtOWZMWS04MlJjdWFDWEYzRS11VlhCeU8td2JQc1JBeFYyUXFvM1JTajJTZ0hESmQ4ZDNrc2ZuQkZOdUN3cVgyY2IxZi1CZDA4Uy01Q2JF0gGmAUFVX3lxTE5veU9HSktZdzhOYm5seU9sYUwxc0FadEFkaTFXUWxBT2JrbEY5X3FPYmZnMGM1cGF0b0dENDVLdzQwTDVWVnFYREt0SEpLMVNzaUUyLUZ2UGZ2N2NFaFVlVTNEcTJVODNrR2s4OGpwQnhySmYxX3VRODRNSTllVzNYQi0waUZIeVVoN3o3VUZaZmJBQVRSU1MycVNNTm1sa2JzMVdYV0E?oc=5",
-   "fuente": "Pulzo",
-   "fecha": "2026-11-07T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Centro Democrático plantea recorte al Estado y venta de acciones de Ecopetrol como alternativa a la reforma tributaria",
-   "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOcnZfTWsyNmtuWktaWUg2MW1OMTgwSGxCbGlSUkd2SXFUWUNKME9tOThacTA5UVhlTURYYkNvcms5SFlOQXNoWW93TlNMTUo5OUwwS2k4aGtmZ0lrSUIyZmYwcFVNU2pYdmpZVnBwdUlTbzYxU2dUNzA1TnQ4LTh2cU9zSGo4MFlGek5tUWRPb01DVmxieGFpOVdrd183WXJCcHQzMU10Zmk4UjJ6Si1qaUg0RHRIN3ZGVVlwcUFHZVlTTmhuS0NOUWctcXZ2RHotYTR6ckR2a0Zmd2V3LWJHdU5NWGNzQ1lsdUpwT2xKbVVIRlNLQWfSAfYBQVVfeXFMT3JuaW5xa01NSEhvZW9MVFpuT3Fjemg5X2RiVTA5cEZFc2Z6R0RjWXdUcUszRzZjUG9oOHVnTTFJeEZ1YjZsSUVsUE9jM0ppaTgtckhwT21ZblkweEdOOFh1eDFocDVPai0tXzJBWEEwZ0Z1ZHI2WVEzSDBFR3FWNW53YzhNZEUtV1QySURPekIzckxvanRBYVQtVnJTUm91Zllhb0E4cDVWbXEwYXVoS3ZZOEVKYU1xSkR4SEJmX0RsSXVUX3Y5c1hxa0JnaXgydjNMWF9HSlhWbEhPY1QtaUNRcm1tNUx1aUIwN3hFalZKc2FncW1n?oc=5",
-   "fuente": "Noticias RCN",
-   "fecha": "2026-11-06T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Álvaro Uribe confirmó reunión del Centro Democrático con Gobierno Abelardo de la Espriella: presentarán modificaciones a la Ley de Rescate Económico",
-   "url": "https://news.google.com/rss/articles/CBMikAJBVV95cUxPSU9xZHNfMjNyVHFSd1ZFb0FKaFNURFRKb3dha3hjUVZtTnRMeGdiQ0FYM1lhcTBuWHBmaTJqNXl5bDRSbjQ5QXFrMmdWb0VfVDBwaGl4ZDZ0ajFIcGJ4OG9iT2xKaHhmZmZUWXVVRllpWThycGJFcndYX3BKaVBtd0ZXTDhNY1lOWU9pLTJkT0lPQ1cyZWEwV2k1TlRPOFA5NncwYXQzVV9tWkM5c1kxRmVsYVRjczZ2Vm9nNDhNV1VNMHlRcnhKQUJnT1FXRW9BVDFPZEo0UHRGdGE0bGc2WlZJYUdnU3BBNXhFTVlhTjYyMm1lUVV5dVJkcURQbW9uTUZfVkFXbUpscDFacjdWWNIBqwJBVV95cUxNVG5Mb3gyNTRJNEVnRm5McWc3RDM2Rkp2OW5xcFVILXQzZlRNM3lqNXdKSGthbjhZSmxNdXdDOGt5UFdKMGYtVWRVWjZMcG5TVmFKOUJiS1RWVk9VSE10RGFhVzRhQnhpZTcydEZFcmZvZ0ZfZ0tYbjJRTlkwRnpVdG85cE94Si1RbWZHR01QTEFkeUEycVF4Ty1URXN6dWg5d0pJcjRDM1Q5aC1naERGQVVMUlVvMThsS19ESnVEc3lKbjdSZEN1a1FZa29xUXF3Zk96WnJ5c3lqLVZYRDhVaVhFUFctT09keWczUDRNSDhsQkl4NTZZOURyaGRZcXZPYjNJcUFXdjZjRXQzXy1veU5Tc0Vwd0FRamUtOHJEdl81ZTAxUWRvYlRGRQ?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-06T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Que porcentaje del rescate económico que propone el Gobierno de Abelardo de la Espriella le tocaría pagar a los colombianos: esto dice el análisis de un experto",
-   "url": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOOUdNLU1uMVlpZHJpQnVDYVlHNktjNzhZZDAtdVdLN25mbUNub0trbW9kaVNQWUdqVUxUTmQ1SFRDVUg3ekU2T0o3bi1WeTVQTEE2V1ZORmdDSlRCaVNwcERaOVU0bVJwRThfS3EwMlpVZzdYRDNjcnQxeTIyQ3VmcEdySlIyU0ttY3lFakE3NVg1c0dHc3czdGpjT3dWVVVzWTlLb1hwZ3J3b0tLWlJHU3pNaUJhdGx3Vm5abWp1VHFfTTZvYWQ5aDllalRYeDJkVm52RzgxaC1yMmlBY0tPVHI3M3A5QzFFb1hkd19kbWdKOE10NWJNNzY0ZEhIWUJXQmVHbUdCOVRGeGYwNDB1bVZ4ZDJISHJrdS1NTEtxRWE3SlhGc1pTbXJHelfSAccCQVVfeXFMT182VXl5bXBVWkkxb2d3YUZXZW5XbDdka0hjSFo4LVg2UzRfREI1eDF5MzlRRFJ0OHJsZHBWRF9RcUNLQXJnMkk4aWVnM08tV18xQmxKMlJjbHdmYmRRV29KLWpyYkhsZmN4M0JNUDJ2NDVSYnNIZHRjVFpkSS00YVM2NW04c1htT3BpanptdC1LdmVDUUdGd09WaEdYMzE5WWxZYVdnSjlWazdLX1hNamJ2UlNUdWNDMGJUR1lYS1YwVko5QXdYY0Q4Vm5WMEhOTllsaExDRXVFQ05XS1ViOHJHQk5PdnUtRmprekxqQ2YxNW5ZNjRkRDZ5bGFEdlZrNkYwam5OVWRSX1lLN3p2c2FhbllPTC1zeksydFR4N0JueUxQdnFfUkM0NHFXZE9ubGRmcWplNjJWalJYbURNWlRRYWpDTVdJ?oc=5",
-   "fuente": "Infobae",
-   "fecha": "2026-11-06T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Ojo con el recorte del Estado, por Guillermo Rivera",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPcHVYcmtWMlNwdkNONXhaNU5jdFVHOWpNNVdJd21WQjZDSEpxVmswR2tQT0lpdl9DeG95dm92dWN4OUdDbmJ5UUN6SG9ja1JoVjJGQkVrZ1YxWDJ2bkgtMGRZelZxQmRlbWtSa1R4UmRlaDBEcXpfbWhfSWJKWG0yQXdOR1BHRmczb29kTXpKNFYxbkk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "CAMBIO Colombia",
-   "fecha": "2026-11-05T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Uribe le marca líneas rojas a De la Espriella y pone reparos a la ley de rescate fiscal",
-   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPWUg0SkVEOHZmN0laRnlZV1pFODBnMG5QMGE2RDN5QUJ0LWlpSS1fb2t0dTF4YV9MMFpRbUk2V3Z2YlhrYmQ2TUpuZXhMUExHaWFKem51c3hCLXh3bUpvZkpKazVMUU94QWhvd3o0ZGE0ZkZoaXY3ZWQtVW41R0QwVHhJQTZROU11bGRQc2t2YXRuSlEyTWkzOFFRYW5sMzhf0gGmAUFVX3lxTE5EekZNQVhtRU04LVZjN0xKSlZkMFR3cmhxMWU1dF9sSVVoc205SlE0MFVXQzlCYkFzM2VPSF82TVF5QW5BdmdIMUZmTWRtYklKbkNQSXhXczNJcnBrbHR2TzQxWWV3S3hQdzl1clpiTV85ekVaZUZTZUxyR1NfNF9rYUJkdHNQLXkxOV9vZ0t0SHBYZndtVnZJeDhFaFVZTTl5U3ZkNkE?oc=5",
-   "fuente": "Pulzo",
-   "fecha": "2026-11-05T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "“El ahorro que propone el Gobierno es muy poco”: expresidente Uribe sobre la ley fiscal",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSHljeHhfMWZ6enN0RUYxS3RBY0w0QTVtTmE0cEZWNV9xVG5ZMDNSMWhHU1hqMFZCX3I3M1RadXRiZVJzUlY1UU1wY2Q2TDF4RFlOempGMlotWFZJUHZzN2J2b1l0c3EzMkNYY2xVUXA4VTJKdDhta1d4bldwNUtGQS02dm81VF90ZVVRM0tQcWpXZzQ4eVlaT1p0dlp0WTdQTDl6YzMtZXBBNEJTUWVoVEp3NGdfN2hfek5z0gHPAUFVX3lxTE9sOUtYaDhIYW8wSnI5WDBZMnRBa2FHc2hyRUszQXNBOWpwX091c1ZOQ3ZXU0V3N1hpVnFiVUw5QW5hZ3NZc2R5NEdHbVUwMnQ2Ni1ZazU3dTRsZTlDVmVUTjVHdGxuMjFjb0lPZld5MElfREpXSUUtLU1pTFl3ckd5T01aMExvdTl2czJtLXFyS3psUUNXYndKWGxUSTgzTFZkZG1MaXdaMHJPX3l4VUtMdlE0WEUwTE43eEVENlgtTUhid0pkdUQydWE2dVZGdw?oc=5",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-11-05T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Gobierno propone reducir a la mitad los contratos de prestación de servicios en 2027: así afectaría a los contratistas - El Diario",
-   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxQV1Y4Q1pYZ3BlRVAxS19DaFFEeFVQckdCUFV3N2RhRlYzSzhFTjRlaVhzQUdrdDBmY2tGVGRlS3dMY3hrck5Fd0hJSWsxQ0JiU1FXY01zeklwX3pwLUVzMzVnMFhEUjdOb21Ydk8yOUt0UkdzWV8yd3NKVnI0a2NOUG9vLW1Nd2ZSSGh5QnlXWXNnZU8yZ2poeHRTTzlITnBQVlRybzVXNktSRjdodEFKMnJrNS1oUURfQk1Gb2Fxc3N0dVhyMXJrVm1HOFFvMXlNcFhuM3VRZlpqR3RyXzRDUEtOeVI1MHdmOTJj?oc=5",
-   "fuente": "El Diario - Noticias Pereira, Colombia y el Mundo",
-   "fecha": "2026-11-05T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Incertidumbre por poderes adicionales al Gobierno con Ley de Rescate Económico",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxORUtKYlByVWV5eXR4NmZ3ZHFqajA5UExLdzlobDlQTkhsbGdfODFYREFNYmt0YW5aWGNyZHMySjYyeVF2dUNGLVRjalhlUWNQS0p1TXdlamJYbUp2blhGbXpKRjhMT216dzBITXotYmhXR2xtUTczMURHT0ljc2d4TVA4cDNTc21nZUVqa09BbmFWZ3lOQ2p2aDlEZEJKWlpmUmdIb19SV2ZJc3dXZ0R2R2tBV0pZeFBDU0VF?oc=5",
-   "fuente": "El Nuevo Siglo",
-   "fecha": "2026-11-05T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "Ley de Rescate plantea ahorros de $44,6 billones con recortes a contratistas y nómina",
-   "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNODJtLUdFRDBXbFE3QlY4emk4RzhlYkJISkZ3V2p3U09mdnhzcklNb25qeE1DeFpFLVI5TFBjeVluTFh0c2xRTXdtdkVpdkdYYTlnV3JQTFY4aXRNT2tyemxPLWNMV2hRYk5GWXdCZnpNVndGV3JwWHNHUDdSdkxvTGFfWi1VWWVNZTdpU2ppVUVBT1l6eUpCYXdXUmxSOVJzQzgwZExkNWwza0Q0Q1o2VHhOckFRdWlXZEJLTmkzY2M2UUdna3RV0gHHAUFVX3lxTFA4b0VCNlUxejdFSmt1TjRXWW52M1JLRkVxTy1VWWpoUkNPbkNuV2VwVk80U2ZKb1FXR2FQSEktWmVJemZ4a1lVQXJqYnc1TWlFMHRZazByc3N6akR3MmlpU2hMUmtkdlo3SHRqQXd4d25ScUV5WGJsaGp1QnBlZmJDcnVuSDZWaEo4Vm1BemxteGRPOGNESVpuTnNGYUpZU0dGM3ZfRWhtVjl3MFd3aFh6dDBhTzdud0RsQ1hPSDBJakVRV1VzeWs?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "LaRepublica.co",
-   "fecha": "2026-11-04T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "El político paisa que De la Espriella empoderó y será el cirujano del recorte del Estado",
-   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNOHkzam9lcjV3YktVaEhDdHFOWTdkUm5zbzRMemJoWHd4em5kbU9HdFE2VHJQR1Ixd0xnRlFnQW54VGJrbVRpNUV1bTZyMUNKRXlUX0NBMVBmLWJhT0huaVk0MkU0NW4zRFBNaFE3cHZyTUdxWmJEdGJkcEdyY2cwaHRORURNazlfU3NYWVRoRFlvaTRLNmFOUC0tTWRVVld2NG1NbmhxVGR6ZFVER0lNNk1ZZkJGQmM?oc=5",
-   "fuente": "Las2orillas",
-   "fecha": "2026-11-04T08:00:00.000Z",
-   "imagen": ""
-  },
-  {
-   "titulo": "¿Qué ganaría y qué perdería Colombia si se fusionan los ministerios de Educación y Ciencia? La idea que se cocina en Gobierno para recortar gastos",
-   "url": "https://news.google.com/rss/articles/CBMinAJBVV95cUxOVE1JeWNZcFFhNHVkS3Y5OE02cjM5bVBvcmNTb2ZLWkprRkVYX1FmV2xqQjhFRS1GTG52aVpfdi1CQW0yOFNzdnBQQS1ESWRTcl9jdXRWY3d6MjdKVEMzUFFHemF6VDRaeGxvaFcyUjVnRXpHM3JoeWJNVWpQX09aaG5lX0pnSmpUbG8yd0RRMFpHdllFXzFkYTlXdjFTSDJKY1lrd1JCYS01TlNNMFd3dUQ2RVF3ZW9nQ09LRHdZTExsWWY0MXdJOGdHTEI1dEFKWTEzSTNyZldFQlFFWlA1ajBQRWhLR0h4NkMtVGs5TktZYTdfTkpRWE9WckdaNzJEX0EyeEctSzJlSHV4RDVva3JpMjJVUlk4RXlmRtIBogJBVV95cUxNV3VlaFA3c0ZPSXZiaWZUZzlSeEhGWG8yZ0R1a0xyT0QyUldvc19CaW1kdDZYQ0JEZ3lJclJKTl8tQ0pFVUpmekZTUWFWaEJnd0NoSUE2d0NYM1VWQllKa0dyMmFycWhObEdtUlpJR202VEVVUkduNWhOV1VSbjBuRGFIM0d1TlZEbVdFRm5rOHd0UWVWeGhOcUpLWEJBRzZKR1N5ck85eC1WR2c1dmlQU19OUkhuT0ZOdEd2NU4tNy1vbEdJVUpnYmRqU0pHd3lTMHNBY0MtRmJnb2xoRmFtQl9PZGg2VHItSjJNNnZnUy16UGFxaS1ieDQ0YVU2WXFkR0ZzNWhxSlpOZnhhaFk2Q0E1cThnVjBSVnZZWDFueHZFdw?oc=5",
-   "fuente": "El Tiempo",
-   "fecha": "2026-11-04T08:00:00.000Z",
    "imagen": ""
   }
  ]
