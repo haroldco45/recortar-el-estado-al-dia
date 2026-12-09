@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-08T22:28:08.863Z",
+ "actualizado": "2026-12-09T07:14:16.201Z",
  "items": [
   {
    "publicado": "2026-12-08T22:28:01.570Z",
@@ -119,6 +119,15 @@
    "visto": "2026-12-07T10:45:20.457Z"
   },
   {
+   "publicado": "2026-12-05T07:14:08.922Z",
+   "id": "wHPt5CQrQ7M",
+   "titulo": "MÁS IMPUESTOS PARA LOS COLOMBIANOS, ASÍ AFECTA EL BOLSILLO",
+   "canal": "Finanzas con Criterio",
+   "hace": "hace 4 días",
+   "duracion": "8:54",
+   "visto": "2026-12-09T07:14:16.201Z"
+  },
+  {
    "publicado": "2026-12-05T00:06:07.078Z",
    "id": "gx5qg0RuQEM",
    "titulo": "De La Espriella anuncia recorte de $24 billones al Estado",
@@ -162,6 +171,15 @@
    "hace": "hace 3 días",
    "duracion": "2:12",
    "visto": "2026-12-07T10:45:23.127Z"
+  },
+  {
+   "publicado": "2026-12-04T07:14:08.922Z",
+   "id": "oN5N5Gghn8A",
+   "titulo": "De La Espriella solicita aprobación de la Ley de Rescate Económico para “hacer recorte burocrático\"",
+   "canal": "RED MÁS Noticias",
+   "hace": "hace 5 días",
+   "duracion": "0:11",
+   "visto": "2026-12-09T07:14:10.754Z"
   },
   {
    "publicado": "2026-12-02T11:00:27.971Z",
@@ -252,24 +270,6 @@
    "hace": "hace 2 sem.",
    "duracion": "14:06",
    "visto": "2026-12-07T10:45:16.637Z"
-  },
-  {
-   "publicado": "2026-11-23T10:45:16.059Z",
-   "id": "UqZNlgzggbY",
-   "titulo": "¿Qué plantea la contrapropuesta del Gobierno a la Ley de Rescate Fiscal?",
-   "canal": "Noticias Caracol",
-   "hace": "hace 2 sem.",
-   "duracion": "2:48",
-   "visto": "2026-12-07T10:45:17.837Z"
-  },
-  {
-   "publicado": "2026-11-23T10:45:16.059Z",
-   "id": "2susXXFIc18",
-   "titulo": "Ley de Rescate: el Congreso no vota el recorte, vota un permiso",
-   "canal": "Pablo Gonzalez Delgado",
-   "hace": "hace 2 sem.",
-   "duracion": "1:17",
-   "visto": "2026-12-07T10:45:17.837Z"
   }
  ]
 }
