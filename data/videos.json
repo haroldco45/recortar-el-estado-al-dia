@@ -1,6 +1,24 @@
 {
- "actualizado": "2026-12-09T07:14:16.201Z",
+ "actualizado": "2026-12-09T22:35:24.417Z",
  "items": [
+  {
+   "publicado": "2026-12-09T22:35:17.051Z",
+   "id": "HXueP4BmW7U",
+   "titulo": "Espriella anuncia el recorte más grande de la historia: $24 billones | RADAR GLOBAL",
+   "canal": "Radar Global",
+   "hace": "hace 11 h",
+   "duracion": "10:17",
+   "visto": "2026-12-09T22:35:18.412Z"
+  },
+  {
+   "publicado": "2026-12-09T22:35:17.051Z",
+   "id": "4bpDBmNN6yo",
+   "titulo": "“Planta central de la Contraloría debe adelgazarse”: Andrés Guerra pide reducir el gasto público",
+   "canal": "LA FM Colombia",
+   "hace": "hace 9 h",
+   "duracion": "17:14",
+   "visto": "2026-12-09T22:35:19.617Z"
+  },
   {
    "publicado": "2026-12-08T22:28:01.570Z",
    "id": "mmnFk6QkhKM",
@@ -227,6 +245,15 @@
    "visto": "2026-12-08T11:00:35.015Z"
   },
   {
+   "publicado": "2026-11-25T22:35:17.051Z",
+   "id": "UqZNlgzggbY",
+   "titulo": "¿Qué plantea la contrapropuesta del Gobierno a la Ley de Rescate Fiscal?",
+   "canal": "Noticias Caracol",
+   "hace": "hace 2 sem.",
+   "duracion": "2:48",
+   "visto": "2026-12-09T22:35:19.040Z"
+  },
+  {
    "publicado": "2026-11-25T10:45:16.059Z",
    "id": "9Et7WnLY6cc",
    "titulo": "Recorte del Estado y nuevos impuestos: ¿cómo se financiará el rescate fiscal?: Jorge Vélez",
@@ -243,33 +270,6 @@
    "hace": "hace 2 sem.",
    "duracion": "7:36",
    "visto": "2026-12-08T11:00:29.674Z"
-  },
-  {
-   "publicado": "2026-11-24T10:45:16.059Z",
-   "id": "EJ5xfv2oNJA",
-   "titulo": "Impacto económico matutino 23|11|2026 Colombia | Rechaza medidas de austeridad",
-   "canal": "teleSUR a la Carta",
-   "hace": "hace 13 días",
-   "duracion": "7:20",
-   "visto": "2026-12-07T10:45:23.127Z"
-  },
-  {
-   "publicado": "2026-11-24T10:45:16.059Z",
-   "id": "9BjJycVh23g",
-   "titulo": "Impacto económico matutino 23|11|2026 Colombia | Rechaza medidas de austeridad",
-   "canal": "teleSUR a la Carta y Multimedia del SUR",
-   "hace": "hace 13 días",
-   "duracion": "21:25",
-   "visto": "2026-12-07T10:45:23.127Z"
-  },
-  {
-   "publicado": "2026-11-23T10:45:16.059Z",
-   "id": "zk2AOnn2Jpw",
-   "titulo": "Tijeretazo al tamaño del Estado: proponen eliminar 64 entidades públicas y reducir ministerios",
-   "canal": "Blu Radio",
-   "hace": "hace 2 sem.",
-   "duracion": "14:06",
-   "visto": "2026-12-07T10:45:16.637Z"
   }
  ]
 }
