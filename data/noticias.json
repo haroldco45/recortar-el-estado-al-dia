@@ -1,68 +1,119 @@
 {
- "actualizado": "2026-12-17T20:38:26.953Z",
+ "actualizado": "2026-12-17T23:56:44.320Z",
  "items": [
   {
+   "titulo": "Senado aprobó que aguardiente y ron paguen IVA del 19 % y no del 5 % en la Ley de Rescate",
+   "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQN1dNQ29wU1pIbnZaN2g2ajBvVEtSQUtaMFYtU2VSdnB2czdpb2ktTVBQWkdieWZONXdud0xSTVpYNVNKUW81cWNvTmc3cS1jaWxWMUFoV05tVzNENkM2M1V3clptWUdxZDBPd1dPYWJuR2I1OVp0dWpBN1lKT1RiQVB5bkNzLXNGTENUd3hQM2tYUldCRzdV?oc=5",
+   "fuente": "Minuto60",
+   "fecha": "2026-12-17T23:41:34.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Los colombianos se salvaron de pagar más por el Soat, los combusitbles y en aportes: qué otros impuestos eliminó el Congreso de la Ley de Rescate",
+   "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPNDJoOUZrVXQ1TnVsQ0lVcFJVdmc3YVVDX1N2YndYeEZ2czhvSHdyRXQ2UkRUSUstdGwwR25PMUVVUDl0VjFUUXlZaVZ0ZUlVdnJxc0NOWDc2RjYyRnVZNEs5UUZ5d1dvYXktazk3dG5kSDBFUXhZUjc5dEZwUTV2WXdqTWVpZVF5TFQzajBEOVI1Q2lVWXpHRlo0VXJ5bUEzUFpsS1Z2cFJXR2ZOQzFyaldFaVFHNlpPUFRIWVdMX0xfeTJOeno4dFJzazltNGcwWnRGY0RwS3hESzZ5aHMyWkN0YUFBYkpxQlB2Y1ZCWlFIT2lsT0pRZUpmYXlmQ1JuZm41dFV0eXZmd0g5XzVfa3FYZTlFRWvSAbICQVVfeXFMUFJIcG9QVW9TdmVoZzhmRjhoZ1ZhMzNQY2FDOHlhakhjMExvYU9pNHJvOVFjd3poWHZlaW1VaEZfTkxpTzQ3bU95SEJMRF9Ja29IQ0hWS1R0aHhFb3dYeUdzLW1kUmxBREctU2pnMmtNZnBHWEhsc25HUDhtQ2RoenYyQTNkTF95d1lKZEhNb2JadEpjUENVdGZkUkM1b3VIeGpXbVVONEk4VUxtbzNMdXNtWG16SGtRSmFMSHlJMVFZN1VLQmI4Nl93YkVibzVuWDNabTB0RTZKZkg1SnJha09UcjVLVllZaFlUTkUtT0g3c3JDU3FmQzNtUE16Mkg3NnFpdHhBLU9yZ1JCT0ZZbGZWNDBFMVBHR3VCZC1QdWxoWlo3YnFFOXRBbGQ0dk5oVFNn?oc=5",
+   "fuente": "Infobae",
+   "fecha": "2026-12-17T21:05:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Senado ya suma más de 80 artículos aprobados en la Ley de Rescate y 13 eliminados",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQc3k5MF9pZUdMcW14TzNzdG0xSWhpNE54SFR6SVE2eXpLZERxYW1USXRnVEZiZWFPWDVLR1lhd0c4SmJTS0VIazItS0JqXzl6enZ2T0d0N3UwWXFkanJud1BsTHdLQ21kVEdENHI3ME5LaVM5enZEU2tnSy1zTUY3MjN0aG4wT3dOOHJoYy1zSnFLVVJseDB1U25vbk9OY0wyTGxvZ1pJMHp3ZjBLRUNsVzNra0lfbXZ1WVZ1enVsUdIBxAFBVV95cUxQSURUbTdqNjZFX2lqMElINjNTYnp3S1NoZlZnMFpIM0xoR1dZVk1tSUlySHBJN1dLSnBZOXN5THlGRHJUUU44SFRSQ3ZxeHBrX19peThLRzJBdGM1QjRpUm1jSWNIeFQ4TUYtaUh3bWItRkUxcHhMUnJQT0xjclNIYk0zODhGTmd3dDVDMEJCMl9aWWh3TkIxdDhNa015Q1o5eUFkcUl3TmFBekNMakJpU0JvekoxNEpqem9YOTUwdWh5YUZq?oc=5",
+   "fuente": "Canal 1 En vivo",
+   "fecha": "2026-12-17T20:59:07.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Facultades extraordinarias al presidente De La Espriella: entidades que podría reformar o eliminar",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQX0JfWUo4UWlNNHplWHhfYXQ3UTViOHZrRkg5eWVFTVozMXRidFRPc2lEbXBqMG94UDBPUjJJUTNrODF4b01iWUg4WjB5VURUNkFBYlpjYXloNjJPeTN1S1NfNDN5bFB4cUkwbklWYk01NEJLWHRJTkNlNTY5WDhRVUlnRGkxR3J0eEVISW5NZkQwY3gxSDRTUW8zYWtxYWlxdmZIVWNXa3czbEdvMTA1bXNoNW55R1Y1OUx1SnlnaEdpbkpjS3l1S0RaRFrSAeABQVVfeXFMT0ZqRE8xVUotaFc1NFhOMnRjSS1LWG40VGVGeGRuc29kMVFVR0R0X3hVRno3RlBsM0lqLUxPM1JneWRILU45UTFNdUhFaWhGY1l6Z3J5dmUzS2xLNGlFMmhxVU9GMU5LbGp4X1JJN2IwdE1uWEhTZHdXVlhJZFhrQk01UllSQkdjdTRkYXRXMGVDNG85bG5iZml2bG5TcmU0dkJYbVV6YmJGWGRqcDZSTjByb1ExRUw2aDlzTERueHdMTF83NElqUWY2eGRWT2l5S2ZXYTNrUWM4bENVN2xoZG8?oc=5",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-12-17T20:29:06.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Ley de Rescate Económico: Senado aprueba 33 artículos y Cámara 30",
+   "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPbjZiTVRReDVuWWRSV0RneURlbjhoQnpFWU9jTGFNdGVXYWpSM0poMm5nLXFpQ29nU29DWTNGeUpEc25LMjFDQWFMU0pmcm9OZFdydUs2QWI4SHRxZTJ3dlJwZnZlbkpkWjREem5qcDdUZGxQQnZOaGV6cXZLZWJ2R1FmM1BOSzlQRFptazhYaVp4aGNNcURHb3k4N3FUNThL?oc=5",
+   "fuente": "Análisis Urbano",
+   "fecha": "2026-12-17T20:00:13.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Avanza el debate de la Ley de Rescate Económico: Senado aprueba bloque de 47 artículos",
-   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTRZV0FiM0NPdk90emRBbWFJMFdiZHdhZjU0TUJsN0ZENVJoXzczVjNaV1YxcTFWa3ZhMEx2LWZDVkgzVWdkWnJ4U3A2WVR1UlVKSVBqMTM2UElTamZTUGszbHktS180N1ZUeFVoZHpJMFVWa2dOcFUybkw2ZlRtaEJVMmliczQxaTZ2MXFPdUh6N0hsaFkwbFM4QWk5MGQxM2JLaXdPWjV3TnNpOWhYLTdvdWNJUUFrR1huc3ZB?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQbTRZV0FiM0NPdk90emRBbWFJMFdiZHdhZjU0TUJsN0ZENVJoXzczVjNaV1YxcTFWa3ZhMEx2LWZDVkgzVWdkWnJ4U3A2WVR1UlVKSVBqMTM2UElTamZTUGszbHktS180N1ZUeFVoZHpJMFVWa2dOcFUybkw2ZlRtaEJVMmliczQxaTZ2MXFPdUh6N0hsaFkwbFM4QWk5MGQxM2JLaXdPWjV3TnNpOWhYLTdvdWNJUUFrR1huc3ZB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "IFM Noticias",
    "fecha": "2026-12-17T19:55:40.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "La Cámara de Representantes le otorga facultades extraordinarias a De La Espriella",
-   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdElESHZ2cnQ3ZElsMXBLakdZSzNwWXNocV96TUR0YmlURkpqMUlxSlhhR1ltUW1CUlVIM3FCcnVwUUZ5UmxTQkxNZ183VTZDa3FkNmo5WmY3c1YwaXVZaFpGX2JPZE1BZlM4eS1xazBKSDAyZkZRT3k1eFB1TnpFcmNpamNOeVVnbUhCWnhYS0p1TW95QTdYMXc4bE9IYUVkWlQ4QjJUWkFVM3Ntb0h3TG1fT0pfZDk0cVhfb3k0VQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNdElESHZ2cnQ3ZElsMXBLakdZSzNwWXNocV96TUR0YmlURkpqMUlxSlhhR1ltUW1CUlVIM3FCcnVwUUZ5UmxTQkxNZ183VTZDa3FkNmo5WmY3c1YwaXVZaFpGX2JPZE1BZlM4eS1xazBKSDAyZkZRT3k1eFB1TnpFcmNpamNOeVVnbUhCWnhYS0p1TW95QTdYMXc4bE9IYUVkWlQ4QjJUWkFVM3Ntb0h3TG1fT0pfZDk0cVhfb3k0VQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Quindiano",
    "fecha": "2026-12-17T19:51:57.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Cámara aprueba facultades extraordinarias para que De la Espriella pueda recortar y reestructurar el Estado",
-   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGZSSk9CeEE0Y0I3LUVXcnhlYmNmaVNHTGFyX0taQ1RWQWZPdzRyUkZqNDh5c3ZSUmlnYTNXbzJTbVd3YTh5X3VXWmd4LVFMSEZkV3J1SWF4eGFndExEN0oxci02b2l5d2VTTFdGdi1QYjdhVm5idjJvaEUtUXVRNFRJOTZlQ1N3c25CMFdjTjdyR01zSXF4OFduNU5HYjlYODZ1Tk9RMFBKaHUxZ3Y4dGlkcUFzMENZTmduWE8yTVdFYnJlaWRMUjQ1Wm53QkcyemJxaDVENk1iUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVGZSSk9CeEE0Y0I3LUVXcnhlYmNmaVNHTGFyX0taQ1RWQWZPdzRyUkZqNDh5c3ZSUmlnYTNXbzJTbVd3YTh5X3VXWmd4LVFMSEZkV3J1SWF4eGFndExEN0oxci02b2l5d2VTTFdGdi1QYjdhVm5idjJvaEUtUXVRNFRJOTZlQ1N3c25CMFdjTjdyR01zSXF4OFduNU5HYjlYODZ1Tk9RMFBKaHUxZ3Y4dGlkcUFzMENZTmduWE8yTVdFYnJlaWRMUjQ1Wm53QkcyemJxaDVENk1iUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Análisis Urbano",
    "fecha": "2026-12-17T19:46:17.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "EN VIVO Ley de Rescate Económico: Cámara inicia debate de artículos sobre 4 x 1.000, criptoactivos y deudas con la Dian",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYUdzQzBZWG9jYW5mZzRnM0M2cGlHU0kwTHpUd0lxeGJOazlNUTNpY0dIUGtfbVlrNVFMNE0zQ21HVFMtaER1cUtsdW5oRTRsREFpNDhocVJFd2VxdzhSRmVOR2pzYkNtUHRkZ0lIbXZxV3lJc095Ti1zXzd0QXBxeTdoTi1ENW9rZkNaR1NRdll4dHlJWDB1RDVRREdHWHRTbm9MSlNqeTItcFJhZXVLRy1Gd3Z5eTMtZmcydFZHZzBfcWdSR1p1a1lTMEVVMmFsYzdmTk5KR0ZSUFB4dUxZQnNEb2d4d9IB6wFBVV95cUxNeExpOXc3UmtxdEN1SlkyTi1mYnk2bUJxOHNwT0RxUlU3akJTeUpsel90c1h3b2c0N3dRZFpOeVdHUnc0TTdYVk8yNlNneG1kNGdqRHZVRzBFMF9kaktmOXJqYzFXZHM3cGhoSndwdUhNeHRjMzNmNnc5Yi1DdUtZSVdyMldkTUdyc0pOLXgtUkQ0T2xjQ2hYa2JlOVZua0p6QXJHRi1rSVNnWl9sT1gzNXk1enJHeERmMXB3SlhQRVduRkxGQ1BVTU55djZtckU2c2kzc05YbHNvdU9FcXI4N2xJazBTdWNnX1Aw?oc=5",
+   "fuente": "El País",
+   "fecha": "2026-12-17T19:31:00.000Z",
    "imagen": ""
   },
   {
    "titulo": "🔴 En vivo | Senado y Cámara continúan el debate de la Ley de Rescate Fiscal en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0xqY0t5YWFwTmJYWlhBTTdyRFN4UzdBc0I2WmhQeEQzQm9SNFhPQUNUZ3FDTWw1a0NpQmxGbDlGUHU5X09WcS1Ka205b0R3RkhxVTI1eVpSZF9Qa0VEeDg0M2hLMW5zLWRMZDVmSlkzSVBoWF9RREl6QnhQc1dlWncya2JUS1YxZFdTQnNpMzVmdw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNQ0xqY0t5YWFwTmJYWlhBTTdyRFN4UzdBc0I2WmhQeEQzQm9SNFhPQUNUZ3FDTWw1a0NpQmxGbDlGUHU5X09WcS1Ka205b0R3RkhxVTI1eVpSZF9Qa0VEeDg0M2hLMW5zLWRMZDVmSlkzSVBoWF9RREl6QnhQc1dlWncya2JUS1YxZFdTQnNpMzVmdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto60",
    "fecha": "2026-12-17T18:41:17.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "EN VIVO Ley de Rescate Económico: así se mueve el debate en el Congreso; expresidente Uribe celebra acuerdos",
-   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYUdzQzBZWG9jYW5mZzRnM0M2cGlHU0kwTHpUd0lxeGJOazlNUTNpY0dIUGtfbVlrNVFMNE0zQ21HVFMtaER1cUtsdW5oRTRsREFpNDhocVJFd2VxdzhSRmVOR2pzYkNtUHRkZ0lIbXZxV3lJc095Ti1zXzd0QXBxeTdoTi1ENW9rZkNaR1NRdll4dHlJWDB1RDVRREdHWHRTbm9MSlNqeTItcFJhZXVLRy1Gd3Z5eTMtZmcydFZHZzBfcWdSR1p1a1lTMEVVMmFsYzdmTk5KR0ZSUFB4dUxZQnNEb2d4d9IB6wFBVV95cUxNeExpOXc3UmtxdEN1SlkyTi1mYnk2bUJxOHNwT0RxUlU3akJTeUpsel90c1h3b2c0N3dRZFpOeVdHUnc0TTdYVk8yNlNneG1kNGdqRHZVRzBFMF9kaktmOXJqYzFXZHM3cGhoSndwdUhNeHRjMzNmNnc5Yi1DdUtZSVdyMldkTUdyc0pOLXgtUkQ0T2xjQ2hYa2JlOVZua0p6QXJHRi1rSVNnWl9sT1gzNXk1enJHeERmMXB3SlhQRVduRkxGQ1BVTU55djZtckU2c2kzc05YbHNvdU9FcXI4N2xJazBTdWNnX1Aw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQYUdzQzBZWG9jYW5mZzRnM0M2cGlHU0kwTHpUd0lxeGJOazlNUTNpY0dIUGtfbVlrNVFMNE0zQ21HVFMtaER1cUtsdW5oRTRsREFpNDhocVJFd2VxdzhSRmVOR2pzYkNtUHRkZ0lIbXZxV3lJc095Ti1zXzd0QXBxeTdoTi1ENW9rZkNaR1NRdll4dHlJWDB1RDVRREdHWHRTbm9MSlNqeTItcFJhZXVLRy1Gd3Z5eTMtZmcydFZHZzBfcWdSR1p1a1lTMEVVMmFsYzdmTk5KR0ZSUFB4dUxZQnNEb2d4d9IB6wFBVV95cUxNeExpOXc3UmtxdEN1SlkyTi1mYnk2bUJxOHNwT0RxUlU3akJTeUpsel90c1h3b2c0N3dRZFpOeVdHUnc0TTdYVk8yNlNneG1kNGdqRHZVRzBFMF9kaktmOXJqYzFXZHM3cGhoSndwdUhNeHRjMzNmNnc5Yi1DdUtZSVdyMldkTUdyc0pOLXgtUkQ0T2xjQ2hYa2JlOVZua0p6QXJHRi1rSVNnWl9sT1gzNXk1enJHeERmMXB3SlhQRVduRkxGQ1BVTU55djZtckU2c2kzc05YbHNvdU9FcXI4N2xJazBTdWNnX1Aw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El País",
    "fecha": "2026-12-17T18:07:47.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Senado saca al Soat, combustibles y cajas de compensación de la Ley de Rescate | El Colombiano",
-   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcU9qNldZYU1Xb1RGbnZ1cDVmOG0wMDdGclU5cm5CbTdnTEs0LXdyQ3FjRkxSanN2TXZVd2Z3ZllmcFF0akRLUm0xOEttZ2Q3RlVnb0ZlR0hSY2RCbE81dkhrVlNmdlJvMnlDSGp3QllSYU52UHNFWGlGSEktWGxXLVlJTDI2OVVsT3o2cl8tTFI2WnMzS2FoU05JUGhMa3Q1eFNj0gGoAUFVX3lxTE5yaDlvNm9uc0pqdDRNdHZzOVI4WnpfMHp0cndSZW56X0pGb3B6X0ZqZC14dkVSZ1hwMTloek9Ldnd3cnNJZ3Y1Mlo3emgzT1R5UDhpWDRUQmxPUDdfenRHMDEzeXhlT01Cb0RiVFBLU0Zsd1lQVG1yNXhBR2xMbmdLTTlpS2JjZlI5X1M4cGhSaVRnbUdqRDNyTWJ4NzhMZlZCZmhvQzVxMw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQcU9qNldZYU1Xb1RGbnZ1cDVmOG0wMDdGclU5cm5CbTdnTEs0LXdyQ3FjRkxSanN2TXZVd2Z3ZllmcFF0akRLUm0xOEttZ2Q3RlVnb0ZlR0hSY2RCbE81dkhrVlNmdlJvMnlDSGp3QllSYU52UHNFWGlGSEktWGxXLVlJTDI2OVVsT3o2cl8tTFI2WnMzS2FoU05JUGhMa3Q1eFNj0gGoAUFVX3lxTE5yaDlvNm9uc0pqdDRNdHZzOVI4WnpfMHp0cndSZW56X0pGb3B6X0ZqZC14dkVSZ1hwMTloek9Ldnd3cnNJZ3Y1Mlo3emgzT1R5UDhpWDRUQmxPUDdfenRHMDEzeXhlT01Cb0RiVFBLU0Zsd1lQVG1yNXhBR2xMbmdLTTlpS2JjZlI5X1M4cGhSaVRnbUdqRDNyTWJ4NzhMZlZCZmhvQzVxMw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-12-17T18:03:58.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Asocapitales dio espaldarazo a la ley de rescate de Abelardo de la Espriella que se tramita en el Congreso: “Cuente con nosotros”",
-   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZE5PNEFVWHBjaHNzV3VtVE9EQ3NVa2dwWUlQWjdaOG1Fdi1RVXlvWkpQZTlSOGZ6MmRiSzFCd2RrLXllUnp1WjR4U3M3TWEzS0J1WDE1R2JwYU9jZWQ4RDIxUHg5RTRlWHNNd1pVZk81cTdjb1MwSU5LV2FVU0FadEFaWHhwcC1VT3FaVklsZzFnY3dCM2ZhZXkzRlBLWktWY2x4SmRTOGliMVhCZmc2OWJfb0lxcHRNakhoVWtmY2dockxCTHh0UmR2VTRCNHdkc2dpdGNFa2pIVmpzaDlDU01uWmhGSDBHeFZXb3dLeDlXRjBSUnBIWUpmUDE2R1VR0gGbAkFVX3lxTE5Jci1qei15N3ROT2NGRFFHdjZJdXA5WVRCS3ZaNjFkRzNnSTFDZ1RkbkptMUdJaGRDcjBwdkhnLXcwUGZscHMyTHYxbUVYUk9qZTBnZXlhNWlrSGJ1UUZJMXFLcjZJZ1BJcUNMYjBsOXJlVlBOZ2RKRG5Pa1JBRDVROUhLdmdsa0NKamNsbUJCRjBnQ21CVjhmYjZUckxVakV4UF85VlR4V24ySkNER2pqRDc3Q3R2WTZKQlgxektMV0xvZ25ZUzdMbnZiNlNjYVlkZE9rMTIwMkE5ZHlrQXdQUDF4bkhHM1JpZzREMWRFUjFiZnVZb0UtcnZHRjZBd3ZCdXUxc24xZEZId3pLTG9SRE5GRnhJbWwtMGc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQZE5PNEFVWHBjaHNzV3VtVE9EQ3NVa2dwWUlQWjdaOG1Fdi1RVXlvWkpQZTlSOGZ6MmRiSzFCd2RrLXllUnp1WjR4U3M3TWEzS0J1WDE1R2JwYU9jZWQ4RDIxUHg5RTRlWHNNd1pVZk81cTdjb1MwSU5LV2FVU0FadEFaWHhwcC1VT3FaVklsZzFnY3dCM2ZhZXkzRlBLWktWY2x4SmRTOGliMVhCZmc2OWJfb0lxcHRNakhoVWtmY2dockxCTHh0UmR2VTRCNHdkc2dpdGNFa2pIVmpzaDlDU01uWmhGSDBHeFZXb3dLeDlXRjBSUnBIWUpmUDE2R1VR0gGbAkFVX3lxTE5Jci1qei15N3ROT2NGRFFHdjZJdXA5WVRCS3ZaNjFkRzNnSTFDZ1RkbkptMUdJaGRDcjBwdkhnLXcwUGZscHMyTHYxbUVYUk9qZTBnZXlhNWlrSGJ1UUZJMXFLcjZJZ1BJcUNMYjBsOXJlVlBOZ2RKRG5Pa1JBRDVROUhLdmdsa0NKamNsbUJCRjBnQ21CVjhmYjZUckxVakV4UF85VlR4V24ySkNER2pqRDc3Q3R2WTZKQlgxektMV0xvZ25ZUzdMbnZiNlNjYVlkZE9rMTIwMkE5ZHlrQXdQUDF4bkhHM1JpZzREMWRFUjFiZnVZb0UtcnZHRjZBd3ZCdXUxc24xZEZId3pLTG9SRE5GRnhJbWwtMGc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-17T17:18:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Facultades extraordinarias: este es el poder de De la Espriella más allá de ministerios",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOVd0Zy1hUGNab2QyaWlvTUxDemdUYUd3eHYtRDBFbkl6UWFlcVRfaGQtNm5RUldKYVFHdjk1dF9hd1lCbElFVGNraWhNeGh3dWx0NmVla3NSZW9TVVAzVHc5cGpPd3RfZVhDRllpUV9FNE5iLVhFd0tMTGZyam9BdmRNcjl1cnNNWkFhWk1FNThVR0l3LVBubHl2dWRsbGExcXh6SERPaGFTYlYzbllvNWZxLXVZTmpuWkFTMmNoSm03RjA2RnlnVXVBMzRPRUNmby1rOXkzdFE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQOVd0Zy1hUGNab2QyaWlvTUxDemdUYUd3eHYtRDBFbkl6UWFlcVRfaGQtNm5RUldKYVFHdjk1dF9hd1lCbElFVGNraWhNeGh3dWx0NmVla3NSZW9TVVAzVHc5cGpPd3RfZVhDRllpUV9FNE5iLVhFd0tMTGZyam9BdmRNcjl1cnNNWkFhWk1FNThVR0l3LVBubHl2dWRsbGExcXh6SERPaGFTYlYzbllvNWZxLXVZTmpuWkFTMmNoSm03RjA2RnlnVXVBMzRPRUNmby1rOXkzdFE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "CAMBIO Colombia",
    "fecha": "2026-12-17T17:04:33.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Cámara aprueba ley de rescate fiscal: facultades extraordinarias y artículos eliminados",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ucW5aYUNJbTZvVFZXbEhOdXFZR004Y2cyTjFkZ19Dd3RHQmN0Q2w3Z2JnLS0ybVpVcVdQVVdjUnAtUDRFX0I5S2pTV0FEb21SekdYdzNJdURLa1VqVzlSZFJnd3pCOWhCcU9NQkRMNklIV05W?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5ucW5aYUNJbTZvVFZXbEhOdXFZR004Y2cyTjFkZ19Dd3RHQmN0Q2w3Z2JnLS0ybVpVcVdQVVdjUnAtUDRFX0I5S2pTV0FEb21SekdYdzNJdURLa1VqVzlSZFJnd3pCOWhCcU9NQkRMNklIV05W?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Emisora Nueva Época",
    "fecha": "2026-12-17T16:55:38.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Cámara de Representantes aprueba facultades extraordinarias para que el presidente reorganice la administración del Estado",
@@ -81,6 +132,13 @@
    "_intentado": true
   },
   {
+   "titulo": "Luz verde a facultades extraordinarias para el presidente Abelardo De la Espriella: inicia la reestructuración del Estado",
+   "url": "https://ifmnoticias.com/economicas/luz-verde-a-facultades-extraordinarias-para-el-presidente-abelardo-de-la-espriella-inicia-la-reestructuracion-del-estado/",
+   "fuente": "ifmnoticias",
+   "fecha": "2026-12-17T14:33:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Cámara aprueba facultades a De La Espriella para reducir el tamaño del Estado",
    "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTFlmbnYyVDIxaUVuaFBTRmVYUFRCSVo4YTBUczNoOHFQbklnZl9uU280VXBxdXNaSVk5SVBnTjB4NDE3c2ZBdlV1NEljNTBPaXJRQmo3Y05aUFdycXUxa2xmMi1YRmQ0cmRJSzdma0txY1h0eC13ZEdOWVZzSWd2Z1F5dnBCaTgyQkxOYjhOOHlhVWFVczhBM05KcGNjanNCSFZ0TFhHRF9xUXJLaUZzZkhBQW5pbnBSclE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Forbes Colombia",
@@ -97,12 +155,33 @@
    "_intentado": true
   },
   {
+   "titulo": "Ley de Rescate Económico avanza, pero aún tiene más del 78 % pendiente",
+   "url": "https://elfrente.com.co/ley-de-rescate-economico-avanza-pero-aun-tiene-mas-del-78-pendiente/",
+   "fuente": "El Frente",
+   "fecha": "2026-12-17T14:05:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Cámara aprueba facultades extraordinarias para que el presidente recorte el Estado: entre “peligrosísimas” y “de confianza”, así se dividen las reacciones | El Colombiano",
    "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQc3g4SERuSUZyTDh6YnNXMTJhMkZRZVEyT1Byb0pDT05SMll5Tm45U2x4VGtUWk5MY3gzMzJ5WVVKYVhqaDJLNFZCM3Awb0M3bnBwTFJhQ29hb2lud0hucWxpUlF0enpRNzZhdy1tbmNfUXdMc1luNEw4MTZtUGRHOExNcURncThZdEo1eFlIbUxTQjliSm1nTENVSTZ2OWdHVC1UWE11UUQ3bU0wYnV1bGVjS21leUctV2tTb2YxVGFEOE160gHKAUFVX3lxTE85bTdGdUJ4YnNiZXU5YU1DQ05DdVI4UFpjcC12MnBFQ1RLZ0ZPZ3REMkF2YmhxMkVMTGxNcnFYVlFBN2gtTVpsTTU5NFlGUHYxSVB5bmZOOW5oRzBvelFLdEdDLUZkLUJoQWxWSmFfdmJTb1dONnpmaDkwM044d3NDUVVjVVRHSXQ3Q0lhbXROUXdwSzFQb0NfSnlFRFZOdjNremQ3SXJoRnJmc0ZOODBqNHhrMm9mUU5ZZHVBeXdwY0U5ZmZkYWtnOVE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-12-17T13:32:48.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Colombia. Más tributaria que recorte: claves de la Ley de Rescate de Abelardo",
+   "url": "https://www.resumenlatinoamericano.org/2026/12/17/colombia-mas-tributaria-que-recorte-claves-de-la-ley-de-rescate-de-abelardo/",
+   "fuente": "Resumen Latinoamericano",
+   "fecha": "2026-12-17T13:25:00.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Uribe vuelve a cuestionar la ley de rescate fiscal y advierte que el recorte no alcanza",
+   "url": "https://www.eluniversal.com.co/colombia/2026/12/17/uribe-vuelve-a-cuestionar-la-ley-de-rescate-fiscal-y-advierte-que-el-recorte-no-alcanza/",
+   "fuente": "El Universal",
+   "fecha": "2026-12-17T13:01:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Ley de Rescate Económico avanza: Cámara aprueba facultades extraordinarias para De la Espriella",
@@ -119,6 +198,13 @@
    "fecha": "2026-12-17T13:00:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Ministro de Hacienda proyecta aprobación de la Ley de Rescate al cierre de la tercera jornada de debate",
+   "url": "https://diariodelnorte.net/nacion/ministro-de-hacienda-proyecta-aprobacion-de-la-ley-de-rescate-al-cierre-de-la-tercera-jornada-de-debate/",
+   "fuente": "Diario del Norte",
+   "fecha": "2026-12-17T12:55:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Trámite de la Ley de Rescate en plenarias: balance de lo aprobado y lo negado en Senado y Cámara",
@@ -149,14 +235,14 @@
    "url": "https://www.elcolombiano.com/negocios/ley-de-rescate-economico-podria-ser-aprobada-este-jueves-OA44999557",
    "fuente": "El Colombiano",
    "fecha": "2026-12-17T12:25:00.000Z",
-   "imagen": ""
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1280x876/0c72/1280d720/none/11101/NOUL/a20261216t040016-m-10-211-95-50-id-4201-3841-16-f_52407563_20261217151846.jpg"
   },
   {
    "titulo": "Ley de Rescate Fiscal: Álvaro Uribe Vélez sigue cuestionando el proyecto",
    "url": "https://www.vanguardia.com/politica/2026/12/17/ley-de-rescate-fiscal-alvaro-uribe-velez-sigue-cuestionando-el-proyecto/",
    "fuente": "Vanguardia",
    "fecha": "2026-12-17T12:25:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.vanguardia.com/resizer/v2/BVFOF67GPFCBVGVFUOH36YSJ4U.jpeg?auth=c6e12db6caea382d68d87d47988ed205c046b6f2a45362b1dcfa3aa7e4bc2486&smart=true&width=1200&height=630&quality=70"
   },
   {
    "titulo": "¿En qué va la Ley de Rescate Económico? Se hunden alza al diésel y desmonte del subsidio al SOAT",
@@ -187,7 +273,7 @@
    "url": "https://lalenguacaribe.co/2026/actualidad/politica/cheque-en-blanco-para-hacer-y-deshacer-con-el-estado-el-petrista-benavides-estallo-contra-aprobacion-del-articulo-que-le-da-facultades-extraordinarias-a-de-la-espriella/",
    "fuente": "lalenguacaribe",
    "fecha": "2026-12-17T11:47:00.000Z",
-   "imagen": ""
+   "imagen": "https://media.lalenguacaribe.co/2026/12/17194657/WEB-YUNELIS-2026-12-17T144650.695.png"
   },
   {
    "titulo": "Próximo Congreso heredará crisis de la Seguridad Social que estallará en 2032, con recortes de 22% a los cheques",
@@ -210,14 +296,15 @@
    "url": "https://www.elpais.com.co/economia/en-vivo-ley-de-rescate-economico-asi-se-mueve-el-debate-en-el-congreso-expresidente-uribe-celebra-acuerdos-1747.html",
    "fuente": "Diario El País",
    "fecha": "2026-12-17T11:27:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.elpais.com.co/resizer/v2/6OKW7PDSGBAOLAM5HP2GSLMX2A.JPG?auth=8343e5d941d8be29b8f239845acdf0efe3fe6d2de45d70b417cae028c64d156e&smart=true&quality=75&width=1280&height=720"
   },
   {
    "titulo": "Congreso otorga facultades de seis meses al presidente para fusionar y suprimir entidades públicas ¿Cómo funciona?",
    "url": "https://www.msn.com/es-co/noticias/otras/congreso-otorga-facultades-de-seis-meses-al-presidente-para-fusionar-y-suprimir-entidades-p%C3%BAblicas-c%C3%B3mo-funciona/ar-AA2jOalv",
    "fuente": "Portafolio on MSN",
    "fecha": "2026-12-17T11:24:27.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de Rescate Fiscal: ¿Qué podrá hacer De la Espriella con facultades extraordinarias?",
@@ -232,7 +319,7 @@
    "url": "https://www.larepublica.co/economia/congreso-avanza-en-la-aprobacion-del-articulado-completo-de-la-ley-de-rescate-economico-4549176",
    "fuente": "La República",
    "fecha": "2026-12-17T11:15:00.000Z",
-   "imagen": ""
+   "imagen": "https://img.lalr.co/cms/2026/12/17140907/Camara-de-Representantes-1.jpg?size=xl&ratio=r40_21"
   },
   {
    "titulo": "Cámara elimina aumento del SOAT y le da facultades extraordinarias al presidente Abelardo De la Espriella",
@@ -247,21 +334,22 @@
    "url": "https://www.elcolombiano.com/negocios/ley-de-rescate-economico-congreso-articulos-pendientes-debate-NB44988126",
    "fuente": "El Colombiano",
    "fecha": "2026-12-17T11:12:00.000Z",
-   "imagen": ""
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1181x653/0c-66/1280d720/none/11101/WXAI/r7vk5tg_52407541_20261217135705.jpg"
   },
   {
    "titulo": "Así avanza hoy la Ley de Rescate: 'Creo que al final de esta jornada tendremos una ley', dice Minhacienda",
    "url": "https://www.msn.com/es-co/noticias/otras/as%C3%AD-avanza-hoy-la-ley-de-rescate-creo-que-al-final-de-esta-jornada-tendremos-una-ley-dice-minhacienda/ar-AA2jNaXJ",
    "fuente": "Portafolio on MSN",
    "fecha": "2026-12-17T11:01:54.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Tercera jornada de debate de la Ley de Rescate podría ser la definitiva, estima el ministro de Hacienda Miguel Gómez",
    "url": "https://www.semana.com/economia/macroeconomia/articulo/tercera-jornada-de-debate-de-la-ley-de-rescate-podria-ser-la-definitiva-estima-el-ministro-de-hacienda-miguel-gomez/202622/",
    "fuente": "Semana",
    "fecha": "2026-12-17T10:28:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.semana.com/resizer/v2/YZQQFGZ4HVB4LLU2B2LLH3SXHA.jpg?auth=48a8304e5dcc851884963ce71e6c3f01193adbf1ad117a62c34e91a0bd10eb46&smart=true&quality=75&width=1280&height=720"
   },
   {
    "titulo": "Caída del Soat, gasolina, ACPM y cajas de compensación: así avanzó Ley de Rescate",
@@ -276,7 +364,8 @@
    "url": "https://www.msn.com/es-co/noticias/otras/ley-de-rescate-hacienda-advierte-que-podr%C3%ADa-necesitar-nuevos-ajustes-presupuestales-durante-2027-en-colombia/ar-AA2jNDmq",
    "fuente": "Portafolio on MSN",
    "fecha": "2026-12-17T10:00:18.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Plenaria de la Cámara aprobó 30 artículos de la ley de rescate fiscal, eliminó 4: dio facultades extraordinarias al presidente por seis meses",
@@ -291,12 +380,19 @@
    "url": "https://www.larepublica.co/economia/yo-creo-que-al-final-de-esta-tercera-jornada-vamos-a-tener-una-ley-de-rescate-4549137",
    "fuente": "La República",
    "fecha": "2026-12-17T09:51:00.000Z",
-   "imagen": ""
+   "imagen": "https://img.lalr.co/cms/2026/08/11130701/image-8.jpg?size=xl&ratio=r40_21"
   },
   {
    "titulo": "Avance de la Ley de Rescate Económico en el Congreso: balance de lo aprobado y los retos pendientes",
    "url": "https://ifmnoticias.com/economicas/avance-de-la-ley-de-rescate-economico-en-el-congreso-balance-de-lo-aprobado-y-los-retos-pendientes/",
    "fuente": "ifmnoticias",
+   "fecha": "2026-12-17T09:40:00.000Z",
+   "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/centro-democratico-entra-a-apoyar-a-la-ley-de-rescate-economico-de-abelardo-de-la-espriella-1797346492202.webp"
+  },
+  {
+   "titulo": "Senado saca al Soat, combustibles y cajas de compensación de la Ley de Rescate",
+   "url": "https://www.elcolombiano.com/negocios/articulos-eliminados-ley-rescate-soat-gasolina-cajas-PP44968689",
+   "fuente": "El Colombiano",
    "fecha": "2026-12-17T09:40:00.000Z",
    "imagen": ""
   },
@@ -305,7 +401,7 @@
    "url": "https://www.rtvcnoticias.com/politica/congreso/ley-de-rescate-fiscal-estos-son-los-puntos-aprobados-en-el-congreso",
    "fuente": "RTVC Noticias",
    "fecha": "2026-12-17T09:23:00.000Z",
-   "imagen": ""
+   "imagen": "https://rtvc-informativo.s3.amazonaws.com/assets/public/2026-12/hzsoa06x0aeehhy.jpeg"
   },
   {
    "titulo": "Senado aprobó 33 artículos de la ley de rescate fiscal y eliminó 13 en la segunda jornada de debate: Soat, combustibles y cajas de compensación salen",
@@ -320,27 +416,34 @@
    "url": "https://alpunto.com.co/senado-le-da-un-frenazo-a-abelardo-se-cae-el-sablazo-al-diesel-que-amenazaba-con-disparar-su-precio-y-eliminar-el-descuento-del-soat-para-motociclistas/",
    "fuente": "alpunto.com.co",
    "fecha": "2026-12-17T08:16:00.000Z",
-   "imagen": ""
+   "imagen": "https://alpunto.com.co/wp-content/uploads/2026/12/Notas-86.png"
   },
   {
    "titulo": "Gobierno de Abelardo de la Espriella promueve fusión de ministerios y recorte estatal con reforma tributaria en Colombia",
    "url": "https://www.pulzo.com/nacion/reforma-tributaria-colombia-facultades-extraordinarias-para-reestructuracion-estatal-2024-PP5382775A",
    "fuente": "Pulzo",
    "fecha": "2026-12-17T08:15:00.000Z",
-   "imagen": ""
+   "imagen": "https://hermes-files.pulzo2.com/images/5d235695-2470-4498-9e44-b7df3e0c4b72.jpg"
   },
   {
    "titulo": "Secretario de la Cámara fue sorprendido viendo la final entre Santa Fe y Bucaramanga durante debate de la Ley de Rescate Económico",
    "url": "https://elfrente.com.co/secretario-de-la-camara-fue-sorprendido-viendo-la-final-entre-santa-fe-y-bucaramanga-durante-debate-de-la-ley-de-rescate-economico/",
    "fuente": "El Frente",
    "fecha": "2026-12-17T08:13:00.000Z",
-   "imagen": ""
+   "imagen": "https://elfrente.com.co/content/images/2026/12/WhatsApp-Image-2026-12-17-at-11.13.06-AM.jpeg"
   },
   {
    "titulo": "Ley de Rescate: Senado aprobó 33 artículos y eliminó 13; así va el debate en el Congreso",
    "url": "https://www.elcolombiano.com/negocios/articulos-eliminados-ley-rescate-soat-gasolina-cajas-PP44968689",
    "fuente": "El Colombiano",
    "fecha": "2026-12-17T07:43:00.000Z",
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1280x720/0c0/0d0/none/11101/RYPC/ley-de-rescate-ponentes-recortaron-1_52403667_20261217140237.webp"
+  },
+  {
+   "titulo": "Críticas al secretario general de la Cámara por ver la final de la liga entre Santa Fe y Bucaramanga durante el debate de la ley de rescate fiscal",
+   "url": "https://www.eltiempo.com/politica/congreso/criticas-al-secretario-general-de-la-camara-por-ver-la-final-de-la-liga-entre-santa-fe-y-bucaramanga-durante-el-debate-de-la-ley-de-rescate-fiscal-3610083",
+   "fuente": "El Tiempo",
+   "fecha": "2026-12-17T07:32:00.000Z",
    "imagen": ""
   },
   {
@@ -356,7 +459,8 @@
    "url": "https://www.corrillos.com.co/ley-de-rescate-es-estudiada-en-maratonicas-jornadas-del-congreso/",
    "fuente": "Corrillos",
    "fecha": "2026-12-17T07:15:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de Rescate: Senado aprobó 33 artículos y eliminó 13; así quedó el debate en el Congreso",
@@ -392,7 +496,7 @@
    "url": "https://caracol.com.co/2026/12/17/cuando-empezaria-a-regir-la-reforma-tributaria-o-ley-de-rescate-fiscal-si-se-aprueba-esto-se-sabe/",
    "fuente": "Caracol Radio",
    "fecha": "2026-12-17T06:51:00.000Z",
-   "imagen": ""
+   "imagen": "https://caracol.com.co/resizer/v2/UY65BPO4IBGWLJYGYG2OM25WOI.png?auth=c5517b2b0ee6180a88b5a851d46209aaa1a57e7d970002768edff8bd3781fb4e&quality=70&width=1200&height=675&smart=true"
   },
   {
    "titulo": "Ley de Rescate Fiscal: qué se aprobó y qué falta por votar",
@@ -450,10 +554,11 @@
   },
   {
    "titulo": "Reducir el tamaño del Estado - EL INFORMADOR",
-   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczNkR29iLVB2YzJiUmx0by1RR0xRaVBValNQVjhPMmFsYnVkTFRsUnNpZ3Zvd2RleGxSV3p4eGhvN1l1M0cwaXhlSExiYjM4eVJZZXVZakhRZDFEMUZpOTlyNVpUamFvMFpWY0djVkduZExqUzNlUjJ0QndDdF81VHNmem5STVQ1VEZlTFMzVlFBRllOTUxxbHc1dXFRdUk?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOczNkR29iLVB2YzJiUmx0by1RR0xRaVBValNQVjhPMmFsYnVkTFRsUnNpZ3Zvd2RleGxSV3p4eGhvN1l1M0cwaXhlSExiYjM4eVJZZXVZakhRZDFEMUZpOTlyNVpUamFvMFpWY0djVkduZExqUzNlUjJ0QndDdF81VHNmem5STVQ1VEZlTFMzVlFBRllOTUxxbHc1dXFRdUk?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "EL INFORMADOR - Santa Marta, Colombia",
    "fecha": "2026-12-17T05:00:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Estos son los artículos de la Ley de Rescate que se cayeron tras los debates en plenarias",
@@ -464,10 +569,11 @@
   },
   {
    "titulo": "Ley de Rescate Económico: Cámara hundió artículo que buscaba eliminar el descuento del 50% del SOAT para motos",
-   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcTJJdjhINTdMdHBETjlxMzFaMmFMbXJWLVNkSUdXVHVodnh3QlZZYWdkUWo4UTJvX25UZHQ1ejhhS2pBSzlESzJ4endrZ1ZQVjdTNEx1RGZicnB6eW00MTBLR2dfT0szX01rZHJDeGpEX2hMbHU1R2otYURhQ05Oa2FQZzVGM2RWZkt2LUE0WXdqRUdsRTVfd01fUDlQcHViTG5YbEFTcURCamJCVkFFS3dvVURTTWtnd1o0NGpBbjVrV0xfOWdaMXUtSWJORXhOWHhsbU00alBYRktBSFhlcUhHaWl3bERS0gGDAkFVX3lxTE5SY0QyeHAtT3dockdfTlBiT0VxYjFJS2diVVZXcGU2XzFLLU1PX2xubDFLTi1YTlRWMmxobERqV1hhQmkxV2gzdFNWVlNLNk9BMUF1dFowMlNiTHZ4Y1YzdDFjdFZ6MkpWbXJRQ1dZTnZYbXlBNF83eFpIalFEamlKMkZ2MnFpREpmbV9rZDNtOWZPYTN2TWNxY2pVeFVOenhWUUdkTktwYlhGLVJWT2xtbERXa1FMc1FhZ0lsZDJTbHdNTWVxNW1LeXg3MEszX1BDa0RzNVliN2dqVndfQmRkX2R2NklNNEViczF1b0NqWmpQLVVRekJPQlJ2dC13ZmgyVEE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOcTJJdjhINTdMdHBETjlxMzFaMmFMbXJWLVNkSUdXVHVodnh3QlZZYWdkUWo4UTJvX25UZHQ1ejhhS2pBSzlESzJ4endrZ1ZQVjdTNEx1RGZicnB6eW00MTBLR2dfT0szX01rZHJDeGpEX2hMbHU1R2otYURhQ05Oa2FQZzVGM2RWZkt2LUE0WXdqRUdsRTVfd01fUDlQcHViTG5YbEFTcURCamJCVkFFS3dvVURTTWtnd1o0NGpBbjVrV0xfOWdaMXUtSWJORXhOWHhsbU00alBYRktBSFhlcUhHaWl3bERS0gGDAkFVX3lxTE5SY0QyeHAtT3dockdfTlBiT0VxYjFJS2diVVZXcGU2XzFLLU1PX2xubDFLTi1YTlRWMmxobERqV1hhQmkxV2gzdFNWVlNLNk9BMUF1dFowMlNiTHZ4Y1YzdDFjdFZ6MkpWbXJRQ1dZTnZYbXlBNF83eFpIalFEamlKMkZ2MnFpREpmbV9rZDNtOWZPYTN2TWNxY2pVeFVOenhWUUdkTktwYlhGLVJWT2xtbERXa1FMc1FhZ0lsZDJTbHdNTWVxNW1LeXg3MEszX1BDa0RzNVliN2dqVndfQmRkX2R2NklNNEViczF1b0NqWmpQLVVRekJPQlJ2dC13ZmgyVEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Infobae",
    "fecha": "2026-12-17T04:50:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ahorradores en CDT conservarían su beneficio tributario en la Ley de Rescate Económico: Charlie Correa",
@@ -527,7 +633,7 @@
    "url": "https://ifmnoticias.com/economicas/camara-de-representantes-otorga-aval-a-pilares-de-austeridad-en-la-ley-de-rescate-fiscal/",
    "fuente": "ifmnoticias",
    "fecha": "2026-12-17T03:15:00.000Z",
-   "imagen": ""
+   "imagen": "https://storage.googleapis.com/ifmnoticias-media/articles/covers/incertidumbre-fiscal-el-carf-advierte-que-el-recaudo-de-la-ley-de-rescate-sera-inferior-a-las-proyecciones-oficiales-1797342234636.webp"
   },
   {
    "titulo": "Representantes a la Cámara le dieron facultades extraordinarias al presidente al avalar polémico artículo en Ley de Rescate",
@@ -726,7 +832,7 @@
    "url": "https://emisoranuevaepoca.com.co/recorte-gasto-publico-ajuste-fiscal-gobierno",
    "fuente": "emisoranuevaepoca",
    "fecha": "2026-12-16T16:00:00.000Z",
-   "imagen": ""
+   "imagen": "https://emisoranuevaepoca.com.co/documents/91616/98764/economia+%281%29.jpg/b10d28e9-2ea9-9cae-7e03-640a89dc90dc?version=2.0&t=1776263727184&imagePreview=1"
   },
   {
    "titulo": "Presidente de la Cámara, Nicolás Barguil, espera que la Ley de Rescate esté conciliada el próximo viernes",
@@ -1506,10 +1612,11 @@
   },
   {
    "titulo": "Proyecto de Ley de Rescate Económico 2026: análisis técnico de los cambios tributarios",
-   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYXFVVDhmSjFaRjZvUExlcllFa1loX3EwNW8zUWtpMTUweG5HMGsySWNJU0JlNnBjVDFySHJPZVJCSGRCMkRjWUROTGNJNmFyTFJUaWJGeHVkQ3ZBTk9kY0EzSzFsOExYN1ZzeXlIODVienBn?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5vYXFVVDhmSjFaRjZvUExlcllFa1loX3EwNW8zUWtpMTUweG5HMGsySWNJU0JlNnBjVDFySHJPZVJCSGRCMkRjWUROTGNJNmFyTFJUaWJGeHVkQ3ZBTk9kY0EzSzFsOExYN1ZzeXlIODVienBn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Actualícese",
    "fecha": "2026-12-15T08:00:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Gobierno anuncia otro recorte de $3,2 billones y eleva el ajuste a $17,06 billones",
@@ -1787,102 +1894,6 @@
    "fuente": "alerta",
    "fecha": "2026-12-14T18:50:00.000Z",
    "imagen": "https://i.alerta.com.co/media/news-images/2026/12/15/025755/marcha-moteros-soat-caravana-bogota-protesta-alza-soatjpg-1200x675.jpg?w=1280"
-  },
-  {
-   "titulo": "Abelardo De La Espriella recortó en $3.2 billones el gasto del Estado y pidió al Congreso facultades para bajarlo hasta el 40%",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/abelardo-de-la-espriella-recorto-en-32-billones-el-gasto-del-estado-y-pidio-al-congreso-facultades-para-bajarlo-hasta-el-40/202633/",
-   "fuente": "Semana",
-   "fecha": "2026-12-14T18:32:00.000Z",
-   "imagen": "https://www.semana.com/resizer/v2/TBT4VIVBE5GWFIW2MHU2XE53C4.jpg?auth=93dd1f102acd50f1e2f57b4bfa173ba9843abba1c8bf0d0bdf65060aaa5d912a&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Ley de Rescate: estos son los cambios en la ponencia para segundo y último debate en el Congreso de la República",
-   "url": "https://www.semana.com/economia/macroeconomia/articulo/ley-de-rescate-estos-son-los-cambios-en-la-ponencia-para-segundo-y-ultimo-debate-en-el-congreso-de-la-republica/202623/",
-   "fuente": "Semana",
-   "fecha": "2026-12-14T18:24:00.000Z",
-   "imagen": "https://www.semana.com/resizer/v2/YUNPAKOC3VDWJFW5G2IXKGT7IU.jpg?auth=505bca7d1f15b3e8390a7f71b15627656bfb944fa198c3fb0fafeda317108065&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Centro Democrático se aparta de la ponencia de la Ley de Rescate",
-   "url": "https://diariolalibertad.com/2026/12/14/centro-democratico-se-aparta-de-la-ponencia-de-la-ley-de-rescate/",
-   "fuente": "Diario La Libertad",
-   "fecha": "2026-12-14T18:17:00.000Z",
-   "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-14-a-las-9.15.37-p.m.webp"
-  },
-  {
-   "titulo": "De la Espriella anuncia otro recorte del gasto público y suma ajustes por $17 billones",
-   "url": "https://www.lapatria.com/colombia/de-la-espriella-anuncia-otro-recorte-del-gasto-publico-y-suma-ajustes-por-17-billones",
-   "fuente": "La Patria",
-   "fecha": "2026-12-14T18:15:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De La Espriella anuncia recorte de $3,2 billones al gasto público y pide al Congreso facultades para reducirlo hasta 40 %",
-   "url": "https://www.elpais.com.co/economia/de-la-espriella-anuncia-recorte-de-32-billones-al-gasto-publico-y-pide-al-congreso-facultades-para-reducirlo-hasta-40-1455.html",
-   "fuente": "Diario El País",
-   "fecha": "2026-12-14T18:06:00.000Z",
-   "imagen": "https://www.elpais.com.co/resizer/v2/YADST7XUGBAPJDRJUDRDAIKKJI.jpg?auth=a48b61b298bb8d9b242f1d290ea69ba48d9981a0f4cd36d92c4f1e6535b9ab69&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Abelardo De La Espriella anuncia decreto con nuevo recorte al Estado / Imagen de Presidencia",
-   "url": "https://redmas.com.co/colombia/presidente-de-la-espriella-pone-en-marcha-nuevo-recorte-en-el-gasto-publico-avisa-quienes-tendran-que-apretarse-el-cinturon-20261214-0038.html",
-   "fuente": "Red+ Noticias",
-   "fecha": "2026-12-14T17:53:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De La Espriella dice que con facultades especiales recorte del Estado puede llegar al 40 %",
-   "url": "https://www.bluradio.com/nacion/de-la-espriella-dice-que-con-facultades-especiales-recorte-del-estado-puede-llegar-al-40-rg10",
-   "fuente": "Blu Radio",
-   "fecha": "2026-12-14T17:53:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Ponencia de la Ley de Rescate propone nuevos impuestos al sistema eléctrico nacional",
-   "url": "https://www.larepublica.co/economia/nueva-ponencia-de-la-ley-de-rescate-propone-nuevos-impuestos-al-sistema-electrico-4546919",
-   "fuente": "La República",
-   "fecha": "2026-12-14T17:48:00.000Z",
-   "imagen": "https://img.lalr.co/cms/2026/12/14204720/web_eco_14122026.jpg?size=xl&ratio=r40_21"
-  },
-  {
-   "titulo": "\"Facultades extraordinarias\": De la Espriella va por gran recorte y le hizo pedido especial al Congreso",
-   "url": "https://www.pulzo.com/economia/espriella-pide-facultades-congreso-para-reducir-estado-PP5379955",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-14T17:42:00.000Z",
-   "imagen": "https://d2yoo3qu6vrk5d.cloudfront.net/images/20261214204230/abelardo-de-la-espriella-1-1.jpg"
-  },
-  {
-   "titulo": "Ley de Rescate entra en semana definitiva: el SOAT y el subsidio al diésel llegan a las plenarias, ¿qué puede cambiar?",
-   "url": "https://www.elcolombiano.com/negocios/ley-rescate-soat-diesel-debate-plenarias-congreso-CK44828749",
-   "fuente": "El Colombiano",
-   "fecha": "2026-12-14T17:01:00.000Z",
-   "imagen": "https://estaticos.elcolombiano.com/binrepository/1049x595/0c0/1280d720/none/11101/WAVF/ley-rescate-reforma-tributaria-congr_52382021_20261214195933.jpg"
-  },
-  {
-   "titulo": "AMI pide retirar restricción a la pauta en medios impresos de la Ley de Rescate",
-   "url": "https://www.kienyke.com/colombia/ley-de-rescate-ami-rechaza-limites-la-pauta-oficial",
-   "fuente": "KienyKe",
-   "fecha": "2026-12-14T16:23:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "La expectativa por la ponencia de segundo debate de la Ley de Rescate en medio del contrarreloj del Congreso",
-   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxQRFpPS0JPSkh1QWlYd2NwZVNFOWQzSEVYMkoxSEt6VkZxMDJzeXpYQkF0YWRWTHZ1STRmN1d6NWRWUjVjUjRZMW0xTUI5czA5Q195SmNBS0xsVjM5TGluNUVlN3ltZ3hSSjFRcDNYZ0d4OU5hYk1GaENzZnJVVV9uT19sa2lSSW9zNHY0ajhBVVpvWEs0RjltZnpQSUVXZXUxakt5NkwwWlk4RHVLTGZoY1VsYnJHZzZtVDd5NmRKeDlKMFVPem01a1RGclFIbHFVZ3FtZjdpNkFfYWM0UmJFeG50WDVNOEoxTGc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "ELHERALDO.CO",
-   "fecha": "2026-12-14T16:12:21.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Radican ley de rescate fiscal, pero el Centro Democrático no firmó",
-   "url": "https://www.pulzo.com/economia/ley-rescate-fiscal-radican-proyecto-pero-centro-democratico-no-firmo-PP5379877",
-   "fuente": "Pulzo",
-   "fecha": "2026-12-14T16:08:00.000Z",
-   "imagen": "https://d2yoo3qu6vrk5d.cloudfront.net/images/20261214185945/congreso-1.jpg"
   }
  ]
 }
