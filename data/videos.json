@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-20T19:24:30.204Z",
+ "actualizado": "2026-12-20T22:54:24.121Z",
  "items": [
   {
    "publicado": "2026-12-20T19:24:22.217Z",
@@ -27,6 +27,15 @@
    "hace": "hace 10 h",
    "duracion": "34:46",
    "visto": "2026-12-20T01:59:40.088Z"
+  },
+  {
+   "publicado": "2026-12-19T22:54:16.523Z",
+   "id": "5h4XO0BiF14",
+   "titulo": "Ley de rescate en el Congreso: los impuestos aprobados, eliminados y agregados",
+   "canal": "Noticias RCN",
+   "hace": "hace 1 día",
+   "duracion": "22:05",
+   "visto": "2026-12-20T22:54:18.380Z"
   },
   {
    "publicado": "2026-12-19T19:53:31.326Z",
@@ -261,15 +270,6 @@
    "hace": "hace 20 h",
    "duracion": "0:35",
    "visto": "2026-12-17T23:56:52.920Z"
-  },
-  {
-   "publicado": "2026-12-17T23:10:39.348Z",
-   "id": "ctO18DAjskg",
-   "titulo": "🚨¡GRAVE! CONGRESO APRUEBA FACULTADES EXTRAORDINARIAS A ABELARDO DE LA ESPRIELLA, COLOMBIA EN PELIGRO",
-   "canal": "Estrato Medio",
-   "hace": "Transmitido hace 2 días",
-   "duracion": "14:22",
-   "visto": "2026-12-19T23:10:45.435Z"
   }
  ]
 }
