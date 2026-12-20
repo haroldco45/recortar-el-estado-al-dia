@@ -1,12 +1,13 @@
 {
- "actualizado": "2026-12-19T23:10:38.688Z",
+ "actualizado": "2026-12-20T01:59:37.702Z",
  "items": [
   {
    "titulo": "Cámara aprueba facultades extraordinarias al Ejecutivo para suprimir entidades estatales",
-   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVFJQlhXV0lzZEtBVklYTG5jZU1rcUFoTGdfY21mN08xckFfbTRXc2NWUTc3aVFjT2kzcV9ERW05V09mUWJDMWYwQlNWVXBvTVRvazdQNXhXVmx2VVNZdzV1bTRDSXRwTXhKZnl2bWsxTFpndTVwNWdwcmhwQkJwUDZLYlNvZmpfeThuRUxyQVpXX25FZzdCSkpHM0czY05faGRldjBwdW5oVXZ0Y1ZBOS1ObmVXSU84am84VXQtUmNYd2xnRTRsdg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOeVFJQlhXV0lzZEtBVklYTG5jZU1rcUFoTGdfY21mN08xckFfbTRXc2NWUTc3aVFjT2kzcV9ERW05V09mUWJDMWYwQlNWVXBvTVRvazdQNXhXVmx2VVNZdzV1bTRDSXRwTXhKZnl2bWsxTFpndTVwNWdwcmhwQkJwUDZLYlNvZmpfeThuRUxyQVpXX25FZzdCSkpHM0czY05faGRldjBwdW5oVXZ0Y1ZBOS1ObmVXSU84am84VXQtUmNYd2xnRTRsdg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Diario del Sur",
    "fecha": "2026-12-19T22:38:12.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "¿El recorte del Estado puede salvar las ambiciones de la reforma tributaria?",
@@ -53,6 +54,14 @@
    "url": "https://www.noticiascaracol.com/economia/que-articulos-de-la-ley-de-rescate-economico-tendran-que-conciliar-senado-y-camara-rg10",
    "fuente": "Noticias Caracol",
    "fecha": "2026-12-19T14:47:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Uribismo condiciona su apoyo a la Ley de Rescate Económico",
+   "url": "https://www.kienyke.com/colombia/uribismo-rechaza-impuesto-al-patrimonio-en-la-tributaria",
+   "fuente": "KienyKe",
+   "fecha": "2026-12-19T14:39:00.000Z",
    "imagen": ""
   },
   {
@@ -60,7 +69,8 @@
    "url": "https://www.hsbnoticias.com/noticias/el-senado-define-este-domingo-el-futuro-de-la-ley-de-rescate-economico",
    "fuente": "HSB Noticias",
    "fecha": "2026-12-19T14:34:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de Rescate Económico supera el último debate en Cámara y va a conciliación",
@@ -71,11 +81,18 @@
    "_intentado": true
   },
   {
+   "titulo": "Senado sesionará este domingo por la Ley de Rescate Económico",
+   "url": "https://www.kienyke.com/politica/senado-sesionara-el-domingo-por-la-ley-de-rescate-economico",
+   "fuente": "KienyKe",
+   "fecha": "2026-12-19T13:21:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Ley de Rescate Económico: guía completa de los nuevos impuestos, uno a uno, que vendrán para los colombianos",
    "url": "https://www.elcolombiano.com/negocios/reforma-tributaria-guia-nuevos-impuestos-ley-rescate-fiscal-gobierno-abelardo-FJ45084405",
    "fuente": "El Colombiano",
    "fecha": "2026-12-19T12:59:00.000Z",
-   "imagen": ""
+   "imagen": "https://estaticos.elcolombiano.com/binrepository/1280x853/0c67/1280d720/none/11101/RRDR/ley-de-rescate_52423456_20261219154610.jpg"
   },
   {
    "titulo": "Ley de Rescate Fiscal: estas son las diferencias entre los textos aprobados en Senado y Cámara que deberán conciliar",
@@ -98,14 +115,15 @@
    "url": "https://buenaventuraenlinea.com/camara-aprueba-ley-de-rescate-fiscal-revive-el-impuesto-a-la-riqueza-para-patrimonios-superiores-a-4-000-millones/",
    "fuente": "Buenaventura en Línea",
    "fecha": "2026-12-19T12:10:00.000Z",
-   "imagen": ""
+   "imagen": "https://buenaventuraenlinea.com/wp-content/uploads/2026/12/image-58.png"
   },
   {
    "titulo": "Ley de Rescate Fiscal supera segundo debate en el Congreso y pasa a conciliación final",
    "url": "https://www.ecospoliticos.com/noticias/11576-ley-de-rescate-fiscal-supera-segundo-debate-en-el-congreso-y-pasa-a-conciliaci%C3%B3n-final",
    "fuente": "ecospoliticos",
    "fecha": "2026-12-19T12:06:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Conciliación de la Ley de Rescate. Definen nombres de participantes en la difícil tarea de escoger uno de los textos",
@@ -523,6 +541,13 @@
    "fecha": "2026-12-18T15:49:39.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Senado aprueba facultades extraordinarias para reestructurar el Estado",
+   "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaW9FUC12ZUIzWEpwMHJIVTJqUDJFWF9maGFKcUlLSXYxRXhIMnNqOU5FQzRKV3RaMDNWblA4WVhTcU9pODA3bWJSM2xKTE1oM21JRi1nT0x3bkpBalExRU9nOF9sdDliLTFHc1F0WGEtWGpkakVHdGFIZmZ2bkd6N3ItUnNDRWRuUHZlN0N0SHJmS2FVbjcwQ1ZGZERiem9TZHlfVlhIbl9NRjIyR2ZYV203VDhGWWs?oc=5",
+   "fuente": "Tirant PRIME",
+   "fecha": "2026-12-18T15:42:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Senado avala facultades presidenciales para reducir el Estado",
@@ -1658,10 +1683,11 @@
   },
   {
    "titulo": "Congreso aprobó facultades al Presidente para reorganizar entidades del Estado durante seis meses",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHRqQmgwR3B4SldVT1ZOanI0M3B1dTVxQ1ctSW1mbDVyOVFNYWs4NmUxSkVGOXlhVFhKQzBmSkxOLWhQcEZjTWNwZnVMellFYnRidjY4QkZsRlNsYllQTHRDSG94LVhRNG5zUW1qZ1Q2dDBFR19JVWoxRVNfR00xN3NjemF1VWNwcnVyWFlFRHNBQU1NNnZINmJybjR4LTZTRGdKRjJrallpamhYRWFvTWZfX1dSY2l1QndVN2RWWjRobmcxMXdabjhNTkcxSGtSLUpmT1JiX3dvM1ZnaWdHQXkxbzZQUTg?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRHRqQmgwR3B4SldVT1ZOanI0M3B1dTVxQ1ctSW1mbDVyOVFNYWs4NmUxSkVGOXlhVFhKQzBmSkxOLWhQcEZjTWNwZnVMellFYnRidjY4QkZsRlNsYllQTHRDSG94LVhRNG5zUW1qZ1Q2dDBFR19JVWoxRVNfR00xN3NjemF1VWNwcnVyWFlFRHNBQU1NNnZINmJybjR4LTZTRGdKRjJrallpamhYRWFvTWZfX1dSY2l1QndVN2RWWjRobmcxMXdabjhNTkcxSGtSLUpmT1JiX3dvM1ZnaWdHQXkxbzZQUTg?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "hoy diario del magdalena",
    "fecha": "2026-12-17T11:12:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Así avanza hoy la Ley de Rescate: 'Creo que al final de esta jornada tendremos una ley', dice Minhacienda",
@@ -1870,30 +1896,6 @@
    "fuente": "Semana",
    "fecha": "2026-12-17T06:37:00.000Z",
    "imagen": "https://www.semana.com/resizer/v2/TMN23HKKIVBU7OV5FJQND7LJGU.jpg?auth=3b822a276e47636b6a3bc34570a89c8765cbf591303fa44b22e3fb99252ee31e&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Tributaria: Cámara aprueba facultades extraordinarias al Presidente",
-   "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOemsyMFpIQTQ0Nmk0a19aX3UyaDlBNFpLS1F2Q0FJYzFMNWJNbTVDRWtSN1VpZGtRcWx5WWNuX2s0LWc3MUp2cUJHUDF6UkxwUE9xT1JQbnFOUmpYTF82VXFlMDZDQUdGNFU3dmtwRHNwZzA0UXZkSGpaWGVkUkZMWTRNcjRVRHYtYVNVek1PaElkNVAwMFhpdXctVQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La Nación.com.co",
-   "fecha": "2026-12-17T06:07:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Así va la Ley de Rescate Económico: Senado aprueba 33 artículos y Cámara suma 18; el debate sigue este jueves",
-   "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNNWZBVkM5clgzMTVIbW1YeGJnYVVlaWZhRzFvd0VDV29MODBCR2VUUGZIRDN3ZC1Zc2hTT1oxNk5oVUVkQ1RmS0t5cFo3dndPMEhRSV81NlloTTV0TmJVdDY5SHRjT3cxS01xYi1FYmFDYjhSLUdMNWhoVjVHQU5WU3Z1Xy1ydjlGN0FtTTNySHYwWnREWmQ2M2VsNHhJRVJablpBS0xBTEFmaUJiYVNMcGUtLU9OTXZVSTFGQXpiMVk5YkwtLTRvRnB0STlNS1F6MWFMX2ZWZW9zYzlhVGk3bXl6dWVqRmvSAYICQVVfeXFMTWJqcnlwR2oxVXpDaWJxTXZjVndyTFRuV3VFUnpKNE1pYVN3TXdlcVR5Z29aUk9fcktTMkx4U3VLMTRrbGluUmdkM3k1RG1DblZXcDgwUFdlSmVvTzN6azgzaWVWN2dJVng2cU1yM3hBUGcyZHd3YU5ycUVOZDlZMFlvTWZVekxHZTNyOWxTZlY3ZjRRQXpTdzR2YTVsdWViUzgtcE4zejMwbXVGcUpLclZRakE3ZHZJanVBUlY0YlBBSGdqMHJvY0ltODR2cXZfRWtweTRNcjhkR09jMkNCZzFfWEpicW9GUzlLa1lDZEozdzRXc25ZMk1EMTlLN3BKRzJB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-12-17T05:52:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Cámara aprobó facultades al Presidente para reorganizar entidades del Estado durante seis meses",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQQTVobUJWNmtheU9mS09ZdXZpUjQwdXhQb0xiUnlmeFdQcmpGd3JFT0xuLUNVQ1NuNTRfRFlQeFBoNXpmbG1UMUU3bENuckNZREVDeXBBU29XQ21Va2VRam9xM3loMFFyRzI0SFJaMExXTTN3Vk9yZnNBUUFrVDRzR0dJdmMtZzZwLUVibVBFZnZiVUNIV3J6YzRrV1dZT2dPeURJb1Exa0FYRnJvbUY2a0hiMzY2b3NBYXJSVHZZekNlUFVGM00tY21ELXpYVVhnTDd2Z016dVVvalRGR3c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "La Linterna Azul",
-   "fecha": "2026-12-17T05:17:08.000Z",
-   "imagen": "",
-   "_intentado": true
   }
  ]
 }
