@@ -1,12 +1,19 @@
 {
- "actualizado": "2026-12-26T08:47:17.010Z",
+ "actualizado": "2026-12-26T15:23:06.562Z",
  "items": [
+  {
+   "titulo": "De la Espriella sanciona la ley de reorganización del Estado en Colombia con meta de ahorro del 2% del PIB",
+   "url": "https://www.msn.com/es-es/noticias/otras/de-la-espriella-sanciona-la-ley-de-reorganizaci%C3%B3n-del-estado-en-colombia-con-meta-de-ahorro-del-2-del-pib/ar-AA2kmqhv",
+   "fuente": "Moncloa on MSN",
+   "fecha": "2026-12-26T01:50:40.000Z",
+   "imagen": ""
+  },
   {
    "titulo": "'Desde el Congreso vamos a hacer seguimiento a las decisiones que se adopten con facultades al presidente': Nicolás Barguil, presidente de la Cámara",
    "url": "https://www.eltiempo.com/politica/congreso/desde-el-congreso-vamos-a-hacer-seguimiento-a-las-decisiones-que-se-adopten-con-facultades-al-presidente-nicolas-barguil-presidente-de-la-camara-3611920",
    "fuente": "El Tiempo",
    "fecha": "2026-12-25T19:29:00.000Z",
-   "imagen": ""
+   "imagen": "https://imagenes2.eltiempo.com/files/og_thumbnail/files/fp/uploads/2026/08/25/6a8e517900b32.r_d.505-634-0.jpeg"
   },
   {
    "titulo": "Estas son las facultades extraordinarias que tendrá Abelardo de la Espriella durante 6 meses tras sancionar la Ley de Rescate",
@@ -29,7 +36,7 @@
    "url": "https://diariolalibertad.com/2026/12/25/de-la-espriella-sanciona-la-ley-de-rescate-economico-nuevos-impuestos-recortes-y-facultades-para-reorganizar-el-estado/",
    "fuente": "Diario La Libertad",
    "fecha": "2026-12-25T18:11:00.000Z",
-   "imagen": ""
+   "imagen": "https://diariolalibertad.com/wp-content/uploads/2026/12/Captura-de-pantalla-2026-12-25-a-las-9.09.47-p.m.webp"
   },
   {
    "titulo": "Las facultades que tendrá el presidente De la Espriella para reducir el tamaño del Estado",
@@ -46,6 +53,13 @@
    "fecha": "2026-12-25T16:56:26.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "La Ley de Rescate Económico",
+   "url": "https://www.elinformador.com.co/index.php/opinion/37-editorial/363911-la-ley-de-rescate-economico",
+   "fuente": "EL INFORMADOR",
+   "fecha": "2026-12-25T16:01:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Ley de Rescate Fiscal: cómo la reforma tributaria aprobada en Colombia modifica impuestos y otorga facultades extraordinarias al presidente",
@@ -96,10 +110,11 @@
   },
   {
    "titulo": "Ley de Rescate Fiscal queda sancionada y elimina el impuesto al patrimonio desde 2027",
-   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcl9tTmFFOVEyNWxBN3QwY2V3akFNVWZZcXluajZ4d1VkVjNIY2dmbWgwMGNsQXhzaFRiaDRmYy1XTU40UGQwMGp0bmR3MzcxRXdZS2FYV25sWlFqRFdlTkNhbURoLTg1U180VWNNRVhNeGc2WlVaYnlDbGZvbWpLYWlKbGhVQk5kS0dsNjhHbnY5cmR6cW1seVlDam5TVVVMb1QtMlZfZk1wWG8tRlJnT0ZwajVzOWp0MklZ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPcl9tTmFFOVEyNWxBN3QwY2V3akFNVWZZcXluajZ4d1VkVjNIY2dmbWgwMGNsQXhzaFRiaDRmYy1XTU40UGQwMGp0bmR3MzcxRXdZS2FYV25sWlFqRFdlTkNhbURoLTg1U180VWNNRVhNeGc2WlVaYnlDbGZvbWpLYWlKbGhVQk5kS0dsNjhHbnY5cmR6cW1seVlDam5TVVVMb1QtMlZfZk1wWG8tRlJnT0ZwajVzOWp0MklZ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Pluralidad Z",
    "fecha": "2026-12-25T12:12:23.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo de la Espriella sancionó la Ley de Rescate Fiscal aprobada en el Congreso: los alcances de la iniciativa",
@@ -424,6 +439,13 @@
    "fuente": "Moncloa",
    "fecha": "2026-12-24T00:14:00.000Z",
    "imagen": "https://static.moncloa.com/wp-content/uploads/2026/12/reforma-tributaria-colombia-impuesto-pat-portada-1920x1440.webp"
+  },
+  {
+   "titulo": "La Mesa del Congreso, con mayoría VOX-PP, cesa al letrado que avaló la amnistía y reducirá a la mitad la asignación mensual a los grupos parlamentarios",
+   "url": "https://gaceta.es/espana/la-mesa-del-congreso-con-mayoria-pp-vox-cesa-al-letrado-que-avalo-la-amnistia-y-reducira-a-la-mitad-la-asignacion-mensual-a-los-grupos-parlamentarios-20261224-0003/",
+   "fuente": "La Gaceta",
+   "fecha": "2026-12-23T23:45:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "El PSOE se opone a un recorte de las ayudas a los partidos en el Congreso que permitiría ahorrar 200.000 € anuales",
@@ -1857,27 +1879,6 @@
    "fuente": "El Colombiano",
    "fecha": "2026-12-20T18:05:00.000Z",
    "imagen": "https://estaticos.elcolombiano.com/binrepository/1281x854/0c28/1280d720/none/11101/CCJD/reunion-conciliacion_52428389_20261220205359.jpg"
-  },
-  {
-   "titulo": "Ley de Rescate Económico, EN VIVO: Congreso aprobó el texto definitivo de la conciliación; estos son los detalles",
-   "url": "https://www.elpais.com.co/economia/ley-de-rescate-economico-en-vivocongreso-busca-acuerdos-en-medio-de-tensiones-asi-se-desarrolla-la-conciliacion-del-texto-final-2009.html",
-   "fuente": "Diario El País",
-   "fecha": "2026-12-20T17:54:00.000Z",
-   "imagen": "https://www.elpais.com.co/resizer/v2/YUNPAKOC3VDWJFW5G2IXKGT7IU.jpg?auth=505bca7d1f15b3e8390a7f71b15627656bfb944fa198c3fb0fafeda317108065&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "EN VIVO | Conciliación de la Ley de Rescate Económico: comenzó la sesión en la Cámara de Representantes",
-   "url": "https://www.semana.com/politica/articulo/en-vivo-conciliacion-de-la-ley-de-rescate-economico-siga-minuto-a-minuto-las-plenarias-de-camara-y-senado-hoy/202639/",
-   "fuente": "Semana",
-   "fecha": "2026-12-20T17:43:00.000Z",
-   "imagen": "https://www.semana.com/resizer/v2/FDVMSFBOSJGCTINKSDKDI7PR3A.jpg?auth=2ab70a1e35f847832527d75eb938dfc479d641d4a6157a20c64b0e2e5ebcdef9&smart=true&quality=75&width=1280&height=720"
-  },
-  {
-   "titulo": "Conciliación de la Ley de Rescate Económico, EN VIVO: Congreso busca acuerdos en medio de tensiones; inició la sesión de la Cámara",
-   "url": "https://www.elpais.com.co/economia/ley-de-rescate-economico-en-vivocongreso-busca-acuerdos-en-medio-de-tensiones-asi-se-desarrolla-la-conciliacion-del-texto-final-2009.html",
-   "fuente": "Diario El País",
-   "fecha": "2026-12-20T17:39:00.000Z",
-   "imagen": "https://www.elpais.com.co/resizer/v2/4T4KGTY72JFD5E4PD2Y3VK73PU.jpeg?auth=f240dd204580990cdd3a0ca13cfcc0218f1f856dbae7bfb644e0a93e3c137f0b&smart=true&quality=75&width=1280&height=720"
   }
  ]
 }
