@@ -9,8 +9,8 @@ const SLOTS = [
   { id: 'plenaria', q: ['Salón Elíptico Capitolio Nacional', 'Capitolio Nacional Colombia interior'], debe: /el[ií]ptic|plenaria|sesi[oó]n|hemiciclo|interior|congreso|capitolio/i, no: /senador|senadora|retrato|portrait|posesi/i },
   { id: 'bogota', q: ['Plaza de Bolívar Bogotá'] },
   { id: 'narino', q: ['Casa de Nariño Bogotá', 'Casa de Nariño fachada', 'Palacio de Nariño Bogotá'], debe: /nari[ñn]o/i, no: /interior|sal[oó]n|despacho|retrato/i },
-  { id: 'billetes', q: ['billetes pesos colombianos', 'Colombian peso banknotes', 'billete 50000 pesos colombianos', 'Colombian pesos money'], debe: /billete|banknote|peso|money|dinero/i, no: /coin|moneda conmemorativa|chile|mexic|argentin|filipin|philippin|cuba|dominican|uruguay/i },
-  { id: 'hacienda', q: ['Palacio de San Agustín Bogotá', 'Ministerio de Hacienda Colombia edificio', 'Palacio de San Carlos Bogotá'], debe: /san agust|hacienda|san carlos/i },
+  { id: 'billetes', q: ['billetes pesos colombianos', 'Colombian peso banknotes', 'billete 50000 pesos colombianos', 'Colombian pesos money'], debe: /billete|banknote|pesos|money|dinero/i, no: /ver.?o.?peso|bel[eé]m|bra[sz]il|coin|moneda conmemorativa|chile|mexic|argentin|filipin|philippin|cuba|dominican|uruguay/i },
+  { id: 'hacienda', q: ['Palacio de San Agustín Bogotá', 'Ministerio de Hacienda Colombia edificio', 'Palacio de San Carlos Bogotá'], debe: /san agust|hacienda|san carlos/i, no: /placa|plaque|l[aá]pida|inscrip/i },
   { id: 'contraloria', q: ['Contraloría General de la República Colombia edificio', 'Procuraduría General de la Nación Bogotá edificio', 'Centro Internacional Bogotá edificios', 'Bogotá centro edificios gobierno'], debe: /contralor|procurad|bogot/i },
   { id: 'unp', q: ['Toyota Land Cruiser Prado black', 'Toyota Prado negra', 'black armored SUV'], debe: /toyota|prado|land cruiser|suv/i, no: /interior|engine|motor|rally|dakar/i }
 ];
