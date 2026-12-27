@@ -8,6 +8,13 @@ const MAX_ITEMS = 250;
 const UA = 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/130 Safari/537.36';
 
 const CONSULTAS = [
+  'reforma del Estado De la Espriella decreto',
+  'Dirección Presidencial de la Reforma del Estado',
+  'fusión de ministerios De la Espriella',
+  'supresión CAR corporaciones autónomas regionales Gobierno',
+  'cierre embajadas consulados Colombia Cancillería',
+  'arriendos entidades del Estado Colombia recorte',
+  'demanda Ley 2646 de 2026 Corte Constitucional',
   'recorte del Estado Colombia',
   'recorte de 24 billones De la Espriella',
   'Ley de Rescate facultades extraordinarias',
@@ -27,8 +34,8 @@ const CONSULTAS = [
   'La Concordia recortar el Estado'
 ];
 
-const RECORTE = /recort|reduc|fusi[oó]n|fusionar|supri|elimin|austeridad|ahorr|tama[ñn]o del estado|burocracia|facultades|ley de rescate|rescate (econ|fiscal)|gasto p[uú]blico|n[oó]mina|\bops\b|prestaci[oó]n de servicios|\butl\b/i;
-const ESTADO = /estado|congres|senad|c[aá]mara|\bunp\b|contralor|procurad|ministeri|entidad|gobierno|espriella|hacienda|funci[oó]n p[uú]blica|concordia|rescate/i;
+const RECORTE = /reforma del estado|(cerrar|cierre)[^.]*(embajad|consulad|entidad|ministeri)|directric|ley 2646|recort|reduc|fusi[oó]n|fusionar|supri|elimin|austeridad|ahorr|tama[ñn]o del estado|burocracia|facultades|ley de rescate|rescate (econ|fiscal)|gasto p[uú]blico|n[oó]mina|\bops\b|prestaci[oó]n de servicios|\butl\b/i;
+const ESTADO = /estado|congres|senad|c[aá]mara|\bunp\b|contralor|procurad|ministeri|entidad|gobierno|espriella|hacienda|funci[oó]n p[uú]blica|concordia|rescate|embajad|\bcar\b|corporaciones aut[oó]nomas|ley 2646/i;
 const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|milei|trump|\bdoge\b|cdmx|sheinbaum/i;
 const relevante = (t, f = '') => RECORTE.test(t) && ESTADO.test(t) && !FUERA.test(t + ' ' + f);
 

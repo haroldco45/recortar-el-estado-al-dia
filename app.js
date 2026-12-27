@@ -10,10 +10,17 @@ const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': 
 /* ---------- Idioma ---------- */
 const T = {
   es: {
+    nav_dir:'12 directrices',
+    di_t:'Las 12 directrices del recorte', di_i:'El 26 de diciembre el presidente firmó un memorando para bajar 40 % el costo de la burocracia. Aquí seguimos cada orden: qué dice, qué falta para cumplirla y cómo va.',
+    di_reloj:'Tiempo que queda para expedir los decretos', di_dias:'días', di_horas:'horas', di_min:'min', di_seg:'seg', di_reloj_pie:'Las facultades duran seis meses y vencen en junio de 2027. El contador cuenta hasta el 24 de junio, seis meses después de la sanción de la ley; es un cálculo de esta app.', di_vencido:'Las facultades ya vencieron.',
+    est_anunciada:'Anunciada', est_decreto:'Con decreto', est_demandada:'Demandada',
+    di_n:'Directriz {n}', di_ley:'Lo que ya dice la ley', di_falta:'Qué falta para cumplirla', di_noticias:'Últimas noticias', di_aviso_dec:'El robot vio una noticia que habla de un decreto. El estado cambia cuando se verifique.', di_aviso_dem:'El robot vio una noticia que habla de una demanda. El estado cambia cuando se verifique.',
+    di_regla:'Anunciada: está la orden. Con decreto: ya salió la norma. Cumplida: se comprobó con cifras oficiales. Demandada: hay una demanda admitida. Los estados los cambia una persona después de verificar, no el robot.',
+    cr_t:'¿Y las 20 medidas de La Concordia?', cr_i:'Estas son las que La Concordia ya publicó, comparadas con el memorando del Gobierno.', cr_puede:'Podría entrar', cr_no:'Por fuera',
     nav_hoy:'Hoy', nav_medidas:'Las 20 medidas', nav_recorte:'Arme su recorte', nav_encuesta:'Encuesta', nav_verdad:'Verdad o mito', nav_peticion:'Petición', actualizar:'Actualizar',
-    hero_pildora:'Seguimiento ciudadano · 20 medidas · Ley de Rescate',
+    hero_pildora:'Seguimiento ciudadano · 12 directrices · 20 medidas',
     hero_titulo:'¿Se puede recortar el Estado para no subir los impuestos?',
-    hero_sub:'La Concordia propone 20 medidas para no necesitar una reforma tributaria. El Gobierno promete un recorte de $24 billones. Aquí seguimos cada medida: cuánto ahorra, qué se necesita para hacerla y si alguien la está cumpliendo.',
+    hero_sub:'La Concordia propone 20 medidas para no necesitar una reforma tributaria. El Gobierno ordenó bajar 40 % el costo de la burocracia y promete ahorrar $24 billones. Aquí seguimos las dos listas, punto por punto, para ver si se cumplen.',
     cont_t:'Si el recorte prometido ya estuviera andando, desde que abrió esta app el país habría ahorrado',
     cont_pie:'Al ritmo de $24 billones al año que prometió el Gobierno (unos ${n} por segundo). Es una ilustración, no un ahorro real todavía.',
     hero_pie:'Fotos reales del Capitolio Nacional y de Bogotá.',
@@ -65,13 +72,20 @@ const T = {
     nueva:'NUEVA', hace_min:'hace {n} min', hace_h:'hace {n} h', hace_d:'hace {n} d',
     sin_videos:'El robot todavía no trae videos. Se llenan solos en la próxima búsqueda.', buscar_yt:'Ver videos en YouTube',
     copiado:'Texto copiado',
-    compartir_txt:'¿Se puede recortar el Estado para no subir los impuestos? Las 20 medidas de La Concordia y el recorte de $24 billones del Gobierno, medida por medida. Arme su recorte, vote y envíe el derecho de petición:'
+    compartir_txt:'¿Se puede recortar el Estado para no subir los impuestos? Las 12 directrices del Gobierno para bajar 40 % la burocracia y las 20 medidas de La Concordia, una por una. Arme su recorte, vote y envíe el derecho de petición:'
   },
   en: {
+    nav_dir:'12 directives',
+    di_t:'The 12 directives of the cut', di_i:'On December 26 the president signed a memo to cut the cost of bureaucracy by 40%. Here we track each order: what it says, what is still needed and how it is going.',
+    di_reloj:'Time left to issue the decrees', di_dias:'days', di_horas:'hours', di_min:'min', di_seg:'sec', di_reloj_pie:'The powers last six months and expire in June 2027. The clock runs to June 24, six months after the law was signed; that is this app\'s own calculation.', di_vencido:'The powers have expired.',
+    est_anunciada:'Announced', est_decreto:'Decree issued', est_demandada:'Challenged in court',
+    di_n:'Directive {n}', di_ley:'What the law already says', di_falta:'What is still needed', di_noticias:'Latest news', di_aviso_dec:'The robot saw a story mentioning a decree. The status changes once verified.', di_aviso_dem:'The robot saw a story mentioning a lawsuit. The status changes once verified.',
+    di_regla:'Announced: the order exists. Decree issued: the rule is out. Kept: confirmed with official figures. Challenged in court: a lawsuit has been admitted. A person changes the status after checking, not the robot.',
+    cr_t:'What about La Concordia\'s 20 measures?', cr_i:'These are the ones La Concordia has already released, compared with the government memo.', cr_puede:'Could be covered', cr_no:'Not covered',
     nav_hoy:'Today', nav_medidas:'The 20 measures', nav_recorte:'Build your cut', nav_encuesta:'Poll', nav_verdad:'Fact check', nav_peticion:'Petition', actualizar:'Refresh',
-    hero_pildora:'Citizen watch · 20 measures · Rescue Law',
+    hero_pildora:'Citizen watch · 12 directives · 20 measures',
     hero_titulo:'Can Colombia cut the State instead of raising taxes?',
-    hero_sub:'La Concordia proposes 20 measures so no tax reform is needed. The government promises a COP 24 trillion cut. Here we track each measure: how much it saves, what it takes to make it happen and whether anyone is doing it.',
+    hero_sub:'La Concordia proposes 20 measures so no tax reform is needed. The government ordered a 40% cut in the cost of bureaucracy and promises to save COP 24 trillion. Here we track both lists, point by point, to see if they are kept.',
     cont_t:'If the promised cut were already running, since you opened this app the country would have saved',
     cont_pie:'At the COP 24 trillion a year the government promised (about COP {n} per second). An illustration, not real savings yet.',
     hero_pie:'Real photos of the National Capitol and Bogotá.',
@@ -123,7 +137,7 @@ const T = {
     nueva:'NEW', hace_min:'{n} min ago', hace_h:'{n} h ago', hace_d:'{n} d ago',
     sin_videos:'The robot has not brought videos yet. They fill in on the next search.', buscar_yt:'See videos on YouTube',
     copiado:'Text copied',
-    compartir_txt:'Can Colombia cut the State instead of raising taxes? La Concordia\'s 20 measures and the government\'s COP 24 trillion cut, one by one. Build your cut, vote and send the petition:'
+    compartir_txt:'Can Colombia cut the State instead of raising taxes? The government\'s 12 directives to cut bureaucracy by 40% and La Concordia\'s 20 measures, one by one. Build your cut, vote and send the petition:'
   }
 };
 let LANG = 'es';
@@ -167,7 +181,7 @@ function hace(d) {
 }
 
 /* ---------- Datos ---------- */
-let D = { p: null, noticias: { items: [] }, videos: { items: [] }, concordia: { items: [] }, creditos: [] };
+let D = { p: null, dir: null, noticias: { items: [] }, videos: { items: [] }, concordia: { items: [] }, creditos: [] };
 let FOTOS = {};
 let enVivo = [];
 async function cargarJSON(ruta) {
@@ -180,9 +194,10 @@ async function cargarJSON(ruta) {
   throw new Error(ruta);
 }
 async function cargarTodo() {
-  const rutas = ['data/medidas.json', 'data/noticias.json', 'data/videos.json', 'data/concordia.json', 'img/creditos.json'];
-  const [a, n, v, c, f] = await Promise.allSettled(rutas.map(cargarJSON));
+  const rutas = ['data/medidas.json', 'data/noticias.json', 'data/videos.json', 'data/concordia.json', 'img/creditos.json', 'data/directrices.json'];
+  const [a, n, v, c, f, d] = await Promise.allSettled(rutas.map(cargarJSON));
   if (a.status === 'fulfilled') D.p = a.value.j;
+  if (d.status === 'fulfilled') D.dir = d.value.j;
   if (n.status === 'fulfilled') D.noticias = n.value.j;
   if (v.status === 'fulfilled') D.videos = v.value.j;
   if (c.status === 'fulfilled') D.concordia = c.value.j;
@@ -194,8 +209,8 @@ async function cargarTodo() {
 const fotosBase = () => ['capitolio', 'billetes', 'narino', 'plenaria', 'bogota', 'hacienda', 'contraloria', 'unp'].map(s => FOTOS[s]).filter(Boolean);
 
 /* ---------- Búsqueda en vivo (Google News + Bing por proxies) ---------- */
-const RECORTE = /recort|reduc|fusi[oó]n|fusionar|supri|elimin|austeridad|ahorr|tama[ñn]o del estado|burocracia|facultades|ley de rescate|rescate (econ|fiscal)|gasto p[uú]blico|n[oó]mina|\bops\b|prestaci[oó]n de servicios|utl/i;
-const ESTADO = /estado|congres|senad|c[aá]mara|\bunp\b|contralor|procurad|ministeri|entidad|gobierno|espriella|hacienda|funci[oó]n p[uú]blica|concordia/i;
+const RECORTE = /reforma del estado|(cerrar|cierre)[^.]*(embajad|consulad|entidad|ministeri)|directric|recort|reduc|fusi[oó]n|fusionar|supri|elimin|austeridad|ahorr|tama[ñn]o del estado|burocracia|facultades|ley de rescate|rescate (econ|fiscal)|gasto p[uú]blico|n[oó]mina|\bops\b|prestaci[oó]n de servicios|utl/i;
+const ESTADO = /estado|congres|senad|c[aá]mara|\bunp\b|contralor|procurad|ministeri|entidad|gobierno|espriella|hacienda|funci[oó]n p[uú]blica|concordia|embajad|\bcar\b|corporaciones aut[oó]nomas/i;
 const FUERA = /m[eé]xic|per[uú]\b|chile|argentin|espa[ñn]a|ecuador|venezuel|bolivia|paraguay|uruguay|guatemala|honduras|panam[aá]|costa rica|rep[uú]blica dominicana|el salvador|nicaragua|estados unidos|ee\.? ?uu|milei|trump|doge/i;
 const PROXIES = [
   u => `https://api.allorigins.win/raw?url=${encodeURIComponent(u)}`,
@@ -229,7 +244,7 @@ function parsearRSS(xml, bing) {
   }).filter(x => x.titulo && x.url);
 }
 async function buscarEnVivo(q) {
-  const qq = q ? `${q} Colombia` : '"recorte del Estado" OR "Ley de Rescate" OR "recorte de $24 billones" Colombia';
+  const qq = q ? `${q} Colombia` : '"reforma del Estado" OR "recorte del Estado" OR "Ley de Rescate" OR "recorte de $24 billones" Colombia';
   const g = `https://news.google.com/rss/search?q=${encodeURIComponent(qq + ' when:30d')}&hl=es-419&gl=CO&ceid=CO:es-419`;
   const b = `https://www.bing.com/news/search?q=${encodeURIComponent(qq)}&format=rss&setlang=es-CO&cc=CO&qft=sortbydate%3d%221%22`;
   const res = await Promise.allSettled([traerProxy(g).then(x => parsearRSS(x, false)), traerProxy(b).then(x => parsearRSS(x, true))]);
@@ -312,7 +327,7 @@ function pintarCinta() {
 }
 
 /* ---------- Hoy ---------- */
-const RAPIDAS = ['recorte de $24 billones', 'Ley de Rescate facultades', 'supresión de entidades', 'recorte UNP', 'Contraloría Procuraduría fusión', 'reducir el Congreso', 'UTL congresistas', 'nómina del Estado', 'contratos de prestación de servicios', 'La Concordia'];
+const RAPIDAS = ['decreto reforma del Estado', 'fusión de ministerios', 'CAR supresión', 'cierre de embajadas', 'recorte de $24 billones', 'Ley de Rescate facultades', 'supresión de entidades', 'recorte UNP', 'Contraloría Procuraduría fusión', 'reducir el Congreso', 'UTL congresistas', 'nómina del Estado', 'contratos de prestación de servicios', 'La Concordia'];
 function pintarRapidas() { $('#rapidas').innerHTML = RAPIDAS.map(r => `<button data-q="${esc(r)}">${esc(r)}</button>`).join(''); }
 function pintarHoy() {
   const lista0 = todas();
@@ -323,6 +338,41 @@ function pintarHoy() {
   fotoRelleno = 0;
   $('#hoyLista').innerHTML = pre + lista.slice(0, 9).map((n, i) => tarjeta(n, i === 0)).join('');
   revelar();
+}
+
+/* ---------- Las 12 directrices del memorando ---------- */
+const ESTADOS_DIR = ['anunciada', 'decreto', 'cumplida', 'demandada'];
+function pintarDirectrices() {
+  if (!D.dir) return;
+  const ds = D.dir.directrices, desde = new Date(D.dir.memorando + 'T00:00:00-05:00'), ns = todas().filter(n => new Date(n.fecha) >= desde);
+  $('#dirCuenta').innerHTML = ESTADOS_DIR.map(e => `<div class="dc dr-${e}"><b>${ds.filter(d => d.estado === e).length}</b><span>${t('est_' + e)}</span></div>`).join('');
+  $('#listaDirectrices').innerHTML = ds.map(d => {
+    const re = new RegExp(d.busca, 'i'), suyas = ns.filter(n => re.test(n.titulo));
+    // Foto de la noticia encima y foto propia debajo, por si la del medio no carga
+    const fotos = [suyas.find(n => /^https?:/.test(n.imagen || ''))?.imagen, FOTOS[d.foto] || FOTOS.capitolio].filter(Boolean);
+    // El robot solo avisa; el estado se cambia a mano en data/directrices.json
+    const aviso = d.estado !== 'anunciada' ? '' : suyas.some(n => /\bdecretos?\b/i.test(n.titulo)) ? 'di_aviso_dec' : suyas.some(n => /demand(a|ó)/i.test(n.titulo)) ? 'di_aviso_dem' : '';
+    return `<article class="dr dr-${d.estado} rv">
+      <div class="dr-foto" ${fotos.length ? `style="background-image:${fotos.map(f => `url('${esc(f)}')`).join(',')}"` : ''}><span class="dr-n">${d.n}</span><span class="dr-est">${t('est_' + d.estado)}</span></div>
+      <div class="dr-cuerpo">
+        <h3>${esc(Tx(d, 't', 't_en'))}</h3><p>${esc(Tx(d))}</p>
+        ${d.ley ? `<p class="dr-ley"><b>${t('di_ley')}</b>${esc(Tx(d, 'ley', 'ley_en'))} <a href="${esc(d.ley_url)}" target="_blank" rel="noopener">Infobae</a></p>` : ''}
+        <p class="dr-falta"><b>${t('di_falta')}</b>${esc(Tx(d, 'falta', 'falta_en'))}</p>
+        ${aviso ? `<p class="dr-aviso">${t(aviso)}</p>` : ''}
+        ${suyas.length ? `<div class="dr-not"><b>${t('di_noticias')}</b>${suyas.slice(0, 2).map(n => `<a href="${esc(n.url)}" target="_blank" rel="noopener">${esc(n.titulo)}<small>${esc(n.fuente)} · ${hace(n.fecha)}</small></a>`).join('')}</div>` : ''}
+        <a class="dr-fuente" href="${esc(d.url)}" target="_blank" rel="noopener">${t('fuente')}: ${esc(d.fuente)}</a>
+      </div></article>`;
+  }).join('');
+  $('#cruce').innerHTML = D.dir.cruce.map(c => `<a class="cr rv cr-${c.c}" href="${esc(c.url)}" target="_blank" rel="noopener"><span>${t('cr_' + c.c)}</span><div><h4>${esc(Tx(c, 't', 't_en'))}</h4><p>${esc(Tx(c))}</p></div></a>`).join('');
+}
+function relojDecretos() {
+  if (!D.dir) return;
+  const ini = +new Date(D.dir.inicio), fin = +new Date(D.dir.vence), s = Math.floor((fin - Date.now()) / 1000), r = $('#relojDir');
+  r.classList.toggle('vencido', s <= 0);
+  const v = Math.max(0, s), p = [[Math.floor(v / 86400), 'di_dias'], [Math.floor(v / 3600) % 24, 'di_horas'], [Math.floor(v / 60) % 60, 'di_min'], [v % 60, 'di_seg']];
+  $('#relojN').innerHTML = p.map(([n, k]) => `<div><b>${n}</b><span>${t(k)}</span></div>`).join('');
+  $('#relojBarra').style.width = Math.min(100, Math.max(1, (Date.now() - ini) / (fin - ini) * 100)) + '%';
+  $('#relojPie').textContent = s <= 0 ? t('di_vencido') : t('di_reloj_pie');
 }
 
 /* ---------- Las 20 medidas ---------- */
@@ -514,6 +564,9 @@ const ENTIDADES = [
   ['Departamento Administrativo de la Función Pública', 'eva@funcionpublica.gov.co'],
   ['Congreso de la República — Atención Ciudadana (Senado y Cámara)', 'atencionciudadanacongreso@senado.gov.co'],
   ['Cámara de Representantes — Secretaría General', 'secretariageneral.juridica@camara.gov.co'],
+  ['Departamento Nacional de Planeación', 'servicioalciudadano@dnp.gov.co'],
+  ['Ministerio de Ambiente y Desarrollo Sostenible', 'info@minambiente.gov.co'],
+  ['Ministerio de Relaciones Exteriores', 'contactenos@cancilleria.gov.co'],
   ['Unidad Nacional de Protección (UNP)', 'correspondencia@unp.gov.co'],
   ['Contraloría General de la República', 'cgr@contraloria.gov.co'],
   ['Procuraduría General de la Nación', 'quejas@procuraduria.gov.co']
@@ -539,7 +592,7 @@ function textoPeticion() {
   return `${f.ciudad || '[Ciudad]'}, ${hoy}
 
 Señores
-Presidencia de la República; Ministerio de Hacienda y Crédito Público; Departamento Administrativo de la Función Pública; Senado de la República y Cámara de Representantes; Unidad Nacional de Protección (UNP); Contraloría General de la República; Procuraduría General de la Nación.
+Presidencia de la República; Ministerio de Hacienda y Crédito Público; Departamento Administrativo de la Función Pública; Departamento Nacional de Planeación; Ministerio de Ambiente y Desarrollo Sostenible; Ministerio de Relaciones Exteriores; Senado de la República y Cámara de Representantes; Unidad Nacional de Protección (UNP); Contraloría General de la República; Procuraduría General de la Nación.
 
 Asunto: Derecho de petición de información sobre el plan detallado del recorte del Estado y sobre medidas para reducir el gasto sin subir impuestos.
 
@@ -547,7 +600,7 @@ Yo, ${f.nombre || '[Nombre completo]'}, identificado(a) con cédula de ciudadan�
 
 1. A la Presidencia, al Ministerio de Hacienda y a Función Pública: el documento técnico que sustenta el recorte de $24 billones anunciado el 3 de diciembre de 2026, discriminado por entidad, con el número de cargos de planta, de contratos de prestación de servicios y de transferencias y fondos que se reducirían, e indicando si el ahorro es anual o para varios años.
 
-2. La lista de entidades del orden nacional que el Gobierno proyecta suprimir, fusionar o escindir con las facultades extraordinarias pedidas en la Ley de Rescate Económico, y el cronograma previsto para los decretos.
+2. A la Presidencia, a Planeación Nacional y a la Dirección Presidencial de la Reforma del Estado, sobre el memorando del 26 de diciembre de 2026: (a) el costo actual de la burocracia que sirve de base para medir la reducción del 40 % y la meta de cada entidad; (b) la lista de ministerios y entidades que se proyecta suprimir, fusionar o escindir con las facultades del artículo 7 de la Ley 2646 de 2026; (c) los estudios técnicos y el cronograma de los decretos; (d) el valor de los arriendos de inmuebles privados y de los contratos de prestación de servicios de 2026 que se reducirán. Al Ministerio de Ambiente: el estudio sobre el futuro de las CAR. Al Ministerio de Relaciones Exteriores: las embajadas y consulados en revisión, su costo y cómo se atenderá a los connacionales.
 
 3. Si el Gobierno o el Congreso han estudiado las siguientes medidas propuestas públicamente para no necesitar una reforma tributaria, y el ahorro que calculan para cada una: (a) reducir a la mitad el número de congresistas, sus salarios y sus Unidades de Trabajo Legislativo; (b) fusionar la Contraloría General de la República con la Procuraduría General de la Nación; (c) un recorte a fondo de los esquemas de protección de la UNP.
 
@@ -557,7 +610,7 @@ Yo, ${f.nombre || '[Nombre completo]'}, identificado(a) con cédula de ciudadan�
 
 6. A la Contraloría y a la Procuraduría: su presupuesto de funcionamiento de 2026 y si han analizado funciones que se dupliquen entre las dos entidades.
 
-7. Al Ministerio de Hacienda: cuánto se dejaría de recaudar si, en lugar de los nuevos impuestos de la Ley de Rescate, se aplicara un recorte equivalente del gasto, y qué impuestos podrían retirarse si el recorte se cumple.
+7. Al Ministerio de Hacienda: cuánto se dejaría de recaudar si, en lugar de los nuevos impuestos de la Ley de Rescate, se aplicara un recorte equivalente del gasto, y cuáles podrían retirarse si el recorte se cumple.
 
 Si alguna entidad no es competente para responder alguno de los puntos, le solicito darle traslado a la entidad competente e informarme, según el artículo 21 de la Ley 1755 de 2015.
 
@@ -602,7 +655,7 @@ function revelar() {
 }
 
 function pintarTodo() {
-  aplicarIdioma(); pintarHero(); pintarCinta(); pintarRapidas(); pintarHoy(); pintarMedidas(); pintarConcordia(); pintarChecks();
+  aplicarIdioma(); pintarHero(); pintarCinta(); pintarRapidas(); pintarHoy(); pintarDirectrices(); relojDecretos(); pintarMedidas(); pintarConcordia(); pintarChecks();
   pintarEncuesta(); pintarVM(); pintarPromesas(); pintarAcciones(); pintarLinea(); pintarAutoridades(); pintarVideos(); pintarPeticion(); pintarTodas(); revelar();
 }
 
@@ -617,7 +670,7 @@ async function vivo(q) {
       fotoRelleno = 0;
       $('#hoyLista').innerHTML = mezclar(r).slice(0, 12).map((n, i) => tarjeta(n, i === 0)).join('');
       revelar();
-    } else { enVivo = mezclar(enVivo, r); pintarHoy(); pintarCinta(); pintarHero(); pintarTodas(); revelar(); }
+    } else { enVivo = mezclar(enVivo, r); pintarHoy(); pintarDirectrices(); pintarCinta(); pintarHero(); pintarTodas(); revelar(); }
   } catch { est.textContent = t('busc_nada'); }
 }
 function buscarDesde(q) { $('#q').value = q; $('#hoy').scrollIntoView({ behavior: 'smooth' }); vivo(q); }
@@ -634,7 +687,7 @@ async function actualizar() {
 document.addEventListener('DOMContentLoaded', async () => {
   aplicarIdioma();
   await Promise.all([cargarTodo(), cargarConteo()]);
-  pintarTodo(); animarCuentas(); rotarHero(); contador();
+  pintarTodo(); animarCuentas(); rotarHero(); contador(); setInterval(relojDecretos, 1000);
   vivo('');  // búsqueda en vivo al abrir
   $('#btnActualizar').onclick = actualizar;
   $('#btnLang').onclick = () => { LANG = LANG === 'es' ? 'en' : 'es'; try { localStorage.setItem('re_lang', LANG); } catch {} pintarTodo(); animarCuentas(); };

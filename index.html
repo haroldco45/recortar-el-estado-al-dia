@@ -4,13 +4,13 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Recortar el Estado al Día — las 20 medidas para no subir impuestos</title>
-<meta name="description" content="Seguimiento ciudadano a las 20 medidas de La Concordia para recortar el Estado sin reforma tributaria, y al recorte de $24 billones que prometió el Gobierno. Noticias cada 30 minutos, calculadora, encuesta y derecho de petición.">
+<meta name="description" content="Seguimiento ciudadano a las 20 medidas de La Concordia para recortar el Estado sin reforma tributaria, y a las 12 directrices del Gobierno para bajar 40 % el costo de la burocracia. Noticias cada 30 minutos, calculadora, encuesta y derecho de petición.">
 <meta name="theme-color" content="#0b1626">
 <link rel="canonical" href="https://recortar-el-estado-al-dia.netlify.app/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Vibras Positivas HM">
 <meta property="og:title" content="Recortar el Estado al Día — ¿se puede no subir los impuestos?">
-<meta property="og:description" content="Las 20 medidas de La Concordia y el recorte de $24 billones del Gobierno, medida por medida. Arme su recorte, vote y envíe el derecho de petición.">
+<meta property="og:description" content="Las 12 directrices del Gobierno para bajar 40 % la burocracia y las 20 medidas de La Concordia, una por una. Arme su recorte, vote y envíe el derecho de petición.">
 <meta property="og:url" content="https://recortar-el-estado-al-dia.netlify.app/">
 <meta property="og:image" content="https://raw.githubusercontent.com/haroldco45/recortar-el-estado-al-dia/main/portada.jpg">
 <meta property="og:image:width" content="1200">
@@ -25,7 +25,7 @@
 <link rel="apple-touch-icon" href="icon-192.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;900&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="styles.css?v=1">
+<link rel="stylesheet" href="styles.css?v=2">
 </head>
 <body>
 
@@ -33,6 +33,7 @@
   <a class="marca" href="#inicio"><span class="marca-mw">20</span><span>Recortar el Estado <b>al Día</b></span></a>
   <nav class="menu">
     <a href="#hoy" data-i18n="nav_hoy">Hoy</a>
+    <a href="#directrices" data-i18n="nav_dir">12 directrices</a>
     <a href="#medidas" data-i18n="nav_medidas">Las 20 medidas</a>
     <a href="#recorte" data-i18n="nav_recorte">Arme su recorte</a>
     <a href="#encuesta" data-i18n="nav_encuesta">Encuesta</a>
@@ -79,6 +80,23 @@
   <div class="rapidas" id="rapidas"></div>
   <div class="estado-busq" id="estadoBusq"></div>
   <div class="tarjetas" id="hoyLista"></div>
+</section>
+
+<section class="bloque gris" id="directrices">
+  <h2 data-i18n="di_t">Las 12 directrices del recorte</h2>
+  <p class="intro" data-i18n="di_i"></p>
+  <div class="reloj reloj-dir" id="relojDir">
+    <div class="reloj-t" data-i18n="di_reloj"></div>
+    <div class="reloj-n" id="relojN"></div>
+    <div class="reloj-barra"><i id="relojBarra"></i></div>
+    <div class="reloj-pie" id="relojPie"></div>
+  </div>
+  <div class="dir-cuenta" id="dirCuenta"></div>
+  <div class="directrices" id="listaDirectrices"></div>
+  <p class="mini" data-i18n="di_regla"></p>
+  <h3 class="cruce-t" data-i18n="cr_t"></h3>
+  <p class="intro" data-i18n="cr_i"></p>
+  <div class="cruce" id="cruce"></div>
 </section>
 
 <section class="bloque oscuro foto-banda" id="medidas">
@@ -204,6 +222,6 @@
   </div>
 </footer>
 
-<script src="app.js?v=1"></script>
+<script src="app.js?v=2"></script>
 </body>
 </html>
