@@ -1,6 +1,13 @@
 {
- "actualizado": "2026-12-30T00:51:19.589Z",
+ "actualizado": "2026-12-30T08:00:55.208Z",
  "items": [
+  {
+   "titulo": "Recortes en los grupos del Congreso: la oposición ve disminuir un tercio de sus ingresos mientras PP y PSOE aumentan fondos",
+   "url": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQbDVlaXZPa3dfcHlXSFBlbzVIZjBabjJXY014NkhaQS1yeF85YzloU2tfRXRsQ0xsUExQVE11OUhDNV9lTkRyU2JKZ1Q4cjhsYnV5NmI4blFvbTJ4ZkRxMEZjVUJpUnVUMG5FMDNaUFY4NGJkMDFNRkN0Mkp6cGwtR3JGNDJjZllINEpHTU9DREh0YnVDNVFGTUhBS1c5Q2VNUVpPcXRVNllzc0FINkRBU3l0T2NfU3dsbWxsQUhBYXRFQjlNWU95Q2RWMV9IZE8wTnNhdzhsVHFFbnk1NWlLM1d1V0tYbjh6b2QtY2lqX1c4RVU?oc=5",
+   "fuente": "Nuevaradio",
+   "fecha": "2026-12-30T03:15:14.000Z",
+   "imagen": ""
+  },
   {
    "titulo": "Centro Democrático respalda reforma de De la Espriella para reducir en 40% el costo de la burocracia estatal",
    "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPRWVaX056ZTFSMlRrZlEydmNWcmkzdjYwelFaSnZiMEUtZVhnM2lWTHVLZUVhdjV4Y3VUU0lfVENMaDlWVF9CWndWWFk4MVZ6S3ByLV83NDFMc09NNzdpTHFtQ0laanU5RFJFSnpFLS0yUmV3elNFcE5NLTVvU2F0c2JjdmZYMFVBd0QzNmI0VnVCN2FRdXpJcm9lWXh1U0NFX2U1ZjcyNkltOTE5U1RyVkpGTG5SejNOaUpycUtvcXNhRWFsVEFyWVZzeUppRTdYWExVcjVGdjBaNWFj?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -8,6 +15,13 @@
    "fecha": "2026-12-29T22:13:14.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Con recorte de 50% del gasto, la Ley de Rescate podría eliminar más de 57.000 contratos",
+   "url": "https://www.msn.com/es-co/noticias/otras/con-recorte-de-50-del-gasto-la-ley-de-rescate-podr%C3%ADa-eliminar-m%C3%A1s-de-57000-contratos/ar-AA2kAqmO",
+   "fuente": "La República on MSN",
+   "fecha": "2026-12-29T21:02:30.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Reducir tamaño del Estado: reunión de De La Espriella",
@@ -30,6 +44,21 @@
    "url": "https://www.msn.com/es-co/dinero/econom%C3%ADa/de-la-espriella-y-minhacienda-avanzan-en-una-estrategia-de-reducci%C3%B3n-del-estado/ar-AA2kxIKW",
    "fuente": "La República on MSN",
    "fecha": "2026-12-29T16:34:03.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De la Espriella y MinHacienda avanzan en estrategia de reducción estatal",
+   "url": "https://www.msn.com/es-co/noticias/otras/de-la-espriella-y-minhacienda-avanzan-en-estrategia-de-reducci%C3%B3n-estatal/ar-AA2kxIKW",
+   "fuente": "La República on MSN",
+   "fecha": "2026-12-29T16:34:03.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "Recortando 50% del gasto, la Ley de Rescate podría eliminar más de 57.000 contratos",
+   "url": "https://www.larepublica.co/economia/recortando-50-del-gasto-la-ley-de-rescate-eliminaria-cerca-de-57-000-contratos-en-2027-4556132",
+   "fuente": "La República",
+   "fecha": "2026-12-29T16:00:00.000Z",
    "imagen": ""
   },
   {
@@ -53,13 +82,20 @@
    "url": "https://www.minuto30.com/reforma-del-estado-124000-contratos-empleo-sector-privado/2467007/",
    "fuente": "Minuto30",
    "fecha": "2026-12-29T13:32:00.000Z",
-   "imagen": ""
+   "imagen": "https://www.minuto30.com/og/467007.jpg?v=2531a44d6e"
   },
   {
    "titulo": "¡Prepárate, Colombia! La ley de rescate económico podría golpear el empleo, el bolsillo y la estabilidad de millones de familias",
    "url": "https://lalenguacaribe.co/2026/nacional/preparate-colombia-la-ley-de-rescate-economico-podria-golpear-el-empleo-el-bolsillo-y-la-estabilidad-de-millones-de-familias/",
    "fuente": "lalenguacaribe",
    "fecha": "2026-12-29T13:22:00.000Z",
+   "imagen": "https://media.lalenguacaribe.co/2026/12/29212249/Copia-de-WEB-Andrea-S-2026-12-29T162240.235.png"
+  },
+  {
+   "titulo": "Lo popular es recortar el Estado",
+   "url": "https://www.elcolombiano.com/opinion/columnistas/nicolas-fernandez-giraldolo-popular-es-recortar-el-estado-EG45349409",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-29T13:16:00.000Z",
    "imagen": ""
   },
   {
@@ -245,6 +281,13 @@
    "fecha": "2026-12-28T23:27:00.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Ministerios se preparan para recorte del Estado y no renovarán contratos el 31 de diciembre",
+   "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQS0NBdEdaTzYwZGJxcFVKYXhOQ3UzSHVjLUVyMW1aYVFfcFpoRmg5eEg0cWhtU3VFNVZkRUd3SzZTZHZ6eERCMVc2NW44VGJCOGRmeE5IX0Z4aW1MTm13eVVRZnFLdU1QTTFDWG5NU2Z5Z0l4bGlYamRuQy1CdHlFUTlmSDVzdjFheTM0cUdqNl9WVlFWaVNQNjNUWk1PVXNJZ2w5akNaUnFjY0dfMnY1NEs4a1h1eF9QNDVqa1lDSDd2UkQwaTBqdmFWQ2FxVU9haG51bGhpSm53WVc5cnpr?oc=5",
+   "fuente": "hoy diario del magdalena",
+   "fecha": "2026-12-28T22:44:00.000Z",
+   "imagen": ""
   },
   {
    "titulo": "La reforma del Estado que impulsa De la Espriella: busca reducir hasta 40 % el costo burocrático",
@@ -515,6 +558,13 @@
    "_intentado": true
   },
   {
+   "titulo": "Ataque contra Cuba, inundaciones en Chocó, recorte al Estado y más en El Despertador",
+   "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNXVzaFhGQkJjeUQxNEhndkt5b1E5MmVESlBkU29UMTFnMmRmYlJXc2pObnZVWjlDeldsMzBaTGwxMFVoMEllTnUwM0dOMGtsSjZURkxvR1BHSmhXQ3EtZFhTT0FOTG1xZnVERjNjYXBydW94eG5tRnQwUmxjaHduRUxWdTR3TUZ2c3BNc1FLRmZPbVNpU0hfbGRYUlBYNFh3aDBvREdUcnVzTDhuTTQ4c3VPVXpKMlpRYzJHTXZB0gHSAUFVX3lxTE5HNFQtU0dZSnFLVmtpUGlmSFE3RS1hUHdISnEyS2t6WEY3SXpGMnRQRGQxYVBveXV1REJxQVVYX1NJQlpMNXBTMHB6NUhhVDloaTFBMnJDbWhDbm5yS3hzOVU1MGozNjkwZGdiRmxNUEVVYkdYRm42NHJLMG5sUmFMVDdqOFNMNGJYY0JrMFJoMC13LWdxeVpJcFd2bFd6MDlZRHlsRHhyRmQ0YXhpZUZzc3YxalF4RE45LUp5MDhJSnFJWWlEejQ5dXZ1ZER2Q3kwQQ?oc=5",
+   "fuente": "El Espectador",
+   "fecha": "2026-12-28T11:06:17.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Qué pasaría si se suprimieran las CAR",
    "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9NdGpLV1RieUxzbXJ3eTBRMzRpQUJQWVAyMmZTaXY0WlpOUng4akJXOGFJZFNCbjRhaFFsQmVNTFozVkNvQW5vQl95cVZCdVZMQkZ6aHVrMGE4T0Q2bW8yNFIxc1JCQkxzN2VJ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Entreojos.co",
@@ -622,10 +672,11 @@
   },
   {
    "titulo": "Gobierno estudia fusión y supresión de ministerios",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTZKSW1FamVvc0Z4OU16R0stMjVNOGVrUWtxZXpScUctcVhqTFN4R0tsT3UyVEZWb21HN09qd1EwM1pBMEFxdTJ4dnVLZlJKbjBFaDhVRE1tSHdwRWpNMFZLazBFUDh1MjBFRkRPUFBaZDU5VU9KY2w1MFY2X3ZOWUFOLUxOYWFfcWFnUnpkSjlRWThKenBzUm5oTlltVXRJc01SbHBfLVk1VGJfaGZvNzVOdUJEbWx5SmxwUTJKX0RoUQ?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNQTZKSW1FamVvc0Z4OU16R0stMjVNOGVrUWtxZXpScUctcVhqTFN4R0tsT3UyVEZWb21HN09qd1EwM1pBMEFxdTJ4dnVLZlJKbjBFaDhVRE1tSHdwRWpNMFZLazBFUDh1MjBFRkRPUFBaZDU5VU9KY2w1MFY2X3ZOWUFOLUxOYWFfcWFnUnpkSjlRWThKenBzUm5oTlltVXRJc01SbHBfLVk1VGJfaGZvNzVOdUJEbWx5SmxwUTJKX0RoUQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Nuevo Siglo",
    "fecha": "2026-12-28T08:00:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Coalición Canaria alerta de que el recorte propuesto para los grupos del Congreso puede afectar a su personal",
@@ -1457,6 +1508,14 @@
    "imagen": "https://impactonews.co/wp-content/uploads/2026/12/Abelardo-de-la-Espriella.jpg"
   },
   {
+   "titulo": "Las directrices de Abelardo de la Espriella para la reducción del gasto del Estado",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOeGgwZGxwX01neFBNcXMteXFqN3dUaGtxZjY3aktfM18tRWY3Ml92czBBN05NQ3ZJNzUyRzljSFVLWWgwWGlmRm9HR2U5bWhwd0pQYUdxNUFERDl1VXFuckVNZjJSbGFER0ZGWDlYUnZuSlN2RUlFdmFkdEhqUEJTcFpSLWVrX2NVSGdmYTdUODEyNmhpZmhGYmYwTTJnMUJSS3J5UnlHZUZGZU54RGJuOWlBX0lzYlpLUFVqM08xcHkxdXJQMHVBbEhsbzZqUFU?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Eluniversal.com.co",
+   "fecha": "2026-12-27T03:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Este es el plan de Abelardo De La Espriella para eliminar y suprimir ministerios: SEMANA explica los detalles del documento",
    "url": "https://www.semana.com/politica/articulo/este-es-el-plan-de-abelardo-de-la-espriella-para-eliminar-y-suprimir-ministerios-semana-explica-los-detalles-del-documento/202600/",
    "fuente": "Semana",
@@ -1488,6 +1547,14 @@
    "_intentado": true
   },
   {
+   "titulo": "De La Espriella anuncia reforma del Estado para reducir 40 % el costo burocrático",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUnp2RVZGOURXQTdEbEgtMDl6cGxaYzlzejl4N2xHZUpoMGE2aEF2UnVNM2V2bndjRXh3THRsdlpiSXI3SVBNSHpEdG9GWkRLSFlfcXBZSzhKOS1telk3Y3d1WnRMdC0yVzkzdGhrWGhPVm9sNk9kVWFKWnNBeEZac25ZWm96Mm1VbVg1cXRETVFVNkh2YlhSSnF1eUZkcTlyQUxVaWVCT1JYM3NQNW9lZ0VB?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "HSB Noticias",
+   "fecha": "2026-12-27T01:34:03.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Gobierno comenzó estudios para reducir el tamaño del Estado y recortar la burocracia",
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPbEltdGlHMFpubC1iSGV6clQ0ZkRqMUxrQ3drckpGMnBaNmhtSTBzRy1MNmFOOVhuRndoM3lPMmp3ZVVtZXZiSTJ1WjFZUlU4QXU0R01Tckd1TnJhOG5yMDY1M0EtT3JteFJHVEJPWTJ4Y0tCMWx6MkE0b2xJLUdfa3l5LW9vNXo0RjBvMWdMaklyQ0dwcjRxc3VoZklJdmdwSDdFRnA1N1I1a1FOWDBPZzRBbHo0a0d4XzFXWWw3NHdFdjBIbW9FVndkMDU?oc=5",
    "fuente": "Vanguardia",
@@ -1505,10 +1572,19 @@
   },
   {
    "titulo": "De la Espriella reveló 12 puntos para reducir el Estado: así reacciona el país político",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcllvZWNfc0l2d01ucVM0TkdiSTloZFB1cDdHVnIwOWpmeU1SWVB4d3dqQkt6eERDcnhRWlVkcTl6UnZLNGF5TVFuQ0FJYnlfWXdibVRaSlpueV9IV2NKa0prSWNhZW1JYllyTm1fYy0tdGQtdXBxRVRleGtBLVVzWk5jOE04V3h4aENadHZqV2FPME1IejJBYk9GdW9xSXVRNUQ3X05QeDFxZGZkVVFiV2ptUjN3N2twNVM1S1gwRnBtUm_SAdcBQVVfeXFMTzltT1BETjV2angwVU03YUxxMF8tM3BfM3JHU3VnbW5hNjJEQkVsS25TckdpSEJVUERfUUt5b3N3WXJoVjZnVVhvbF9kLU5LQWNtbkF6U29SMHN5cm0xQnhCS1BXNFZ3eWVWellRNUxSeGtfSXhwTGhOU0xQeTAtU0Y0cTk5WnRBUk1JM01FMEh1aU5yRDFLQjNlRDBSZi1CT3ByWkRiR2k2WEdGbkZQYmxNZm5ldDVtUnRzUWFiOW50Njl6eE01UFpxTWxudi1zYWNtMzJXNXc?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcllvZWNfc0l2d01ucVM0TkdiSTloZFB1cDdHVnIwOWpmeU1SWVB4d3dqQkt6eERDcnhRWlVkcTl6UnZLNGF5TVFuQ0FJYnlfWXdibVRaSlpueV9IV2NKa0prSWNhZW1JYllyTm1fYy0tdGQtdXBxRVRleGtBLVVzWk5jOE04V3h4aENadHZqV2FPME1IejJBYk9GdW9xSXVRNUQ3X05QeDFxZGZkVVFiV2ptUjN3N2twNVM1S1gwRnBtUm_SAdcBQVVfeXFMTzltT1BETjV2angwVU03YUxxMF8tM3BfM3JHU3VnbW5hNjJEQkVsS25TckdpSEJVUERfUUt5b3N3WXJoVjZnVVhvbF9kLU5LQWNtbkF6U29SMHN5cm0xQnhCS1BXNFZ3eWVWellRNUxSeGtfSXhwTGhOU0xQeTAtU0Y0cTk5WnRBUk1JM01FMEh1aU5yRDFLQjNlRDBSZi1CT3ByWkRiR2k2WEdGbkZQYmxNZm5ldDVtUnRzUWFiOW50Njl6eE01UFpxTWxudi1zYWNtMzJXNXc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Espectador",
    "fecha": "2026-12-27T00:35:00.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De La Espriella activó la reforma del Estado: estas son las cinco claves con las que busca reducir en un 40 % su tamaño | El Colombiano",
+   "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeFVISUNQWWZKcmZ2NmQ4UnBHczhpZjBWdEdDYzdTd1ZmaUxiRzNWQm5oM25YVlJTMjg5b0hTbEVPSjM4NWw2WnRjRWdGQjJvV213cWdfbHZXclNraWpOVGxoX0pKeWpua3cyaWo1eHlLM01HZnlVX0t1RmI3THM0T3RrdW1ZZWZhMUc0N2dRTm5JSnBXSmQ4TG5lU1kybk42Y0JKSHVWY0w5Y2VYdGtNNVdza19oTDM0V21yVFpieUJsVlYwR0ZkTkhaYlnSAdIBQVVfeXFMT1pMWGdBZVFuTTA4SFo3WV81bGxFSzkxbEpFMlhMOTliSW03b3hBRzZzbHdSaFhUWm1CZm10WlFPeVgwVlJ5dVhkYVZnZm4wVHI5a2JxVG8yN2dwT3UyRlQyeDZjZXQtNHNLc2ZDaHlmUk53NjExcXB1TGlOQ1EyOEc3WDdVQzVOT2xPSU53eXJ1cjJycFJQaU5RVm1zbXdWZE1mYjJJellNeFNlMTk5bFM4VGJMeEJIU2NwR3hZcy1CckFDOVdRTXJSb2dDRGJ1OTV3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-27T00:28:55.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Abelardo de la Espriella evalúa eliminar o fusionar las CAR: ¿qué son y qué hacen?",
@@ -1535,6 +1611,21 @@
    "_intentado": true
   },
   {
+   "titulo": "Gobierno creará la Dirección Presidencial de la Reforma del Estado para ejecutar recorte",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb2dfbEM5SDNrR3psd1htRTVHVWZGVjNvN1RfVnQ3bFdaWWdaUlVJQnh5RXQ1dmZlekVTbmhuNlVNNnV5cWx5U1R0cDg2aVQ1NE95aUVTZnpZTTRCSjFleU1CWkc2THRTM1RBVVo0MDBKbjFCTEtkRmRPSk5HRGV3UHVxVWdfTFNGSHpXMVd2ZG5GRnNxalRnOVpoU3VrbkdoMm5pLXNXMUFNWlVXbzhUZ05TVTJWUk9iOTFZ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Zona Cero",
+   "fecha": "2026-12-27T00:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "De La Espriella ordena reducir en 40 % el costo burocrático del Estado: cada entidad deberá justificar su existencia",
+   "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPVDV3aExQVnJZTzhDNTNSbnVyMnMzWXJiVmNQWUR0Q3ZWOTJ2TUZHS2Q1cko1ckJ4SVM1WVU5UkVTekJqcVdUdlRndnYxeVB1Q1hCS29hUVlySnVOSnh1T1B5b0lPR0pJODFxMExXc2UyZWlMR2o2MWwzdUw3cTNFbEppM2wwdUwxSXYwYzZMYUVKeEdhc183SWJNZ0ZfckRqdzgwWThRWGpXTktCcHpkRmN1TkF3Qm5pYzBmRDVYUjZvd0hyU2VIaC1pUHlGVmJtM2tmVlFGZHFURy1LUGFvdTRaSmNBN2NlMEE?oc=5",
+   "fuente": "Diario La Libertad",
+   "fecha": "2026-12-26T23:53:42.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Presidente de Colombia ordena recortes del Estado en un 40%",
    "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOUkZlOWxqZzl6b3p6R1E1T3BnZldfWTBmeFRJVmpFTkpNd3o4NVZ4MG1tOUt6ZjBiVWd0TE96OHlzU2NJbkxZMTJLV0RMM3pCdjItdDYtbkN5VXNSNWdaeGc4Q3pHUXpLNUs4WjZDcmhmcklSWmFlRHVwejFiVzVfVHIxYk1zZV9mQm0ySVVCNk9fZEJqTnVLSWxMX1dtenM2cDFLWlhkUFdoR0g2Q2JyODI1dw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Teleamazonas",
@@ -1556,6 +1647,13 @@
    "fuente": "La FM",
    "fecha": "2026-12-26T23:27:00.000Z",
    "imagen": "https://files.lafm.com.co/media/news-images/2026/12/05/133702/abelardo-de-la-espriella-1200x675.jpg?w=1280"
+  },
+  {
+   "titulo": "Arrancan estudios para reducir el tamaño del Estado: vicepresidente y director del Dapre coordinan el recorte de ministerios",
+   "url": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxOcko3R05mZm9TcXVtdjl5SlEtbEZNR2ZJT0lfSnZIYk5rQzk0VHJ4eG1CTWFQTmN6b0NqXy00bUUtd2JsNDRrblRSdXFYcWRnc2VtdzRobURPdXhGQXV6V1p2aHY0eVA4OXRmM01KMGZBTjM0RW1NMnFoeDE3eVc2bkRNVkN2NzVCRF9QY2YxUjR4V3NqaHZJZEFXM0xzQmdEYmluNWxsQm5CcWtYZzBZX2h4YUNOUDdTYzR4Y29VRmlGVXRXeFA1cjQ1ZE5uWHczWEZPUTZpbjZRaXZyeG5CT3NjaVhaejMzdkZhczFRdzdhVVp4NnRmZVg2VlPSAYICQVVfeXFMTlJHMTRFdWpGX295dDJuS19oamhzT3EyV0t2TDV1cjlUVTZpZ2dVYndNYTk4bG1FVnRlcjZnQ0UxVUsyY2FDWUZVU1d2aERrMlJEcGRPeWdUZ0xFQm51Q0FYN3ZzVmFqcGZiMDF0a1ZMOG1Fdk1laEMwUG5ERG94OWpwb2FScFhKNkpNZmJxYU5ZWV9WRlF3S2FPSkNva1dVckY0ZE1KZTcxYlh2QmppVWUxOHg0dFkyVFk5RjJiOGRUd0gyVjRXVV9yVGhFN1ZnN1pZOGhZb2RSNHpfOV9iUGRMaEFhRzVQRmZBbjRZRVU3RVZBbjBaZ2NRaGdTN0MzUHB3?oc=5",
+   "fuente": "El País",
+   "fecha": "2026-12-26T23:23:19.000Z",
+   "imagen": ""
   },
   {
    "titulo": "Atención contribuyentes: nueva ley del Gobierno De la Espriella permite reducir hasta el 95 % de multas con la DIAN",
@@ -1621,11 +1719,35 @@
    "_intentado": true
   },
   {
+   "titulo": "Gobierno anuncia reforma para reducir el tamaño del Estado y revisar los gastos .",
+   "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOand5OWV1X2w3SjloU0VSZXp3Q2loRmZHandmMjR5d0ZjOENGUTc1VHhYWkpIem5qWTJCM1lDTkpOSWNPRG9WRGZtdkU5QzQwanp6UFZ6dWZJRGEzNE9WWDBDZDRmbnhmZW5KQ1BrVXJjUUxjT3hsUmd2QnJrbmI5T0xVWlE0b3FxRW9XUzhSUHlRN2p1VXZvRnM0ZG51TldyWW94U3hpSmV6cWhVMk5vaXNieFQ?oc=5",
+   "fuente": "HSB Noticias",
+   "fecha": "2026-12-26T22:34:05.000Z",
+   "imagen": ""
+  },
+  {
+   "titulo": "De la Espriella sacude el Estado: recortará 40% de la burocracia",
+   "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOdi1lSzlibVNjMkxJMGZ6UXdsTGlSS3o0WGxfTWFWUjdCQld3THBRWEpsV2h6ZUozRlRMZC14a0hwNFVONkhaT05udWdiUjFkOEMxTG9udGRKaUdfRE1qOW10WUFFVk1odXViZnRBaHVVVGl4YUhUUjA5SEFiczgtMFBLcDFYVkw5eVQ0UG1CRlJ3R0VMN1E?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Nos Cogió la Noche",
+   "fecha": "2026-12-26T22:15:57.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Presidente De la Espriella anuncia reforma estructural para reducir la burocracia y fusionar entidades del Estado colombiano",
+   "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPUmpPTUJiYnJMMmJCSFBkNUhDU3RUb3FpdlhGRjBVeURDTUQ5NmhxYUFtelhsOXQ5ODBUdjF0NW1lTjdGU2Z4TG1iM3JyWTFGY0dNN1ZVZWRvRDRjQnZPMWtQMmx2WWNUcGNZMUJNc3ZmZUFyNGtmeEZiTWtKSHllbm1ha05LRW5rcTRmcHAyNTRWMmQxWGlUd1VEN0trNk1fS0tmOV9ZYnZzNC1za093aWxBTTJoR2xSX2FpUlFNN2dMVXd6Vk1ubDZocmtfRmPSAdQBQVVfeXFMTVZEVy1HR0t2a05kdEdKTUFkNkJCa1JkWUxSWDRkYWVXallfbVVLWmppUGgxbWhmYi1kNFhLMDd6WWpIS0ItU3JhZ2tsTVI2U21QSUN3bTRIN3d1RTI4UG56eGhhc09iVm9kVmhJQTFicC1pVEVZMU9hNmoySHY1VXdnOXdyc2RIaHRJMFgta0s4UmI1NUtJZ3J5QVlXa3Uwb05Sel85VGpOeGxwVl9tdktrZGUwZ3NKVl9MR2wzN29SZGs2cFZBYUIxakxYY0oyUFFuR1c?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Pulzo",
+   "fecha": "2026-12-26T22:15:46.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
    "titulo": "Juan Espinal propone extender recorte del 40% a gobernaciones, alcaldías y el Congreso: “No solo debería ser el Gobierno central”",
-   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSS1hMi1VNWVRTmNzcEpsdkNiaFR3YmFpd1E1Rmk1RExuYVhxQVBnOFpScmVTQlE2cW04Y0Npc2pOWFRJbjZncHFhR0hyNHU3QmlXU21IeWVHOU9JeVcwTEdUb0hzLTFnUXdRVnJOdzkwUVJGVkFLbzM2ekpISGlOSW1QWk9ManJjcEtqR3ZPRmJDXzhKRnlHYzJWOG5zSWNLc3JQdkRZd3k3bDFDQ1lVak51Z0hTNzVkcHEzN3BMWDh2WnpkcU8wVEFXV0VyUTM4bW9IUFRBaHR4dGxiVko0bFhHYVdUM0FoaGFWdHcxUV8tVWJERmVWRkNDREtpRE42bDRhMkpEenZLRDTSAZACQVVfeXFMTUtEdlotYVlScEd6b1M3QXdhUHNIbktONUhPRGl0Z0Jxb1V5ajBPaVUzSHpsU0FhYzJBWkFBaXdETnBYY2N6WFhqeEd2UjZxSHJQZFdQNXh1X1lYbm5KZ0JnWGdzZ3hPa05jWC1JU0ZIZXJXekpPYk5FNVFBcUIybGo2YmNia0oyX25BcmQtRExMMEtvcVdYVTNWMXNVS01EeHpVYS1Ic203dGx2WTM5Ti1VT21iN1VFakc2a0dmcFNXX2o4VV9ib3JmdjJyREhadV9SV21GVGtrcHpydVR6QzUzNmxCUWo1aFpSa0ZoeFlEc1VqeVUxVXVFdnk5bkdoUHVDNVpjb0NLeGg5QjFWamE?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNSS1hMi1VNWVRTmNzcEpsdkNiaFR3YmFpd1E1Rmk1RExuYVhxQVBnOFpScmVTQlE2cW04Y0Npc2pOWFRJbjZncHFhR0hyNHU3QmlXU21IeWVHOU9JeVcwTEdUb0hzLTFnUXdRVnJOdzkwUVJGVkFLbzM2ekpISGlOSW1QWk9ManJjcEtqR3ZPRmJDXzhKRnlHYzJWOG5zSWNLc3JQdkRZd3k3bDFDQ1lVak51Z0hTNzVkcHEzN3BMWDh2WnpkcU8wVEFXV0VyUTM4bW9IUFRBaHR4dGxiVko0bFhHYVdUM0FoaGFWdHcxUV8tVWJERmVWRkNDREtpRE42bDRhMkpEenZLRDTSAZACQVVfeXFMTUtEdlotYVlScEd6b1M3QXdhUHNIbktONUhPRGl0Z0Jxb1V5ajBPaVUzSHpsU0FhYzJBWkFBaXdETnBYY2N6WFhqeEd2UjZxSHJQZFdQNXh1X1lYbm5KZ0JnWGdzZ3hPa05jWC1JU0ZIZXJXekpPYk5FNVFBcUIybGo2YmNia0oyX25BcmQtRExMMEtvcVdYVTNWMXNVS01EeHpVYS1Ic203dGx2WTM5Ti1VT21iN1VFakc2a0dmcFNXX2o4VV9ib3JmdjJyREhadV9SV21GVGtrcHpydVR6QzUzNmxCUWo1aFpSa0ZoeFlEc1VqeVUxVXVFdnk5bkdoUHVDNVpjb0NLeGg5QjFWamE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
    "fecha": "2026-12-26T22:01:38.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente Abelardo De La Espriella anuncia plan para recortar en un 40% el gasto burocrático del Estado",
@@ -1677,10 +1799,11 @@
   },
   {
    "titulo": "De la Espriella pone en marcha plan para reducir el tamaño del Estado",
-   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHduVkxqb2JZV2NpWGM0UFdRdk9zN1JXNEtPeWE4aTRIRGhRbnJSeWhDZUhNQ1hvUjRNUkJKemY0a1YwRFYzS05MekNrSDhoU19WVjBZN0dFUTQ5VmZZSjdvdmJndXZoWmR0QVBQd1J6ZXFaVnE5TkNna2hiMUhIQ1RFMEh2NUZNclBtT2dKVUFnRVBFWjZRMw?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPNHduVkxqb2JZV2NpWGM0UFdRdk9zN1JXNEtPeWE4aTRIRGhRbnJSeWhDZUhNQ1hvUjRNUkJKemY0a1YwRFYzS05MekNrSDhoU19WVjBZN0dFUTQ5VmZZSjdvdmJndXZoWmR0QVBQd1J6ZXFaVnE5TkNna2hiMUhIQ1RFMEh2NUZNclBtT2dKVUFnRVBFWjZRMw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Norte",
    "fecha": "2026-12-26T21:35:49.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Ley de Rescate Económico activa periodo de facultades extraordinarias para De la Espriella",
@@ -1790,133 +1913,6 @@
    "url": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRm1fT29Zc0hSNkgtc3I2ZnZ0Z1dxekN3NEZFWGZyWmx5U1dTODVqVFBJS3ZteU9tQ0hkMFNGNjNLejNxeWxrZGxkZ2NIaTdJSkx2X0JySm1OX1pnbWtINzlIVzV0eVhxUDRFSm9LWlBFR0hkUm5ZNXhhZ3VCTGxoNDU4dERzWFRYSW5qd3BjMkFlQU1rczRGQWdlUmlzcHhCbm1UMWtFUjhsTU5wV3RjdEV0TkoyWkdoN0Z2UlpZM2YzQmw1aWEyT0dNU0ZRRXJlNWd1Ti12OVFBdk84RlZCdG9tWHh2WTVUaGczOXR3TU1YSXhmN3ZQQmRVUG9nQdIBgwJBVV95cUxOVjdNdGtDdkhMbC1YUllxc0RuZ3pHcXA2b0M3RUhOYmNYRTVVY3ZCSWNlR1paamhnTE1ZY0NLNzJZWW8zVVloeHhGWEpsd0ZnSUtzRzkyVlJLOEgyUWpOSTZHTWtWY2FTQ0ZPeTlybmdVZW9Dbmo4bWpCY2lsNlhpb2VPU0RXeVBDUlhTb3lhSlo3YmowVXVULVRJdHdLS1c1MmlZTGdXaE5sc2t0S09WZmE4M1gtSWxON1dJNkhnSUFLbVZTYmRXb1pkNlppdjdlYWVTckwxN0cwWFZDanRTODgwNUxxZ29XckVPMTBDY2xxVmpoVkFWTjVtRGh6UVp0b2xz?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Revista Semana",
    "fecha": "2026-12-26T20:41:29.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Gobierno anunció reforma del Estado para reducir en 40% el costo de la burocracia",
-   "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1GVUVDME5nQklsQjZCR0dKNVFFUTdTaVl3QlUzUEwxdnFDeTNTNnBoV3RWa2trX05JV2FtTEpmTlpOcUU3bGI2YU5jYkZ6M2hkN0lqa0QxRzBhM3lwY2w2Z1k5NXl2Vm5kcEhiM3RpYjdsT21tdC1nVHdiY0Y?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Hora 13 Noticias",
-   "fecha": "2026-12-26T20:41:27.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De la Espriella ordena una reforma del Estado: fusionará ministerios y revisará entidades",
-   "url": "https://www.lapatria.com/colombia/de-la-espriella-ordena-una-reforma-del-estado-fusionara-ministerios-y-revisara-entidades",
-   "fuente": "La Patria",
-   "fecha": "2026-12-26T20:41:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente Abelardo De La Espriella anuncia reforma del Estado para reducir en 40 % el costo burocrático",
-   "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ3RDMEFsSlVlSWhuZktWeWI3emtEQU9adU1WdE04elF5c09ka0FISDUzODVtdUpwbXVMeEI4blYzM3ozR1Q2T0hDWkEwdlhZUDhuM0Q2SUJSSklxUWpnZDhINXlPbTRkT2dOSGg4QW9qRnMwb1pub1c1ajVJWFJvWUh0N1h6UC1IXzE3MHpEYWd6RDNqS1plQUNaNUhVMm9qeFItSlY1dWxKNEVTOWVEMjNFMTZwcXhvQVRTUEx6RExKS0JyZnJ0bU1tOVdPT0NtbzQxVU43ZHRrSmM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Diario La Libertad",
-   "fecha": "2026-12-26T20:37:39.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente Abelardo De la Espriella pone en marcha reforma para reducir 40 % el costo del Estado",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOS3NmNDIwSDhnNXZaM01wU1FjS015aF9LcEc4X0lvcVVzam9vSGltRkZVcU5xX1JONldsSXgweUZERjREOGF0LTFKbVpvTFU3d24xdVNFdFBwUG96OHpvSmdKY2E3b2c2ak51TF9GRkYtVlV0Mi03QXpoOWZpd1pmWmZLRXBNNjFMU2tha3pDS1MtMXNmc0xDb0ZkN05WNWEycXZaSTBSOGk5eVVHaS1ickJXOW15RzhQdnBlWmdIdzFTRndlcENVdzRn0gHkAUFVX3lxTFBJLW0wbU5pZGd2T3g0MlVmV3gtRGJuNE54MkpZb0RqdDBYRjZYc0E2UXdCNHV0bktmWWprZlB0UHpsMmhJM0pWWGdQQTd6Q1dKQkV4V1B3cWVuM21Qc21jakFCMVJEaDNKTGpxY1JLVkxJbTNqVXphMmlpUEpHb2stTjFuUG9ZOS0yazZoUDVHVmZmNHlwRXNJZU1teVBSaDd4dHlOdVhNMGJJMlZMOUN5WXJBQ19Jc1FxOGUzQjBjNmRWMFQzWGNzNm1UT0NsQk03ZDlQQ001SVIxbDhJR09CQ2RSWQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "ELHERALDO.CO",
-   "fecha": "2026-12-26T20:34:09.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De La Espriella ordena recortar 40 % del Estado: qué pasará con las CAR y las embajadas",
-   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNbTk5OG5GeDF4RU90Z0kyR2haVUF0M0FETC1XT0xYOU92TGR4V1JEb3BEa3hoczgwUTVyTGZZbGljamNLZWxXd1FTRWRIUk94bklXUXZiZVJ6dW9EUGNfQjl4b1JvR0pmbXMtU0ZENDZ4aVE4dHFVM19BLVNhTGIxZnlKR1pLMjEwWXhpN3VRYkYyV28?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Minuto60",
-   "fecha": "2026-12-26T20:32:26.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Reforma del Estado: De La Espriella ordena recortar 40 % el costo de la burocracia",
-   "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQcGJaLUpOSjR4RnVQcVVqZ2MwbzB6RlNMc3FqTFJmUS1IbGpuX0dITzhKUk0tNl9EdXV4amVNc1lKak14SXhuZ1BNZWpMQnFBb0VweWRWOV9JYjRQbGlKQ1pvdi1jbEs0RWE2YmxsYzgtMXp4QTRzS0tsWk13enJvRA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "CW+ Noticias",
-   "fecha": "2026-12-26T20:30:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Abelardo de la Espriella dio inicio al recorte del Estado en un 40%: así será la reforma del Gobierno",
-   "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNc205X3FySnlDSGw5LXhXZ1lyM253cFpJWHR2WHVSTFk1ZVNKVVJGNjZkX0N6Tm1lbnQ0TGNiQ0ZRNGo2UWQxNjh4RUtVcHJOSEZJeWJuVmlld1ltMmtBalE5d2pQMkQ5VnlrOE51YjVYdFZsQzd1ajMxOC04ay1LRzltX21ISlpXb2lVaU1mTU1SWmF0VWtCMWoyYTlYX3JaNVRjZEtLZGhkMEExeS1laV9KcGN5aHNSamZKdU1XRjhKOFJSSHFfVGg4aGt5NVdlX0ZiaF9penVVWnN30gH3AUFVX3lxTE53cmNscnFRMWhnOXVoSGZJNHRPd3drWVY4a1FRc3BoOG9KZGFhdHJ0V3Q4WFUtSURwQlROdXJJOGpxSmlIYy1DMHVyRldWOXFKeVd0aWVReF81OEEyN3NrdmN1WGp1VUtYLWFicF9rUkVUaGRCUUYtTi1ZbTJDdDMzWjN6a3ZLWERlNHRPVWw1QzF5Vlkzc3Y5dE16UFV4VlRUNDNKTzhTN1FCaWd5aDZ3RUczWUdqd3U0SXJXN0NDeHZIVVI0dXBCVzYwczd3TlU0OWlQTElzeGZzY0hzVjZOeUlQUV9kYW1XV2lHR2I0TVNIdkFDcTA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Infobae",
-   "fecha": "2026-12-26T20:28:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente Abelardo De La Espriella pone en marcha la reforma del Estado: las cinco claves del memorando con las que busca reducir en 40 % su tamaño",
-   "url": "https://news.google.com/rss/articles/CBMiogJBVV95cUxPMHZTdG05T2thdElWSUpZNE9IcHY4am1MMUdZeWpYdWtWemZpX0V4VTNsUHVZTXltZWZCTW5PdFBiZHNGOG84bkFzelRacWxCTzRjN0xfb1VNQmllVF95WHBZTWtqTXZUTV82QTZMRm11RmF2VGNPZW0xakFjUzFEdDR4V0c4VFRHckpwVW5QODRTSzhpMEQtRnRkaW5LZVRUT3JZZzBXblVjSVRLbFBMM0xFc2k2WTVhcFhjM2lHMGJpOHl2MG9QNWN6dFJodTRBZFB1OUFKUmVRMVNiTDM1bk5Na2NqcS1oc2ZmNnFkNF8xMGlzWTBSZlBZYXJXWE5vVElkQXlaSDVhNHJQMWNkREpsaDUxZ2hQWk9qN0M5b05oUdIBpwJBVV95cUxPSEczQ2pMdXJEUGl4TDk1a2FVdm11Z1ZPMFpqcG1EdVBndERVU1lOSmtTUkRVZmYtRER1NnhfSXpKd0xMT01fdEQ0cUl6SFNsSVlqMEJFUW1VV2ZGT3FFM240MV90ejdBODJQdFlPeDFDSTl2VWxsODBVZERzbk9hMldGZ3A5NURzZkY1MG5jdHBQb1o0ZzFrMVFtZjRIaVdxY1ZLWlNPSlYxaVNib2FzcjF0MHp1NHdwR0xiNV93Mnc1aUpFd05qNVpWX011XzI0UTRXMFBOZWx4SHNzajhOYkMwNVByeXk3alNQdDVvY1I4R0c1OXhEdFpwSG5mVmVMMFVRSkRHU2FjdjMxdjJ0Wm85WXJaX2IzNGR1UEdNdTZXZmtsZHZv?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Tiempo",
-   "fecha": "2026-12-26T20:26:27.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "El reto de reducir el gasto y poner a dieta al Estado",
-   "url": "https://estrelladigital.com.co/economia/dieta-estado-colombiano-gasto/",
-   "fuente": "estrelladigital.com.co",
-   "fecha": "2026-12-26T20:25:00.000Z",
-   "imagen": "https://estrelladigital.com.co/wp-content/uploads/2026/12/dieta-estado-colombiano-gasto.webp"
-  },
-  {
-   "titulo": "De la Espriella busca reducir el Estado en un 40 %: ministerios, entidades públicas y nóminas estarían en la mira - El Diario",
-   "url": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPZG12cnRqTHE1VWsyS2pacEhTZFFJaUZNemVoYlRQSEltaER6UkV6eTUwVXlXWEd4QWhLWC1KczhUNkZRc2tzckhYTkRERkhaTUotdXNJMGFkczBDV2o5STZrMnM3bHRtOGxBbTFITkdaZk8taE1YN0tiSzJISmVZZWpwdU1QVVpiZ0ZjSnMzSlpfTXdwS3AzVkxyUzRjeW5mMi15aGZEUFlRUmhLbnFaeVZPRHdrSXg2d0EtTnA0dHA0ZmlRTnhudjZKa0hwbEZKWGdNemt6UXFCLS1IWnh5MXpBeDRNYmJpSHpsTQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Diario - Noticias Pereira, Colombia y el Mundo",
-   "fecha": "2026-12-26T20:09:09.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Presidente De La Espriella inició reforma del Estado para reducir 40 % del costo burocrático",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQMmVEVlhJWWJvWnlwRVhINng2ODRtNkx3ZXI4b1lKMGpQbTNkbm9hTHc5dVJQWWJob201V19rZFpHaUVGc1VkQmxvMWRwV0JoSlNJX0JyZnhJQmdDcl84TUtDN0g3VlhuQmR5ci1pZ0NrYTY2R0tOMEhVY3NfLTV0VTNKTU05aVpHZDR5N0o5WWdGV1d3aHJvWUgwdEd5YUg4X19DaWxMMmMyUGpGRmNOQWdWOFBydGNGanhYenNFclUwb3JmcWfSAdMBQVVfeXFMTVhNNFVUOHl5WDBYTGZ2SDAtOHdjak5ia1NIdS1xYUJQQ1ZJX01OTW8ycGw2S0NnbkMwWFBDaVNLR3hfV2UxUklESi1SME1QR3MwQTNZUWhvdXgtdXhyeEhwVEtTVC10Wm1aekJjamI3N2lScXhERXZKcmhnNXFSd2xwUTFDdFlDQUgyTmpPZUlnSUJLRjE0X2lLaDVVd0F2VElQdDZPV1FaZms0Y1pfaEtYUzNUWk5BdDkxSFN5Um5HN25tN1d1ekE5dUYwZ3FuTFR0OA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Blu Radio",
-   "fecha": "2026-12-26T20:07:17.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De la Espriella anuncia reforma del Estado: fusionará ministerios y eliminará entidades",
-   "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQdjMyMkhVNWl4S0dqNDZRSEcxdk95ZmJ6RDRLQmFZU2hHbkZoa2tqOHNJRHQzOWswRk12WGFBTHo0OVpLSGl3eTNNV2NtTzJKT0xib1loWUxPcHdJeGJpQ2NGRzFIUV9ZRHZnLW5ITl9rU01VOWlaWjVhc3hQbXJVSlB3MDAtUkJtQ1ZIOHV2LURFVDEzZlk4d0h3Qll5ckRGckdKcTZsONIBrAFBVV95cUxOX29ITmFlZHNWTWtoOUJGdGFiQ21sMm8wLWVBcTJjZzNwZ0pGN1lPWFFtT1U3WDVoSzdRMHBMdjltNWhMak1mcmtoNUtQQ003TVlCSFYtdGMzQUdNSWF4cXlGRXZvNVZ0WXg1NWxzVGN2aTFLc054ZUg0SkFJb09hZWEyMWdQcXFlTGFLU29ILWtTVEt1UzFDcTZSUV9DUlQxRF9pMlhQSU91cER6?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Valora Analitik",
-   "fecha": "2026-12-26T20:05:39.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "“Será una realidad”: De la Espriella tras anunciar recorte del 40 % del gasto del Estado",
-   "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMlg4dXZsM3FHOWg0OTQ4MWlfemNJTXZyd281Wi1WeHZuX2pOWUttYzVEUjh6dXpUR2lWRk1oT2ZzTW5pak8xNW9KbVRhcDhvNnZJQWdxYzFITkNPVHdOS29xcXh1eW1CV09UZnhndkgwa0Z1NnJOaG14Q2dKRW9Ga252MkpBVGUyNWk4cWl0a29Nc0JSSVU2eUpiN1k2dU03a1NSUW1DaEZGeUFNUVNNU0IyV1NCcmktUTBSMGhNMHNIWmprSi0yQ253Zmk1ZG1X?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Eluniversal.com.co",
-   "fecha": "2026-12-26T20:03:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "“Cada entidad tendrá que justificar su existencia”: memorando presidencial pide recortar el estado",
-   "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNbW1jVURIdTE4WE4tYzViYWRRRVNqUXN2TjM3cHJJaWExZVJKXzhNVUoyVVNpTTBrS2t0eWRjTGZ5SkZkZk9zY0wweHZBOFE1U3JNRVVBcmxHaklNbFBCNEFkWnR0eFBmaTdsZDQwT3VLRlRuUjcwNS1LSXJSblg2YjhsNWJLMS0xd1BXNW1MOVBQZnRmNktSYWs5c1VUNWl1SXVKejYwMEJxUUtmUDlNa2stRVFjYUlMZGdleE11Wnk2WnVnYy1EcjRB0gHeAUFVX3lxTE9tODVkbkNfejk3OW1KZndueVV2cW9rYk1XQTcwbDAxTlZSa21TV2dtbzdLQkJoTkNPVWtuZFN3MDJjclZsZms0aWpoQmVvRE04QnN5RVVXR3ZiSlc2NHZsbzhYdUFzcHI3S3FMenlURTVmUi1yVVdRV1Y4NkpYdkpHa3NXbDJ6dThlWWpjTkxRRlp3QWdfTjk3ZWs0bUNTQ042Q1NLSE1wZlpFdl92Q3l1a0dJbHp4MGtVdjVwOFNDd3VHamQ5dmxMTWItc3FrZnBfdDU4ZENJSERQZ1JUZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Caracol Radio",
-   "fecha": "2026-12-26T19:58:28.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De la Espriella anuncia reducción del Estado en un 40 %: fusión ministerial y revisión de personal",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQWmM4YUsycnBwT2JSMUZjc1lxTm5EcEd2NU94WXZ0V1RERU1JMkcxYS1LMkJ5QnJvdVlLWlZ1dUxYZk5hcVpCbnRIY25GQjFVVVBRd2I3VlpjQlRnOTE4WVNOcVJmQzFCalhfLVZQT3RFbGhxOTgyWmJkeU1SVzI4bXFlZG5fQm5qZlhiWEhBWjFqWmhrTnRFQndEQkNqZEgyZUFCTjFuNjZ3Mk85VHJFa0JHNlItWW5laWp4NmNrZnlqTi1tZkRXLTV6UlJEUGI5QWlsc3dDZEbSAeYBQVVfeXFMTmo4STQ2U2NTVGJJclVHWkVFQU9VRXJPSFdQV0JId1Z2YjF6Ty1aczdlVXFoYjJ3VGI0a21Gd3NxbC10N3BMaXhrblB0Q3hrdFhiNXI4U2I0QlJuOEZTc1Rpcmh2YWxmdWtjS1k0UXptY3VNUnN6U3BhS0tpVnRSUXZZaHJORFZRWVMxWDNxbV9ldE9GbUJBVF8yeU8xR1BOUE84bGFRWnQwTFUwbEVDbU4yTURXeG56bklzbmctSVdFOHc4MVdyVDFCb2ZxcnRhUmZhVC1jRlhjM0dzOEJ3STR2dURtcmc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Noticias Caracol",
-   "fecha": "2026-12-26T19:57:48.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Este es el plan de De la Espriella para reducir el Estado: \"vamos a fusionar ministerios\"",
-   "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWWZpbzZkZ1htWFYtZEhzeUxCRWJJUTh2X21rVzNRT0JOQ055aWtkTkxwMnhJZGpTaVU1OWFKalFzWGktWUV1Z3lGN05uQUNSa3RDeVBtc3I4V1Eza2JvVm90OTJkQzJOVWcxVUFrRmtUX1ZxbFJmTFRvOXNlZEJzNG1sZjlqc0xyV0VrSkFDMHpSdEJ4bllDeEpFY3VYczFfRmxDZTN5b1RUb1BUVWp4ZUJiT1pMbkt4d3NlNGFkc2FYeW_SAdcBQVVfeXFMTTFtc1FaWENDb05aNUExQnU5a2FQbTVRUnFTVnFLRGFvUnQyQWRrYXdxMjRmNm5Ccm5VTlh0TTBRNEhnWXNNd18tampLX3dFXzhGNTZLQ2NkSXRMT29Wem9aYktMeXhXN29pbUxBa1ozZ1FPMXF4NXVyT0xUajJFVUxVanRwQThGd0l2Y3BDZ0xzNzh0ZFhOT3Vvem9rS0E2UnJldkNtNGhpbEo2QjBjbHkyWklKVVVha1JTcG1pMGFIbjhxclFGUzJFdHh4azY1N3JlLUdvTWM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-26T19:55:50.000Z",
    "imagen": "",
    "_intentado": true
   }
