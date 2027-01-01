@@ -1,12 +1,27 @@
 {
- "actualizado": "2027-01-01T08:32:42.453Z",
+ "actualizado": "2027-01-01T16:57:11.265Z",
  "items": [
   {
+   "titulo": "Recortar el Estado en 2027: lo que se espera de las facultades extra de De la Espriella",
+   "url": "https://www.elespectador.com/economia/recortar-el-estado-en-2027-lo-que-se-espera-de-las-facultades-extra-de-de-la-espriella/",
+   "fuente": "El Espectador",
+   "fecha": "2027-01-01T05:00:00.000Z",
+   "imagen": "https://www.elespectador.com/wp-content/uploads/2026/10/Secuencia-01.00_00_42_15.Imagen-fija002.jpg?resize=1200,630"
+  },
+  {
+   "titulo": "Los tres representantes del Chocó votaron a favor de la Ley 2646 de 2026",
+   "url": "https://buenaventuraenlinea.com/tres-representantes-choco-votaron-a-favor-ley-2646-2026/",
+   "fuente": "Buenaventura en Línea",
+   "fecha": "2027-01-01T03:16:00.000Z",
+   "imagen": ""
+  },
+  {
    "titulo": "Gobierno inicia plan para transformar entidades estatales tras recibir facultades extraordinarias del Congreso en Colombia",
-   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGw1aDhEWURhRzdsaDgyR1dEYmdTMG91M3l2bDBmYmVoRkZJcHdpbFhYaFJEY3hDeF9ISURkblVDa1o0UmJHMi1VN1luTW1WSXlWemxsVTFNNndJbXBxdFlFX3pOY3V3LU9ZQktPY1g2ZVotNlFXb3N0WXR4M0ZYanFJRE4zbGNzcmlVLWx4amRWbGJIRWhFMU9MOE03TjVTdHNWc0hrS0Q2N1RwVnhWRnNlTzMtZExCRG9qYzU2TEstZ9IBxwFBVV95cUxOdE5qNjVOa1VhRVg2TnBBNlJEQ0tiRm1XUGlnUm1GWmZpMEFyM1NPZHVLNHRZMFA4R0otbjhyUzhWNjlEdE45bVBCeHYzUV84WUFrU1VkNjdPY1ZzX2ktYVppbnR2WnB5b0t0UkcwbDdSbTVtSkYtYjNiUTN4Q2QxNTEyYWxsOWI4MWJnZjBYQ2k3U0pGNTR0c3NfWGhzYzdmNmhuOXA2N2ctWGxESWJRbGNuTFgyeFVEWmU1X3Iyc24tSnBFeWow?oc=5",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdGw1aDhEWURhRzdsaDgyR1dEYmdTMG91M3l2bDBmYmVoRkZJcHdpbFhYaFJEY3hDeF9ISURkblVDa1o0UmJHMi1VN1luTW1WSXlWemxsVTFNNndJbXBxdFlFX3pOY3V3LU9ZQktPY1g2ZVotNlFXb3N0WXR4M0ZYanFJRE4zbGNzcmlVLWx4amRWbGJIRWhFMU9MOE03TjVTdHNWc0hrS0Q2N1RwVnhWRnNlTzMtZExCRG9qYzU2TEstZ9IBxwFBVV95cUxOdE5qNjVOa1VhRVg2TnBBNlJEQ0tiRm1XUGlnUm1GWmZpMEFyM1NPZHVLNHRZMFA4R0otbjhyUzhWNjlEdE45bVBCeHYzUV84WUFrU1VkNjdPY1ZzX2ktYVppbnR2WnB5b0t0UkcwbDdSbTVtSkYtYjNiUTN4Q2QxNTEyYWxsOWI4MWJnZjBYQ2k3U0pGNTR0c3NfWGhzYzdmNmhuOXA2N2ctWGxESWJRbGNuTFgyeFVEWmU1X3Iyc24tSnBFeWow?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Pulzo",
    "fecha": "2027-01-01T01:12:03.000Z",
-   "imagen": ""
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "Presidente Abelardo de la Espriella recibe facultades para reestructurar ministerios y entidades del Estado en Colombia",
@@ -160,7 +175,7 @@
    "url": "https://emisoranuevaepoca.com.co/recorte-estado-ministerios-contratos",
    "fuente": "emisoranuevaepoca",
    "fecha": "2026-12-30T16:00:00.000Z",
-   "imagen": ""
+   "imagen": "https://emisoranuevaepoca.com.co/documents/91616/276368/Presidencia+Abelardo.jpg/b10c72aa-6eb0-6766-06cd-a07bf507ef30?version=1.0&t=1788958069504&imagePreview=1"
   },
   {
    "titulo": "El gobierno propone eliminar las CAR y transferir sus funciones al Ministerio de Ambiente: claves del debate político en Colombia",
@@ -1893,22 +1908,6 @@
    "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNeFVISUNQWWZKcmZ2NmQ4UnBHczhpZjBWdEdDYzdTd1ZmaUxiRzNWQm5oM25YVlJTMjg5b0hTbEVPSjM4NWw2WnRjRWdGQjJvV213cWdfbHZXclNraWpOVGxoX0pKeWpua3cyaWo1eHlLM01HZnlVX0t1RmI3THM0T3RrdW1ZZWZhMUc0N2dRTm5JSnBXSmQ4TG5lU1kybk42Y0JKSHVWY0w5Y2VYdGtNNVdza19oTDM0V21yVFpieUJsVlYwR0ZkTkhaYlnSAdIBQVVfeXFMT1pMWGdBZVFuTTA4SFo3WV81bGxFSzkxbEpFMlhMOTliSW03b3hBRzZzbHdSaFhUWm1CZm10WlFPeVgwVlJ5dVhkYVZnZm4wVHI5a2JxVG8yN2dwT3UyRlQyeDZjZXQtNHNLc2ZDaHlmUk53NjExcXB1TGlOQ1EyOEc3WDdVQzVOT2xPSU53eXJ1cjJycFJQaU5RVm1zbXdWZE1mYjJJellNeFNlMTk5bFM4VGJMeEJIU2NwR3hZcy1CckFDOVdRTXJSb2dDRGJ1OTV3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "El Colombiano",
    "fecha": "2026-12-27T00:28:55.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Abelardo de la Espriella evalúa eliminar o fusionar las CAR: ¿qué son y qué hacen?",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUFBVFNPTEV2OXhCTWNwdU5mVFZjaHBzUXprY0dYTzJjMjJBSW1KcVBYSXVsRlV0dEdsNEpKTjNuWlc0bnFjUmJ3NG12bWRKcmFQTUNBdlMtSy14UFFNWEVKaGgwcDd0Tm00ajV4aWZ0Xy1YZkJXalpNU0Q3X2VnSW1ET0JRN3p4bjdyVEFCZUJlX3RlZzlLZUVoU1NWWUhMZUplVzBlZjJ6T1I1MU5JYjlGdHpzVzMtYVHSAc4BQVVfeXFMTndjV0FpTHdPR1BsVlM5YVhoQzhpSzJwLWNFekxDTldXSDR2SWNBWjVlb2Y4YU1GZHlEeU1aSjUyWlNpWVpnUXJMc054a052ZUpONjkwTVQzZGY2Q2ZoX3IyR0drUlM4T0lFRlQxMjZlSnRMWEs4c0VjS3hzeG12MkpRemljeXYwMzdVZGRITTVoR1M5b2w1eGt4dU5mRHlZRXltZERPWWtGVmI3SGh5bnctbnNuV3gxRi12TVN6Qnh6ek5ld2hYS0RNRHc5Snc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-27T00:24:47.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "De la Espriella evalúa eliminar o fusionar las CAR, autoridades ambientales en las regiones",
-   "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNYUFBVFNPTEV2OXhCTWNwdU5mVFZjaHBzUXprY0dYTzJjMjJBSW1KcVBYSXVsRlV0dEdsNEpKTjNuWlc0bnFjUmJ3NG12bWRKcmFQTUNBdlMtSy14UFFNWEVKaGgwcDd0Tm00ajV4aWZ0Xy1YZkJXalpNU0Q3X2VnSW1ET0JRN3p4bjdyVEFCZUJlX3RlZzlLZUVoU1NWWUhMZUplVzBlZjJ6T1I1MU5JYjlGdHpzVzMtYVHSAc4BQVVfeXFMTndjV0FpTHdPR1BsVlM5YVhoQzhpSzJwLWNFekxDTldXSDR2SWNBWjVlb2Y4YU1GZHlEeU1aSjUyWlNpWVpnUXJMc054a052ZUpONjkwTVQzZGY2Q2ZoX3IyR0drUlM4T0lFRlQxMjZlSnRMWEs4c0VjS3hzeG12MkpRemljeXYwMzdVZGRITTVoR1M5b2w1eGt4dU5mRHlZRXltZERPWWtGVmI3SGh5bnctbnNuV3gxRi12TVN6Qnh6ek5ld2hYS0RNRHc5Snc?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Espectador",
-   "fecha": "2026-12-27T00:24:47.000Z",
    "imagen": "",
    "_intentado": true
   }
